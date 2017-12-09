@@ -3,6 +3,10 @@
 * İpek Ohri 
 * Bora Orkun
 * H. İrem Öge
+
+##### Advisor: Assist. Prof. Dr. Murat YILMAZ
+##### Co-Advisor: Dr. Eray TÜZÜN
+
 ***
 
 
