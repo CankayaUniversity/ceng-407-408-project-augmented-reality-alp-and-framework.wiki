@@ -242,17 +242,17 @@ If  an image of meeting room is detected by the camera, brief information is dis
 If camera detects a unique image of the whiteboard after the meeting room is defined, the notes that are taken in the previous project meeting in this room will be displayed on the whiteboard.
 If user selects exit, screen turns back to developer mode.
 ## 3.3. Performance Requirement
-	System’s visual must run smoothly without any latency to keep the level of immersion high. This requirement is depended on many aspects of the user mobile device/tablet. System will be developed by using Unity3D and Vuforia; therefore, versions of Unity3D and Vuforia must support the mobile devices’/tablets’ OS. Unity3D version must be the latest version (2017.2+). For Vuforia to be worked on mobile devices/tablets; Android OS must be 4.1.x+, IOS must be 9+ [14].
+System’s visual must run smoothly without any latency to keep the level of immersion high. This requirement is depended on many aspects of the user mobile device/tablet. System will be developed by using Unity3D and Vuforia; therefore, versions of Unity3D and Vuforia must support the mobile devices’/tablets’ OS. Unity3D version must be the latest version (2017.2+). For Vuforia to be worked on mobile devices/tablets; Android OS must be 4.1.x+, IOS must be 9+ [14].
 ## 3.4. Software System attributes
 
 ## 3.4.1. Portability 
-	Augmented Reality Based Continuous Onboarding Framework is designed for mobile devices/tablets using Unity3D and Vuforia. Unity3D supports many of the mobile devices/tablets, so system can be used mobile devices/tablets if their OS versions are supported.
+Augmented Reality Based Continuous Onboarding Framework is designed for mobile devices/tablets using Unity3D and Vuforia. Unity3D supports many of the mobile devices/tablets, so system can be used mobile devices/tablets if their OS versions are supported.
 ## 3.4.2. Performance
-	The distance between the camera and the image shall not be more than 0.5 meters to scan. Scan operation shall not be last more than 10 seconds.
+The distance between the camera and the image shall not be more than 0.5 meters to scan. Scan operation shall not be last more than 10 seconds.
 ## 3.4.3. Usability
-	The software is planned to be used by software engineers whom are expected to be experienced mobile device and application users. Even so, the usability should be as simple as possible since the screen of a mobile device is not big enough to place many information. New users are able to learn using the system in 5-15 minutes. 
+The software is planned to be used by software engineers whom are expected to be experienced mobile device and application users. Even so, the usability should be as simple as possible since the screen of a mobile device is not big enough to place many information. New users are able to learn using the system in 5-15 minutes. 
 ## 3.4.4. Availability
-	System shall be available to all its users in the company building. As long as the Team Foundation Server and Outlook server of the company are operational, system shall be able to collect with the accurate data from these servers. The servers and the internet connection of the device that uses the system shall be available while the system is working.
+System shall be available to all its users in the company building. As long as the Team Foundation Server and Outlook server of the company are operational, system shall be able to collect with the accurate data from these servers. The servers and the internet connection of the device that uses the system shall be available while the system is working.
 ## 3.4.5. Scalability
 Multiple users can use the system with their own mobile devices, tablets and AR compatible devices. The first version of the system is planned to be used by a team of 4-6 people.
 ## 3.4.6. Security
