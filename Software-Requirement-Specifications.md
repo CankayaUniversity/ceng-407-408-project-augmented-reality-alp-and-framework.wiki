@@ -1,11 +1,10 @@
 # Augmented Reality Based Continuous Onboarding Framework
-
+   
+## Software Requirement Specifications Version 1
 ***
 
 
-   
-Software Requirement Specifications
-Version 1
+
    
 
 Advisor: Assist. Prof. Dr. Murat YILMAZ  
