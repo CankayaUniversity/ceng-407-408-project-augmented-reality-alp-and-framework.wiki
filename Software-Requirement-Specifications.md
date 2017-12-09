@@ -1,36 +1,36 @@
 
 ÇANKAYA UNIVERSITY
 
-
+   
 
 
 CENG407
 Innovative System Design &
 Development I
 
-
-
+   
+   
 
 Augmented Reality Based Continuous Onboarding Framework
 
-
+   
 Software Requirement Specifications
 Version 1
+   
 
-
-Advisor: Assist. Prof. Dr. Murat YILMAZ
-Co-Advisor: Dr. Eray TÜZÜN
-
-
-
-
-İpek OHRİ 201311038
-Bora ORKUN 201311039
-H. İrem ÖGE 201311040
+Advisor: Assist. Prof. Dr. Murat YILMAZ  
+Co-Advisor: Dr. Eray TÜZÜN  
 
 
 
-##### Table of Contents  
+
+İpek OHRİ 201311038  
+Bora ORKUN 201311039  
+H. İrem ÖGE 201311040  
+
+
+
+### Table of Contents  
 
 [1.      INTRODUCTION](#introduction)   
 [1.1. Purpose](#purpose)   
