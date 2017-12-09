@@ -21,7 +21,7 @@ H. İrem ÖGE 201311040
 
 ### Table of Contents  
 
-[1.      INTRODUCTION](#introduction)   
+[1.      INTRODUCTION]   
 [1.1. Purpose](#purpose)   
 [1.2. Scope of Project](#scope)   
 [1.3. Glossary](#glossary)   
