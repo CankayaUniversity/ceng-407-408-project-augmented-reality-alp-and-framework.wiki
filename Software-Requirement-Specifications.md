@@ -75,7 +75,10 @@ Software development is a process which has deep background consisting of variou
 
 Software process is set of activities that is implemented with a structure to develop a system [1]. There are different software development models according to requirements and characteristics of a software. Some of the most used models are traditional and agile models. The traditional approach can be illustrated with the waterfall model which consisting of project phases which are performed in decided time interval and all of them follow each other after one phase is completed [2]. Pfleeger and Atlee [2] confirm that waterfall method consists of the activities which are requirement analysis, design, implementation, testing, operation and maintenance. This model is a static and linear model, in other words it is lack of agility which is a problem about waterfall model. On the other hand, agile software development provides more flexibility and changeability during the process of a software. It uses short timeboxes which last 1 to 4 weeks and it minimize the risks during the development phase [3]. The project is more likely to be used by agile methodology developers, since the process is dynamic and employees tend to be disoriented if they miss an iteration or a meeting.
 
-By creating a combination of augmented reality (AR) with software development workflow process, the goal of this project is to provide continuous onboarding to software practitioners while performing their daily tasks. Onboarding is the process of incorporating  new employees into an organization [4]. Onboarding, in other words adaptation process of getting used to the company, new colleagues, and new projects, take some time; however, it is becoming easier with some methods and tools [5]. A new approach to onboarding process is continuous onboarding which the adaptation period never stops, it continues as the employee works in the company and it keeps him engaged to the working process. According to Leaman, the employees whom had a successful onboarding experience are more likely to stay with a company for a long period [6]. We believe that software developers should be interactively guided using AR technology on the onboarding process continuously. Similar to a GPS device that can guide you through point A to point B, our goal is to create software artifacts like navigation components, software teams may benefit from digitally enhanced working conditions provided using AR. In addition, our plan is to visualize the profile of software practitioners, their skills, their performance and progression using AR technology.  Ultimately, an aim is to collect information from a set of different sources and visualize it using AR and creating a virtual war room by putting all key stakeholders in a AR enhanced room with the motivation of producing usable software in a short amount of calendar time. This approach enables clear and quick communication/collaboration among teammates by having multiple resources to feed in war room, (ii) creates a multiple data-feeding environment where software development issues can be quickly identified and resolved with less distraction with personalized enhancement of workflow.  	
+By creating a combination of augmented reality (AR) with software development workflow process, the goal of this project is to provide continuous onboarding to software practitioners while performing their daily tasks. Onboarding is the process of incorporating  new employees into an organization [4]. Onboarding, in other words adaptation process of getting used to the company, new colleagues, and new projects, take some time; however, it is becoming easier with some methods and tools [5]. A new approach to onboarding process is continuous onboarding which the adaptation period never stops, it continues as the employee works in the company and it keeps him engaged to the working process. According to Leaman, the employees whom had a successful onboarding experience are more likely to stay with a company for a long period [6]. We believe that software developers should be interactively guided using AR technology on the onboarding process continuously. Similar to a GPS device that can guide you through point A to point B, our goal is to create software artifacts like navigation components, software teams may benefit from digitally enhanced working conditions provided using AR. In addition, our plan is to visualize the profile of software practitioners, their skills, their performance and progression using AR technology.  Ultimately, an aim is to collect information from a set of different sources and visualize it using AR and creating a virtual war room by putting all key stakeholders in a AR enhanced room with the motivation of producing usable software in a short amount of calendar time. This approach enables clear and quick communication/collaboration among teammates by having multiple resources to feed in war room, (ii) creates a multiple data-feeding environment where software development issues can be quickly identified and resolved with less distraction with personalized enhancement of workflow.
+
+<a name="glossary"/>
+  	
 ## 1.3. Glossary 
 
 | Term  | Definition |
@@ -91,6 +94,7 @@ By creating a combination of augmented reality (AR) with software development wo
 | **Dashboard**  | An interface that monitorize some tools and information from multiple sources [11] |
 | **Framework**  | A real or conceptual structure intended to serve as a support or guide for the building of something that expands the structure into something useful [12]  |
 
+<a name="overview"/>
 
 ## 1.4. Overview of the Document 
 
@@ -101,25 +105,34 @@ Section 3. Specific Requirements defines both functional and performance require
 
 At last, section 4 is the References where resources are stated.
 
+<a name="overalldesc"/>
 
 # 2.      OVERALL DESCRIPTION
 
 The following section presents an overall description of the Augmented Reality Based Continuous Onboarding Framework. In particular, the product has been put into perspective through a detailed assessment of the system, user, and hardware interfaces.
+
+<a name="productpers"/>
+
 ## 2.1. Product Perspective
 
 Augmented Reality Based Continuous Onboarding Framework is an augmented reality based application project that has the purpose of adopting new software developers to their working environment, assisting developers to work more efficiently and making them able to keep trace of their projects and meeting digitally. 
 
-
+<a name="devmeth"/>
 
 ## 2.1.1. Development Methodology 
 
-During development process of this project we are planning to use scrum which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology which is incremental and iterative. Development process consists of sprints which includes its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes which is called daily stand up meeting. In scrum, there are three main roles which are product owner, scrum master and development team. Product owner demands requirements, scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems which occur during process can be negotiated immediately due to daily stand up meetings [13]. In the light of these facts, Scrum is suitable for development of this project. 
+During development process of this project we are planning to use scrum which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology which is incremental and iterative. Development process consists of sprints which includes its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes which is called daily stand up meeting. In scrum, there are three main roles which are product owner, scrum master and development team. Product owner demands requirements, scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems which occur during process can be negotiated immediately due to daily stand up meetings [13]. In the light of these facts, Scrum is suitable for development of this project.
+
+<a name="userchar"/>
+ 
 ## 2.2. User Characteristic
 In Augmented Reality Based Continuous Onboarding Framework, there are 2 types of users interact with the system: developers and admins.
 
 **Developers** must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. They can use the system for onboarding and analyzing meeting histories. Developers must be registered to the system in order to use it. 
 
 **Admins** must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. Admins must know how to use the system, a computer and/or mobile device. They can use the system for registering (authorizing) new users, unregistering users and defining new meeting rooms. They are managing the overall system so there is no incorrect information within it. The admin can manage the information for meeting rooms and developers.
+
+<a name="reqspec"/>
 
 # 3.      REQUIREMENTS SPECIFICATION
 ## 3.1. External Interface Requirements 
