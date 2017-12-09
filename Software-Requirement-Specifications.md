@@ -118,28 +118,28 @@ A real or conceptual structure intended to serve as a support or guide for the b
 
 ## 1.4. Overview of the Document 
 
-	This SRS is divided into subsections with numbers. Part 2 is Overall Description and it has the general concept, user types, and constraints of the system to understand it more
+This SRS is divided into subsections with numbers. Part 2 is Overall Description and it has the general concept, user types, and constraints of the system to understand it more
 specifically.
 Section 3. Specific Requirements defines both functional and performance requirements of the system in more detail. In order to understand the functions that the different users use, use-case diagrams are shown in this section. Also, this section contains the design constraints and software attributes of the system. 
-	At last, section 4 is the References where resources are stated.
+At last, section 4 is the References where resources are stated.
 
 
 # 2.      OVERALL DESCRIPTION
 
-	The following section presents an overall description of the Augmented Reality Based Continuous Onboarding Framework. In particular, the product has been put into perspective through a detailed assessment of the system, user, and hardware interfaces.
+The following section presents an overall description of the Augmented Reality Based Continuous Onboarding Framework. In particular, the product has been put into perspective through a detailed assessment of the system, user, and hardware interfaces.
 ## 2.1. Product Perspective
 
-	Augmented Reality Based Continuous Onboarding Framework is an augmented reality based application project that has the purpose of adopting new software developers to their working environment, assisting developers to work more efficiently and making them able to keep trace of their projects and meeting digitally. 
+Augmented Reality Based Continuous Onboarding Framework is an augmented reality based application project that has the purpose of adopting new software developers to their working environment, assisting developers to work more efficiently and making them able to keep trace of their projects and meeting digitally. 
 
 
 
 ## 2.1.1. Development Methodology 
 
-	During development process of this project we are planning to use scrum which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology which is incremental and iterative. Development process consists of sprints which includes its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes which is called daily stand up meeting. In scrum, there are three main roles which are product owner, scrum master and development team. Product owner demands requirements, scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems which occur during process can be negotiated immediately due to daily stand up meetings [13]. In the light of these facts, Scrum is suitable for development of this project. 
+During development process of this project we are planning to use scrum which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology which is incremental and iterative. Development process consists of sprints which includes its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes which is called daily stand up meeting. In scrum, there are three main roles which are product owner, scrum master and development team. Product owner demands requirements, scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems which occur during process can be negotiated immediately due to daily stand up meetings [13]. In the light of these facts, Scrum is suitable for development of this project. 
 ## 2.2. User Characteristic
 In Augmented Reality Based Continuous Onboarding Framework, there are 2 types of users interact with the system: developers and admins.
-	Developers must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. They can use the system for onboarding and analyzing meeting histories. Developers must be registered to the system in order to use it. 
-	Admins must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. Admins must know how to use the system, a computer and/or mobile device. They can use the system for registering (authorizing) new users, unregistering users and defining new meeting rooms. They are managing the overall system so there is no incorrect information within it. The admin can manage the information for meeting rooms and developers.
+Developers must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. They can use the system for onboarding and analyzing meeting histories. Developers must be registered to the system in order to use it. 
+Admins must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. Admins must know how to use the system, a computer and/or mobile device. They can use the system for registering (authorizing) new users, unregistering users and defining new meeting rooms. They are managing the overall system so there is no incorrect information within it. The admin can manage the information for meeting rooms and developers.
 
 # 3.      REQUIREMENTS SPECIFICATION
 ## 3.1. External Interface Requirements 
