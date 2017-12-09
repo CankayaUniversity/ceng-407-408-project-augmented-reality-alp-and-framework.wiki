@@ -125,6 +125,7 @@ System shall communicate with Team Foundation Server, Microsoft Outlook, and Exc
 
 #### Use Case: 
 Login to the application
+
 Exit from application
 
 #### Diagram:
@@ -143,9 +144,12 @@ Figure 1: Home Screen Use Case Diagram
 ## 3.2.2. Administration Screen Use Case
 
 #### Use Case: 
-Unregister a user
-Register new user
-Define new meeting room
+ Unregister a user
+
+ Register new user
+
+ Define new meeting room
+
 #### Diagram:
 ![](http://i65.tinypic.com/j9ucyp.png)
 
@@ -172,6 +176,7 @@ Another duty of the admin that is out of the digitalized system is to print and 
 
 #### Use Case: 
 Switch to the Orientation Mode
+
 Switch to the War Room Mode
 
 #### Diagram:
@@ -189,9 +194,13 @@ After successful login operation, developers can start to use system by choosing
 ## 3.2.4. Orientation Mode Use Case 
 
 #### Use Case: 
+
 Scan image (includes get information)
+
 View related information
+
 Exit from orientation
+
 
 #### Diagram:
 
@@ -208,7 +217,9 @@ In this mode, user can access the profile information of the developer by scanni
  
 #### Use Case: 
 Scan image (includes get information)
+
 View related information
+
 Exit from war room
 
 #### Diagram
