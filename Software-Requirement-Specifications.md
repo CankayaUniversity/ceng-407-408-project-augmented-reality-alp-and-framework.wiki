@@ -144,11 +144,11 @@ Admins must be employees of HAVELSAN A.Ş., they must read and understand Englis
 # 3.      REQUIREMENTS SPECIFICATION
 ## 3.1. External Interface Requirements 
 ## 3.1.1. User interfaces
-	The user interface will be worked on mobile devices.
+The user interface will be worked on mobile devices.
 ## 3.1.2. Hardware interfaces
-	The system will work on mobile devices, tablets, and AR compatible devices. 
+The system will work on mobile devices, tablets, and AR compatible devices. 
 ## 3.1.3. Software interfaces 
-	There are no external software interface requirements.
+There are no external software interface requirements.
 ## 3.1.4. Communications interfaces
 System shall communicate with Team Foundation Server, Microsoft Outlook, and Exchange Server via an internet connection. Data shall be transferred from these servers to the mobile device that uses the system.
 ## 3.2. Functional Requirements
