@@ -135,11 +135,11 @@ Figure 1: Home Screen Use Case Diagram
 
 	
 #### Brief Description:
-Application opens, and the Home Screen welcomes all users.
-User enters username and password to login to the system.
-If username and password match, user logins to the system successfully.
-After a successful login operation user is routed to the necessary screens according to his user type, either admin or developer and the screen for the type of the user is “Administration Screen “ or “Developer Screen”, respectively. 
-If user selects “ Exit “ option, application will close.
+1. Application opens, and the Home Screen welcomes all users.
+2. User enters username and password to login to the system.
+3. If username and password match, user logins to the system successfully.
+4. After a successful login operation user is routed to the necessary screens according to his user type, either admin or developer and the screen for the type of the user is “Administration Screen “ or “Developer Screen”, respectively. 
+5. If user selects “ Exit “ option, application will close.
 ## 3.2.2. Administration Screen Use Case
 
 #### Use Case: 
@@ -154,20 +154,15 @@ Figure 2: Administration Screen Use Case Diagram
 	
 #### Brief Description:
 System does not accept users outside the company. Only admin can add a new user to the system. Developers, in other words standard users cannot have an access to this functionality. 
-1.This page opens after a successful login operation of the admin account.
- 
-2.On the screen, there are 3 options displayed, “Register a user”, “Unregister a user”, “Define a new meeting room”
-
-3.Admin chooses “Register a user”
-
+1. This page opens after a successful login operation of the admin account.
+2. On the screen, there are 3 options displayed, “Register a user”, “Unregister a user”, “Define a new meeting room”
+3. Admin chooses “Register a user”
 3.1 Admin adds the new user using his company mail address and create a random password for the user.
 3.2 Admin creates a unique image for the  user
 3.3 After user is registered his/her information is taken from the servers automatically by the system.
-
-4.Admin chooses “Unregister a user”
+4. Admin chooses “Unregister a user”
 4.1 Admin deletes the user information from the database.
-
-5.Admin chooses “Define a new meeting room”
+5. Admin chooses “Define a new meeting room”
 5.1 Admin creates a unique image which defines the meeting room.
 5.2 Inputs the information about the meeting room
 5.3 System pulls the additional up-to-date data from the data source servers
@@ -186,10 +181,10 @@ Figure 3: Developer Screen Use Case Diagram
 	
 #### Brief Description:
 After successful login operation, developers can start to use system by choosing the related mode. System allows developers to choose the “ Orientation Mode “ or “ War Room Mode “.
-AR camera is opened on the screen. 
-User selects “Orientation Mode” or “War Room Mode”
-If “Orientation Mode” is selected, system switches to “Orientation Mode Use Case” 
-If “War Room Mode” is selected, system switches to “War Room Mode Use Case” 
+1. AR camera is opened on the screen. 
+2. User selects “Orientation Mode” or “War Room Mode”
+3. If “Orientation Mode” is selected, system switches to “Orientation Mode Use Case” 
+4. If “War Room Mode” is selected, system switches to “War Room Mode Use Case” 
 
 ## 3.2.4. Orientation Mode Use Case 
 
@@ -206,9 +201,9 @@ Figure 4: Orientation Mode Use Case Diagram
 #### Brief Description:
 
 In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers.
-Camera screen is opened.
-If  an image of a developer is detected by the camera, photograph/video, team information, and development ability of the chosen developer appear on the camera screen as an AR component.
-If user selects exit, screen turns back to developer mode.
+1. Camera screen is opened.
+2. If  an image of a developer is detected by the camera, photograph/video, team information, and development ability of the chosen developer appear on the camera screen as an AR component.
+3. If user selects exit, screen turns back to developer mode.
 ## 3.2.5. War Room Mode Use Case
  
 #### Use Case: 
@@ -223,10 +218,11 @@ Figure 5: War Room Mode Use Case Diagram
 	
 #### Brief Description
 In this mode, user can access the information about the meeting room by scanning the unique image which belongs to selected meeting room. For every meeting room, a unique image is defined and exists in the system database. By scanning the related image, data about the meeting room will be displayed on the camera screen..
-Camera screen is opened.
-If  an image of meeting room is detected by the camera, brief information is displayed on the screen about the next meeting on that meeting room.
-If camera detects a unique image of the whiteboard after the meeting room is defined, the notes that are taken in the previous project meeting in this room will be displayed on the whiteboard.
-If user selects exit, screen turns back to developer mode.
+1. Camera screen is opened.
+2. If  an image of meeting room is detected by the camera, brief information is displayed on the screen about the next meeting on that meeting room.
+3. If camera detects a unique image of the whiteboard after the meeting room is defined, the notes that are taken in the previous project meeting in this room will be displayed on the whiteboard.
+4. If user selects exit, screen turns back to developer mode.
+
 ## 3.3. Performance Requirement
 System’s visual must run smoothly without any latency to keep the level of immersion high. This requirement is depended on many aspects of the user mobile device/tablet. System will be developed by using Unity3D and Vuforia; therefore, versions of Unity3D and Vuforia must support the mobile devices’/tablets’ OS. Unity3D version must be the latest version (2017.2+). For Vuforia to be worked on mobile devices/tablets; Android OS must be 4.1.x+, IOS must be 9+ [14].
 ## 3.4. Software System attributes
