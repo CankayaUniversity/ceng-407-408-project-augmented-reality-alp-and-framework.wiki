@@ -285,3 +285,4 @@ Security is one of the key elements of the project, since HAVELSAN works on defe
 [13] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
 [14] “Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
 [15] Suhag AK, Larik RS, Mangi GZ, Khan M, Abbasi SK, et al. (2016). Impact of Excessive Mobile Phone Usage on Human. Journal of Computer Science & Systems Biology, 9, 173-177. DOI:10.4172/jcsb.1000235.
+
