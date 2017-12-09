@@ -139,30 +139,37 @@ After a successful login operation user is routed to the necessary screens accor
 If user selects “ Exit “ option, application will close.
 ## 3.2.2. Administration Screen Use Case
 
-	Use Case: 
-		Unregister a user
-		Register new user
-		Define new meeting room
-	Diagram
+#### Use Case: 
+Unregister a user
+Register new user
+Define new meeting room
+#### Diagram
+![](http://i65.tinypic.com/j9ucyp.png)
 
 Figure 2: Administration Screen Use Case Diagram
 
 	
-Brief Description
-	System does not accept users outside the company. Only admin can add a new user to the system. Developers, in other words standard users cannot have an access to this functionality. 
-This page opens after a successful login operation of the admin account. 
-On the screen, there are 3 options displayed, “Register a user”, “Unregister a user”, “Define a new meeting room”
- Admin chooses “Register a user”
+#### Brief Description
+System does not accept users outside the company. Only admin can add a new user to the system. Developers, in other words standard users cannot have an access to this functionality. 
+1.This page opens after a successful login operation of the admin account.
+ 
+2.On the screen, there are 3 options displayed, “Register a user”, “Unregister a user”, “Define a new meeting room”
+
+3.Admin chooses “Register a user”
+
 3.1 Admin adds the new user using his company mail address and create a random password for the user.
 3.2 Admin creates a unique image for the  user
 3.3 After user is registered his/her information is taken from the servers automatically by the system.
-Admin chooses “Unregister a user”
-	4.1 Admin deletes the user information from the database.
-Admin chooses “Define a new meeting room”
-	5.1 Admin creates a unique image which defines the meeting room.
-	5.2 Inputs the information about the meeting room
-	5.3 System pulls the additional up-to-date data from the data source servers
-	Another duty of the admin that is out of the digitalized system is to print and place the images to the corresponding user’s desk or to the entrance of meeting room.
+
+4.Admin chooses “Unregister a user”
+4.1 Admin deletes the user information from the database.
+
+5.Admin chooses “Define a new meeting room”
+5.1 Admin creates a unique image which defines the meeting room.
+5.2 Inputs the information about the meeting room
+5.3 System pulls the additional up-to-date data from the data source servers
+
+Another duty of the admin that is out of the digitalized system is to print and place the images to the corresponding user’s desk or to the entrance of meeting room.
 ## 3.2.3. Developer Screen Use Case
 
 	Use Case: 
