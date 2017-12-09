@@ -1,17 +1,7 @@
+# Augmented Reality Based Continuous Onboarding Framework
 
-ÇANKAYA UNIVERSITY
+***
 
-   
-
-
-CENG407
-Innovative System Design &
-Development I
-
-   
-   
-
-Augmented Reality Based Continuous Onboarding Framework
 
    
 Software Requirement Specifications
