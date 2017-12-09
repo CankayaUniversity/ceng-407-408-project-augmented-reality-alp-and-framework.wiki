@@ -71,50 +71,17 @@ Software development is a process which has deep background consisting of variou
 	By creating a combination of augmented reality (AR) with software development workflow process, the goal of this project is to provide continuous onboarding to software practitioners while performing their daily tasks. Onboarding is the process of incorporating  new employees into an organization [4]. Onboarding, in other words adaptation process of getting used to the company, new colleagues, and new projects, take some time; however, it is becoming easier with some methods and tools [5]. A new approach to onboarding process is continuous onboarding which the adaptation period never stops, it continues as the employee works in the company and it keeps him engaged to the working process. According to Leaman, the employees whom had a successful onboarding experience are more likely to stay with a company for a long period [6]. We believe that software developers should be interactively guided using AR technology on the onboarding process continuously. Similar to a GPS device that can guide you through point A to point B, our goal is to create software artifacts like navigation components, software teams may benefit from digitally enhanced working conditions provided using AR. In addition, our plan is to visualize the profile of software practitioners, their skills, their performance and progression using AR technology.  Ultimately, an aim is to collect information from a set of different sources and visualize it using AR and creating a virtual war room by putting all key stakeholders in a AR enhanced room with the motivation of producing usable software in a short amount of calendar time. This approach enables clear and quick communication/collaboration among teammates by having multiple resources to feed in war room, (ii) creates a multiple data-feeding environment where software development issues can be quickly identified and resolved with less distraction with personalized enhancement of workflow.  	
 ## 1.3. Glossary 
 
-Term
-Definition
 
-
-Augmented Reality (AR)
-Augmented reality (AR) is a live direct or indirect view of a physical, real-world environment whose elements are "augmented" by computer-generated or extracted real-world sensory input such as sound, video, graphics, haptics or GPS data [7]
-Stakeholder
-A person who has interest or concern in the project
-
-
-War Room
-A term represents the decision and development phase in a meeting room while a software is producing by a team.
-Onboarding
-
-
-The process of incorporating  new employees into an organization [4]
-Scrum
-
-
-Scrum is a management and control process that cuts through complexity to focus on building products that meet business needs [8]
-Workflow
-
-
-The series of activities that are necessary to complete a task [9]
-
-
-Agile Development
-
-
-Agile software development is a conceptual
-framework for undertaking software engineering
-projects by minimizing risk and using short timeboxes 1 to 4 weeks [3]
-Software Management
-
-
-Managing software processes by planning and leading. [10]
-Dashboard
-
-
-An interface that monitorize some tools and information from multiple sources [11]
-Framework
-
-
-A real or conceptual structure intended to serve as a support or guide for the building of something that expands the structure into something useful [12]
+**Augmented Reality (AR):** Augmented reality (AR) is a live direct or indirect view of a physical, real-world environment whose elements are "augmented" by computer-generated or extracted real-world sensory input such as sound, video, graphics, haptics or GPS data [7]
+**Stakeholder:**A person who has interest or concern in the project
+**War Room:** A term represents the decision and development phase in a meeting room while a software is producing by a team.
+**Onboarding:** The process of incorporating  new employees into an organization [4]
+**Scrum:** Scrum is a management and control process that cuts through complexity to focus on building products that meet business needs [8]
+**Workflow:** The series of activities that are necessary to complete a task [9]
+**Agile Development:** Agile software development is a conceptual framework for undertaking software engineering projects by minimizing risk and using short timeboxes 1 to 4 weeks [3]
+**Software Management:** Managing software processes by planning and leading. [10]
+**Dashboard:** An interface that monitorize some tools and information from multiple sources [11]
+**Framework:** A real or conceptual structure intended to serve as a support or guide for the building of something that expands the structure into something useful [12]
 
 ## 1.4. Overview of the Document 
 
