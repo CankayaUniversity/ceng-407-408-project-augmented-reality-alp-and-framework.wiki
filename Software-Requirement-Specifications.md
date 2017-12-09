@@ -63,8 +63,7 @@ H. İrem ÖGE 201311040
 [3.4.6. Security](#security)  
 [3.5. Safety Requirement](#safetyreq)  
 [4.      REFERENCES](#references)  
-<a name="headers"/>
-## Headers
+
 
 
 1.      INTRODUCTION
