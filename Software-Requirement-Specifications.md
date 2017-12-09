@@ -62,9 +62,12 @@ H. İrem ÖGE 201311040
 This document is the software requirement specification document for the project titled as “Augmented Reality Based Continuous Onboarding Framework”. This system is an application that assists developers to adopt more easily to their working environment, and ultimately improve the software development process and work more efficiently.
 
 <a name="purpose"/>
+
 ## 1.1. Purpose
 
 The purpose of this document is describing the Augmented Reality Based Continuous Onboarding Framework. Aim of the project is combining Augmented Reality (AR) and software development workflow process and providing continuous onboarding to software practitioners while performing their daily tasks. This document contains particularized information about the project and requirements of the project. The document indicates the recognized constraints and requested software functionalities. Furthermore, the SRS document explains how users collaborate with the application, and explains how concerns of the stakeholders are met. 
+
+<a name="scope"/>
 
 ## 1.2. Scope of Project
 
