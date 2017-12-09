@@ -271,18 +271,32 @@ Security is one of the key elements of the project, since HAVELSAN works on defe
 4.      REFERENCES
 
 [1] "Life cycle and process models", Coursehero.com, 2017. [Online]. Available: https://www.coursehero.com/file/p1bkcfg/A-structured-set-of-activities-required-to-develop-a-software-system/. [Accessed: 08- Dec- 2017].
-[2] A. Adenowo and B. Adenowo, "Software Engineering Methodologies: A Review of the Waterfall Model and ObjectOriented Approach", International Journal of Scientific & Engineering Research, , Issue 7,, vol. 4, no. 7, 2013.               
+
+[2] A. Adenowo and B. Adenowo, "Software Engineering Methodologies: A Review of the Waterfall Model and ObjectOriented Approach", International Journal of Scientific & Engineering Research, , Issue 7,, vol. 4, no. 7, 2013.   
+            
 [3] "Software Development Methodologies", Itinfo.am, 2017. [Online]. Available: http://www.itinfo.am/eng/software-development-methodologies/. [Accessed: 08- Dec- 2017].
+
 [4] "What Is Onboarding? - Best Practices & Process - White Paper", Icims.com, 2017. [Online]. Available: https://www.icims.com/resources/white-paper/onboarding. [Accessed: 08- Dec- 2017].
+
 [5] M. Kosa and M. Yilmaz, "Gamifying the Onboarding Process for Novice Software Practitioners", in Systems, Software and Services Process Improvement, 2016, pp. 242-248.
+
 [6] "3 Tips To Redesign Your Onboarding Process Into A Continuous Experience - eLearning Industry", eLearning Industry, 2017. [Online]. Available: https://elearningindustry.com/redesign-your-onboarding-process-into-a-continuous-experience-3-tips. [Accessed: 08- Dec- 2017].
+
 [7] Schuettel, Patrick (2017). The Concise Fintech Compendium. Fribourg: School of Management Fribourg/Switzerland.
+
 [8] "What is Scrum?", Scrum.org, 2017. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 08- Dec- 2017].
+
 [9] "What is workflow? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/workflow. [Accessed: 08- Dec- 2017].
+
 [10] J. Münch, O. Armbrust, M. Kowalczyk and M. Soto, Software process definition and management. [Place of publication not identified]: Springer, 2014.
+
 [11] "What is dashboard? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/dashboard. [Accessed: 08- Dec- 2017].
+
 [12] "What is framework? - Definition from WhatIs.com", WhatIs.com, 2017. [Online]. Available: http://whatis.techtarget.com/definition/framework. [Accessed: 08- Dec- 2017].
+
 [13] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
+
 [14] “Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
+
 [15] Suhag AK, Larik RS, Mangi GZ, Khan M, Abbasi SK, et al. (2016). Impact of Excessive Mobile Phone Usage on Human. Journal of Computer Science & Systems Biology, 9, 173-177. DOI:10.4172/jcsb.1000235.
 
