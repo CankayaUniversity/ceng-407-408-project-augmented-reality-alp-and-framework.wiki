@@ -123,16 +123,18 @@ System shall communicate with Team Foundation Server, Microsoft Outlook, and Exc
 ## 3.2. Functional Requirements
 ## 3.2.1. Home Screen Use Case
 
-Use Case: 
-		Login to the application
-		Exit from application
-	Diagram
+#### Use Case: 
+Login to the application
+Exit from application
+
+#### Diagram:
+
 ![](http://i67.tinypic.com/24njkf8.png)
 
 Figure 1: Home Screen Use Case Diagram
 
 	
-Brief Description
+#### Brief Description:
 Application opens, and the Home Screen welcomes all users.
 User enters username and password to login to the system.
 If username and password match, user logins to the system successfully.
@@ -144,13 +146,13 @@ If user selects “ Exit “ option, application will close.
 Unregister a user
 Register new user
 Define new meeting room
-#### Diagram
+#### Diagram:
 ![](http://i65.tinypic.com/j9ucyp.png)
 
 Figure 2: Administration Screen Use Case Diagram
 
 	
-#### Brief Description
+#### Brief Description:
 System does not accept users outside the company. Only admin can add a new user to the system. Developers, in other words standard users cannot have an access to this functionality. 
 1.This page opens after a successful login operation of the admin account.
  
@@ -173,16 +175,17 @@ System does not accept users outside the company. Only admin can add a new user 
 Another duty of the admin that is out of the digitalized system is to print and place the images to the corresponding user’s desk or to the entrance of meeting room.
 ## 3.2.3. Developer Screen Use Case
 
-	Use Case: 
-		Switch to the Orientation Mode
-		Switch to the War Room Mode
-	Diagram
+#### Use Case: 
+Switch to the Orientation Mode
+Switch to the War Room Mode
+
+#### Diagram:
 ![](http://i65.tinypic.com/2wqqt6w.png)
 
 Figure 3: Developer Screen Use Case Diagram
 	
-Brief Description
-	After successful login operation, developers can start to use system by choosing the related mode. System allows developers to choose the “ Orientation Mode “ or “ War Room Mode “.
+#### Brief Description:
+After successful login operation, developers can start to use system by choosing the related mode. System allows developers to choose the “ Orientation Mode “ or “ War Room Mode “.
 AR camera is opened on the screen. 
 User selects “Orientation Mode” or “War Room Mode”
 If “Orientation Mode” is selected, system switches to “Orientation Mode Use Case” 
@@ -190,33 +193,36 @@ If “War Room Mode” is selected, system switches to “War Room Mode Use Case
 
 ## 3.2.4. Orientation Mode Use Case 
 
-	Use Case: 
-		Scan image (includes get information)
-		View related information
+#### Use Case: 
+Scan image (includes get information)
+View related information
 Exit from orientation
-	Diagram
+
+#### Diagram:
 
 ![](http://i68.tinypic.com/2n0ihyh.png)
 
 Figure 4: Orientation Mode Use Case Diagram
-	Brief Description
-	In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers.
+#### Brief Description:
+
+In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers.
 Camera screen is opened.
 If  an image of a developer is detected by the camera, photograph/video, team information, and development ability of the chosen developer appear on the camera screen as an AR component.
 If user selects exit, screen turns back to developer mode.
 ## 3.2.5. War Room Mode Use Case
  
-Use Case: 
-		Scan image (includes get information)
+#### Use Case: 
+Scan image (includes get information)
 View related information
 Exit from war room
-	Diagram
+
+#### Diagram
 ![](http://i67.tinypic.com/14cxi6r.png)
 
 Figure 5: War Room Mode Use Case Diagram
 	
-	Brief Description
-	In this mode, user can access the information about the meeting room by scanning the unique image which belongs to selected meeting room. For every meeting room, a unique image is defined and exists in the system database. By scanning the related image, data about the meeting room will be displayed on the camera screen..
+#### Brief Description
+In this mode, user can access the information about the meeting room by scanning the unique image which belongs to selected meeting room. For every meeting room, a unique image is defined and exists in the system database. By scanning the related image, data about the meeting room will be displayed on the camera screen..
 Camera screen is opened.
 If  an image of meeting room is detected by the camera, brief information is displayed on the screen about the next meeting on that meeting room.
 If camera detects a unique image of the whiteboard after the meeting room is defined, the notes that are taken in the previous project meeting in this room will be displayed on the whiteboard.
