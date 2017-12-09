@@ -137,16 +137,28 @@ In Augmented Reality Based Continuous Onboarding Framework, there are 2 types of
 # 3.      REQUIREMENTS SPECIFICATION
 <a name="exintreq"/>
 
-## 3.1. External Interface Requirements 
+## 3.1. External Interface Requirements
+<a name="userint"/>
+ 
 ## 3.1.1. User interfaces
 The user interface will be worked on mobile devices.
+<a name="hardwareint"/>
+
 ## 3.1.2. Hardware interfaces
-The system will work on mobile devices, tablets, and AR compatible devices. 
+The system will work on mobile devices, tablets, and AR compatible devices.
+<a name="softwareint"/>
+ 
 ## 3.1.3. Software interfaces 
 There are no external software interface requirements.
+<a name="comint"/>
+
 ## 3.1.4. Communications interfaces
 System shall communicate with Team Foundation Server, Microsoft Outlook, and Exchange Server via an internet connection. Data shall be transferred from these servers to the mobile device that uses the system.
+<a name="funreq"/>
+
 ## 3.2. Functional Requirements
+<a name="homescreenusecase"/>
+
 ## 3.2.1. Home Screen Use Case
 
 #### Use Case: 
@@ -167,6 +179,8 @@ Figure 1: Home Screen Use Case Diagram
 3. If username and password match, user logins to the system successfully.
 4. After a successful login operation user is routed to the necessary screens according to his user type, either admin or developer and the screen for the type of the user is “Administration Screen “ or “Developer Screen”, respectively. 
 5. If user selects “ Exit “ option, application will close.
+<a name="adminscreenusecase"/>
+
 ## 3.2.2. Administration Screen Use Case
 
 #### Use Case: 
@@ -198,6 +212,8 @@ System does not accept users outside the company. Only admin can add a new user 
 5.3 System pulls the additional up-to-date data from the data source servers
 
 Another duty of the admin that is out of the digitalized system is to print and place the images to the corresponding user’s desk or to the entrance of meeting room.
+<a name="devscreenusecase"/>
+
 ## 3.2.3. Developer Screen Use Case
 
 #### Use Case: 
@@ -216,6 +232,7 @@ After successful login operation, developers can start to use system by choosing
 2. User selects “Orientation Mode” or “War Room Mode”
 3. If “Orientation Mode” is selected, system switches to “Orientation Mode Use Case” 
 4. If “War Room Mode” is selected, system switches to “War Room Mode Use Case” 
+<a name="orimodeusecase"/>
 
 ## 3.2.4. Orientation Mode Use Case 
 
@@ -239,6 +256,8 @@ In this mode, user can access the profile information of the developer by scanni
 1. Camera screen is opened.
 2. If  an image of a developer is detected by the camera, photograph/video, team information, and development ability of the chosen developer appear on the camera screen as an AR component.
 3. If user selects exit, screen turns back to developer mode.
+<a name="warroommodeusecase"/>
+
 ## 3.2.5. War Room Mode Use Case
  
 #### Use Case: 
@@ -259,27 +278,47 @@ In this mode, user can access the information about the meeting room by scanning
 2. If  an image of meeting room is detected by the camera, brief information is displayed on the screen about the next meeting on that meeting room.
 3. If camera detects a unique image of the whiteboard after the meeting room is defined, the notes that are taken in the previous project meeting in this room will be displayed on the whiteboard.
 4. If user selects exit, screen turns back to developer mode.
+<a name="perreq"/>
 
 ## 3.3. Performance Requirement
 System’s visual must run smoothly without any latency to keep the level of immersion high. This requirement is depended on many aspects of the user mobile device/tablet. System will be developed by using Unity3D and Vuforia; therefore, versions of Unity3D and Vuforia must support the mobile devices’/tablets’ OS. Unity3D version must be the latest version (2017.2+). For Vuforia to be worked on mobile devices/tablets; Android OS must be 4.1.x+, IOS must be 9+ [14].
+<a name="softwaresysatt"/>
+
 ## 3.4. Software System attributes
+<a name="portability"/>
 
 ## 3.4.1. Portability 
 Augmented Reality Based Continuous Onboarding Framework is designed for mobile devices/tablets using Unity3D and Vuforia. Unity3D supports many of the mobile devices/tablets, so system can be used mobile devices/tablets if their OS versions are supported.
+<a name="performance"/>
+
 ## 3.4.2. Performance
 The distance between the camera and the image shall not be more than 0.5 meters to scan. Scan operation shall not be last more than 10 seconds.
+<a name="usabilitiy"/>
+
 ## 3.4.3. Usability
-The software is planned to be used by software engineers whom are expected to be experienced mobile device and application users. Even so, the usability should be as simple as possible since the screen of a mobile device is not big enough to place many information. New users are able to learn using the system in 5-15 minutes. 
+The software is planned to be used by software engineers whom are expected to be experienced mobile device and application users. Even so, the usability should be as simple as possible since the screen of a mobile device is not big enough to place many information. New users are able to learn using the system in 5-15 minutes.
+<a name="availability"/>
+ 
 ## 3.4.4. Availability
 System shall be available to all its users in the company building. As long as the Team Foundation Server and Outlook server of the company are operational, system shall be able to collect with the accurate data from these servers. The servers and the internet connection of the device that uses the system shall be available while the system is working.
+<a name="scalability"/>
+
 ## 3.4.5. Scalability
 Multiple users can use the system with their own mobile devices, tablets and AR compatible devices. The first version of the system is planned to be used by a team of 4-6 people.
+<a name="security"/>
+
 ## 3.4.6. Security
-Security is one of the key elements of the project, since HAVELSAN works on defense industry, therefore company has strict rules about confidentiality. There shall be no login to the system other than the employees of the company. Also, standard users shall not access to the admin authorization pages. 
+Security is one of the key elements of the project, since HAVELSAN works on defense industry, therefore company has strict rules about confidentiality. There shall be no login to the system other than the employees of the company. Also, standard users shall not access to the admin authorization pages.
+
+<a name="safetyreq"/>
+ 
 ## 3.5. Safety Requirement
 Since the system is working on mobile devices/tablets and AR devices, user must be careful while they are moving around. System may show them virtual objects or images or texts which are not real but these virtual objects, images and texts may appear on real objects. While using the system, users may not notice the real objects and these object can cause injuries. Therefore, while looking at the screen and moving, user should watch out the area and take his eyes off the screen in every few seconds to check the real environment.
 
 As it is known, too much mobile device exposure can cause occurrence of some symptoms of radiation such as headache, insomnia, tiredness, sleep disruption, eye strain and many more [15].
+
+<a name="references"/>
+
 # 4.      REFERENCES
 
 [1] "Life cycle and process models", Coursehero.com, 2017. [Online]. Available: https://www.coursehero.com/file/p1bkcfg/A-structured-set-of-activities-required-to-develop-a-software-system/. [Accessed: 08- Dec- 2017].
