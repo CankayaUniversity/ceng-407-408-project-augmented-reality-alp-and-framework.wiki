@@ -127,6 +127,7 @@ Use Case:
 		Login to the application
 		Exit from application
 	Diagram
+![](http://i67.tinypic.com/24njkf8.png)
 
 Figure 1: Home Screen Use Case Diagram
 
@@ -176,6 +177,7 @@ Another duty of the admin that is out of the digitalized system is to print and 
 		Switch to the Orientation Mode
 		Switch to the War Room Mode
 	Diagram
+![](http://i65.tinypic.com/2wqqt6w.png)
 
 Figure 3: Developer Screen Use Case Diagram
 	
@@ -194,7 +196,8 @@ If “War Room Mode” is selected, system switches to “War Room Mode Use Case
 Exit from orientation
 	Diagram
 
-	
+![](http://i68.tinypic.com/2n0ihyh.png)
+
 Figure 4: Orientation Mode Use Case Diagram
 	Brief Description
 	In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers.
@@ -208,7 +211,8 @@ Use Case:
 View related information
 Exit from war room
 	Diagram
-	
+![](http://i67.tinypic.com/14cxi6r.png)
+
 Figure 5: War Room Mode Use Case Diagram
 	
 	Brief Description
