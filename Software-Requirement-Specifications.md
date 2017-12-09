@@ -258,8 +258,8 @@ Multiple users can use the system with their own mobile devices, tablets and AR 
 ## 3.4.6. Security
 Security is one of the key elements of the project, since HAVELSAN works on defense industry, therefore company has strict rules about confidentiality. There shall be no login to the system other than the employees of the company. Also, standard users shall not access to the admin authorization pages. 
 ## 3.5. Safety Requirement
-	Since the system is working on mobile devices/tablets and AR devices, user must be careful while they are moving around. System may show them virtual objects or images or texts which are not real but these virtual objects, images and texts may appear on real objects. While using the system, users may not notice the real objects and these object can cause injuries. Therefore, while looking at the screen and moving, user should watch out the area and take his eyes off the screen in every few seconds to check the real environment .
-	As it is known, too much mobile device exposure can cause occurrence of some symptoms of radiation such as headache, insomnia, tiredness, sleep disruption, eye strain and many more [15].
+Since the system is working on mobile devices/tablets and AR devices, user must be careful while they are moving around. System may show them virtual objects or images or texts which are not real but these virtual objects, images and texts may appear on real objects. While using the system, users may not notice the real objects and these object can cause injuries. Therefore, while looking at the screen and moving, user should watch out the area and take his eyes off the screen in every few seconds to check the real environment .
+As it is known, too much mobile device exposure can cause occurrence of some symptoms of radiation such as headache, insomnia, tiredness, sleep disruption, eye strain and many more [15].
 # 4.      REFERENCES
 
 [1] "Life cycle and process models", Coursehero.com, 2017. [Online]. Available: https://www.coursehero.com/file/p1bkcfg/A-structured-set-of-activities-required-to-develop-a-software-system/. [Accessed: 08- Dec- 2017].
