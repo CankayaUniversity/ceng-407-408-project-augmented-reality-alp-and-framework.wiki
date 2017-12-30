@@ -1,7 +1,7 @@
 
 # Augmented Reality Based Continuous Onboarding Framework
    
-## Software Design Document Version 1.3
+## Software Design Document Version 1
 ***
 
 
