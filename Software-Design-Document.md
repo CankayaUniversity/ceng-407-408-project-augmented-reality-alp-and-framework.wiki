@@ -199,18 +199,32 @@ This part of the document will be determined and completed later.
 # 5. REFERENCES
 
 [1] "What Is Onboarding? - Best Practices & Process - White Paper", Icims.com, 2017. [Online]. Available: https://www.icims.com/resources/white-paper/onboarding. [Accessed: 08- Dec- 2017].
+
 [2] M. Kosa and M. Yilmaz, "Gamifying the Onboarding Process for Novice Software Practitioners", in Systems, Software and Services Process Improvement, 2016, pp. 242-248.
+
 [3] "3 Tips To Redesign Your Onboarding Process Into A Continuous Experience - eLearning Industry", eLearning Industry, 2017. [Online]. Available: https://elearningindustry.com/redesign-your-onboarding-process-into-a-continuous-experience-3-tips. [Accessed: 08- Dec- 2017].
+
 [4]“Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
+
 [5]"Unity - Products", Unity, 2017. [Online]. Available: https://unity3d.com/unity. [Accessed: 18- Nov- 2017].
+
 [6] Schuettel, Patrick (2017). The Concise Fintech Compendium. Fribourg: School of Management Fribourg/Switzerland.
+
 [7] "What is Scrum?", Scrum.org, 2017. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 08- Dec- 2017].
+
 [8] "What is workflow? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/workflow. [Accessed: 08- Dec- 2017].
+
 [9] "Software Development Methodologies", Itinfo.am, 2017. [Online]. Available: http://www.itinfo.am/eng/software-development-methodologies/. [Accessed: 08- Dec- 2017].
+
 [10] J. Münch, O. Armbrust, M. Kowalczyk and M. Soto, Software process definition and management. [Place of publication not identified]: Springer, 2014.
+
 [11] "What is dashboard? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/dashboard. [Accessed: 08- Dec- 2017].
+
 [12] "What is framework? - Definition from WhatIs.com", WhatIs.com, 2017. [Online]. Available: http://whatis.techtarget.com/definition/framework. [Accessed: 08- Dec- 2017].
+
 [13] "What is Technical Debt? The History and Definition", Praxent, 2017. [Online]. Available: https://praxent.com/blog/brief-history-technical-debt. [Accessed: 28- Dec- 2017].
+
 [14] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
+
 [15] C. Kirner, C. Cerqueira and T. Gonçalves Kirner, "Using Augmented Reality Artifacts in Education and Cognitive Rehabilitation", in Virtual Reality in Psychological, Medical and Pedagogical Applications, C. Eichenberg, Ed. InTech, 2012.
 
