@@ -139,7 +139,7 @@ Work package 6, in the delivery phase, the project will be evaluated by project 
 
 ## 2.1.1 Class Diagram
 
-![](http://i68.tinypic.com/2mxg5nd.jpg)
+![](http://i64.tinypic.com/23kuamo.jpg)
 
 _Figure 2: Class Diagram_
 
@@ -183,7 +183,7 @@ This screen is available for developers only. In this mode, user can access the 
 
 ## 2.3. Activity Diagram
 
-![](http://i66.tinypic.com/2djyzy9.png)
+![](http://i63.tinypic.com/2880cuv.png)
 
 _Figure 4: Activity Diagram_
 
