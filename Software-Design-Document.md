@@ -48,7 +48,7 @@ H. İrem ÖGE 201311040
 [4.1. Overview of Interface](#overviewofinterface)   
 [4.1.1. Orientation Mode Design](#ormodedesign)   
 [4.1.2. War Room Mode Design](#warmodedesign)  
-[4.2. Screen Images](#screenimages)
+[4.2. Screen Images](#screenimages)   
 [4.3. Screen Objects and Actions](#scrobjact)  
 [5.      REFERENCES](#references)
 
