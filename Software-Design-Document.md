@@ -149,7 +149,7 @@ Figure 2, displays the information about the connections between system attribut
 
 ## 2.2 Architecture Design of System
 
-![](http://i67.tinypic.com/2pzk0ew.png)
+![](http://i67.tinypic.com/34goy9t.png)
 
 _Figure 3: Modularization of System_
 
@@ -261,13 +261,13 @@ If the system is on the War Room Mode, user scans the identifier image on the me
 
 ## 4.2. Screen Images
 
-![](http://i67.tinypic.com/fjg3mh.png)
+![](http://i68.tinypic.com/wb6now.png)
 
 _Picture 1: Sample interface design from the Orientation Mode_
 
 In the Orientation Mode, when user scans the unique image of some colleague and continues with the show information button, a window like Picture 1 that has the entries about selected developer’s photograph, name, title, department, team, some personal information, speciality and current works of the person. Picture 1 is an interface sample that we planned to use as the general screen design when the target image of a developer is scanned and identified in Orientation Mode.
 
-![](http://i66.tinypic.com/w1y6vs.png)
+![](http://i65.tinypic.com/2vskv92.png)
 
 _Picture 2:Sample interface design from the War Room Mode_
 
