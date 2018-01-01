@@ -326,5 +326,3 @@ This part of the document will be determined and completed later.
 
 [14] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
 
-[15] C. Kirner, C. Cerqueira and T. Gonçalves Kirner, "Using Augmented Reality Artifacts in Education and Cognitive Rehabilitation", in Virtual Reality in Psychological, Medical and Pedagogical Applications, C. Eichenberg, Ed. InTech, 2012.
-
