@@ -85,6 +85,21 @@ For the development, we have chosen Vuforia [4] integrated with Unity 3D platfor
 
 ## 1.3. Glossary
 
+| Term  | Definition |
+| ------------- | ------------- |
+| **Augmented Reality (AR)**  | Augmented reality (AR) is a live direct or indirect view of a physical, real-world environment whose elements are "augmented" by computer-generated or extracted real-world sensory input such as sound, video, graphics, haptics or GPS data [6] |
+| **Stakeholder** |  A person who has interest or concern in the project  |
+| **War Room**  | A term represents the decision and development phase in a meeting room while a software is producing by a team.  |
+| **Onboarding**  | The process of incorporating  new employees into an organization [1] |
+| **Scrum**  |  Scrum is a management and control process that cuts through complexity to focus on building products that meet business needs [7]  |
+| **Workflow**  | The series of activities that are necessary to complete a task [8]  |
+| **Agile Development**  | Agile software development is a conceptual framework for undertaking software engineering projects by minimizing risk and using short timeboxes 1 to 4 weeks [9] |
+| **Software Management**  | Managing software processes by planning and leading. [10]  |
+| **Dashboard**  | An interface that monitorize some tools and information from multiple sources [11] |
+| **Framework**  | A real or conceptual structure intended to serve as a support or guide for the building of something that expands the structure into something useful [12]  |
+| **Technical Debt**  | The consequence of implementing partial or quick software development solutions instead of time-consuming, yet more effective, long-term solutions [13]  |
+
+
 <a name="overview"/>
 
 ## 1.4. Overview of the Document
