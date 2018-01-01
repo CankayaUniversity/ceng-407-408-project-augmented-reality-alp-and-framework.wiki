@@ -29,7 +29,8 @@ H. İrem ÖGE 201311040
 [1.4. Overview of the Document](#overview)
 [1.5. Motivation](#motivation)  
 [2.      ARCHITECTURE DESIGN](#archdesign)  
-[2.1.   System Design Approach](#designapproach)    
+[2.1.   System Design Approach](#designapproach)
+[2.1.1.   Class Diagram](#usermanagement)    
 [2.2.   Architecture Design of System](#archdesignsys)
 [2.2.1.   User Management](#usermanagement)
 [2.2.2.   Activity Mode](#activitymode)
@@ -101,4 +102,115 @@ We have chosen Vuforia which is the tool that has the most resources online in a
 During development process of this project we are planning to use scrum, which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology, which is incremental and iterative. Development process consists of sprints that include its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes, which is called daily stand up meeting. In scrum, there are three main roles that are product owner, scrum master and development team. Product owner demands requirements; scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems, which occur during process, can be negotiated immediately due to daily stand up meetings [14]. Furthermore, agility is a high priority for our AR application, since AR is a new technology for industry. The examples and resources are not enough to analyze or observe the development phase of an AR application. Therefore, many problems can occur during development process due to lack of experience. Instead of getting the fully worked product at the end of the development phase, producing small working parts of the system will be more beneficial to decrease the technical debt [13]. In the light of these facts, to take the advantage of early diagnosis of problems, and control the process properly, scrum is suitable for development of this project.
 
 
+The tasks in the Gantt chart (Figure 1) as follows;
+
+The work plan item 1 is the research period of the literature related to the project to be studied. In this process, information about the related issues and projects related to this subject will be investigated. Topics to be investigated are: augmented reality in education, augmented reality in tourism, augmented reality in defense, automotive, entertainment fields, in marketing-sales, three-dimensional modeling, features of Vuforia and Unity3D software. In addition, a meeting will be held with company employees to determine the basic functions.
+
+During the work package 2, we work on the user profile displaying scenario, which is the first basic function to be used in the project, with using Unity 3D and Vuforia's augmented reality features. With Vuforia's image recognizing feature [4], users will be able to scan unique images that belongs to developers in the system database. Applications such as Team Foundation Server, Microsoft Outlook will be used to take data. User profile information will be displayed on the camera screen. After this package, we will obtain a small version of the application that can perform orientation mode.
+
+During work package 3, we work on the war room screen, which is another main function of the project. The features that expected to be saved and shown in the war room will be fully clarified and layout arrangements will be made on the screen. In the same way, data collection from sources and saving of data related to the meeting room will be carried out. Designs and improvements of the items to be shown on the screen will be made. In addition, the tests of the progresses will be made. After this package, we will get a version of the application that can perform orientation mode and war room mode.
+
+During work package 4, our plan is creating harmonization of the three-dimensional models and scenarios. First, the general parts of the system will be designed. The reason for this is that the first step is to start coding on a ready system base. Flow diagrams are created for coding and try to create the most appropriate code fragments for the entire duration. C # language, which is an advanced language for coding, is considered. Another reason is that it is compatible with the Unity3D program. At this stage, a product of a usable size will be obtained.
+
+In the work package 5, in the test phase, all the code fragments written are subjected to unit tests and all the models and designs are checked. Apart from these, usability tests are carried out while the system is used on the user volume. At the end of these tests, corrections and improvements will be made. In addition, the results from the tests will be expressed mathematically and according to these results, what kind of changes are needed in the system will be determined and changes will be made.
+
+Work package 6, in the delivery phase, the project will be evaluated by project team, academic advisor and collaborating institution consultants.
+
+## 2.1.1 Class Diagram
+
+Figure 2, displays the information about the connections between system attributes. System performs the task according to the modeID in AR Mode class. AR Mode class manages the mode that the system will work according to user’s selection. AR User class is the class that represents functions of the actor of the system. User selects a mode and views the information about the object according to the type of the objects which are either another user or a meeting room. AR frame tracks environment in both modes. This class gets the information about scanned image and creates the augmented content. AR Anchor class is incorporated with AR Frame and according to the augmented content from AR Frame, it locates the content according to world location.
+
+## 2.2 Architecture Design of System
+
+According to structured modularity in figure 3, system consists of two main modules which are user management module and activity mode module. User management module contains the functionality of profile authorization which controls and navigates users through system usage lifetime. The second module is activity mode module which comprises orientation mode and the war room mode of the system. These two submodules have their own functionalities as environment tracking, positioning and orientation of real world data and mixing virtual content.
+
+In augmented reality, we change the real world data with adding some virtual data and represent this mixed content to user. AR mechanism begins to work with getting the real world data through camera or sensors. After that, positioning and adaptation are done and data is ready to processing. Processing of the data is the most crucial part for developing an AR application. Changing the real world data is done in this step and mixed with virtual information. In the last step, content of mixed reality is represented to the user as video output.
+
+## 2.2.1. User Management
+
+This system is available for both standard users and admin user. Standard users are the developers who working on software development. Developers can login, use orientation and war room mode, and exit from the system. On the other hand, admin user can register and unregister a user, define a new war room. First, user should run the application and login page is opened first. User is expected to be registered to the system by admin, so that he/she can login to the system. By inputting a valid username and password, user logins to the system and navigated to related page according to her/his authorization rights. Developers are navigated to developer screen, and from there they can continue with orientation mode or war room mode. Admin user is navigated to administration screen, and from there s/he can continue with unregistering a user, registering a user or defining a new war room. Users can exit from the system with selecting exit option. When there is a database connection error, system can fail to login with giving an exception error with description.
+
+## 2.2.2 Activity Mode
+
+## 2.2.2.1 Orientation Mode
+
+This screen is available for developers only. In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. User must be logged in and switched to the orientation mode before accessing. Camera screen is opened and environment is observed from the screen and application does environment tracking functionality. User basically tries to determine an AR target to get an information about a person. After determining a target, user scan the unique image which belongs to the target developer to get information about her/him. User sees these information on the screen mixed with augmented reality components. After information is seen, user can scan a new image or can exit from the orientation mode by selecting exit option. When there is a database connection error, system can fail to login with giving an exception error with description.
+
+## 2.2.2.2 War Room Mode
+
+This screen is available for developers only. In this mode, user can access the information about the meeting room by scanning the unique image which belongs to selected meeting room. By scanning the related image, data about the meeting room will be displayed on the camera screen. User must be logged in and switched to the war room mode before accessing. Camera screen is opened and environment is observed from the screen and application does environment tracking functionality. User’s aim is scanning a unique image of a meeting room. By scanning the unique image of determined meeting room, user can see brief information about the next meeting on that meeting room on the screen mixed with augmented reality components. After the meeting room is defined, with scanning the unique image of the whiteboard in the room, user can see the notes that are taken in the previous project meeting. User can exit from the war room mode by selecting exit option.
+
+## 2.3. Activity Diagram
+
+Figure 4 shows how the system works as an activity diagram. When the user open the application, login form will open. After a successful login, user chooses the mode to use the system whether Orientation Mode or War Room Mode. After the mode is selected, user navigates the system according to selected mode. After the mode is selected, AR functions are involved. Environment tracking is started. The environment that the camera sees is seen on the screen until a a unique trackable image that is in the AR database is detected. If the trackable image is detected, interaction with the mobile device and the environment is started. Corresponding data is retrieved from the servers and these data is placed to the environment by the AR anchors which gets the world location and place the components into that location. After that, mixed reality experience is started and user sees the real environment with the augmented reality components through the camera screen.
+
+# 3. USE CASE REALIZATIONS
+
+## 3.1. Brief Description of Figure 5
+
+Components of Augmented Reality Based Continuous Onboarding Project are shown in Figure 5. The designed systems of the simulation are displayed in the block diagram in the figure. There five main components of the system and their sub-modules.
+
+## 3.1.1. Graphical User Interface (GUI)
+
+GUI module consists of the general design of the system. It manages and guides the user interactions with the system. There are two submodules of it and these are Main Menu that guides the user in the system, and Pause Menu that when the system is waiting for the response of the user.
+
+## 3.1.2. Environment
+
+Environment module represents the environment that the application is used. There are two submodules of environment and these are Orientation Mode and War Room Mode. Orientation Mode takes place in the office environment and War Room Mode takes place in meeting room. Also their submodule is Image Target which is placed in the real environment for AR frame to detect and get the information.
+
+## 3.1.3. Data Source
+
+Data source module consists of the data that the system retrieves from servers to use in the two modes of the system. These modes are Orientation mode and War Room Mode. The data that is needed change according to these modes. Therefore there are two submodules of Data Source module.
+
+## 3.1.4. AR Mechanism
+
+AR Mechanism module is responsible for the functionalities of an augmented reality system. Its submodules are AR Frame, AR Anchor, and AR Displays. AR Frame tracks environment to detect an AR target. AR Anchor gets the locations and locates the AR displays according to world location.
+
+## 3.1.5. User
+
+User module is to determine the abilities of user. User can interact with the system using the functions of its class. After these interactions user gets the desired information from the system.
+
+# 4. GRAPHICAL INTERFACE DESIGN
+
+In this project, some augmented reality based virtual objects, texts, and etc. are placed on the screen of a device via the camera as if the objects were in the real environment.
+
+## 4.1. Overview of Interface
+
+User enters to the system from his/her account. After login, the camera screen opens and the actual environment is seen through the camera on the screen. There are some instructions on the screen to guide the user. First, user chooses whether the application will be on “Orientation Mode” or “ War Room Mode” by touching the screen. User follows the office environment from the screen.
+
+## 4.1.2. Orientation Mode Design
+
+If the system is on the Orientation Mode, user looks for the identifier image on the employees desks. When an image has matched from the database of the system, there will be seen a virtual button to extend the information about the owner of the desk. If the user presses that button to extend, first thing user sees is photograph, name, position, team, some personal information, speciality and current works of the person, that is the owner of the identifier image and position and department that he works on.
+
+## 4.1.3. War Room Mode Design
+
+If the system is on the War Room Mode, user scans the identifier image on the meeting room to the camera. The options menu to choose which meeting information to choose is displayed on the screen. Options are shown as meeting name and meeting date. After user chooses the meeting, meeting information is shown as project name, version of the project, and scrum board information is displayed on the whiteboard of the meeting room through the camera screen.
+
+## 4.2. Screen Images
+
+In the Orientation Mode, when user scans the unique image of some colleague and continues with the show information button, a window like Picture 1 that has the entries about selected developer’s photograph, name, title, department, team, some personal information, speciality and current works of the person. Picture 1 is an interface sample that we planned to use as the general screen design when the target image of a developer is scanned and identified in Orientation Mode.
+
+In the War Room Mode, when user scans the unique image meeting room and continues with the show information button, a window like Picture 2 that has the entries about project name, version of the project, and scrum board information is displayed on the whiteboard of the meeting room through the camera screen. Picture 2 is the sample interface of the War Room Mode after the meeting room target image is scanned and identified by the system and the whiteboard is detected in the meeting room.
+
+## 4.3. Screen Objects and Actions
+
+This part of the document will be determined and completed later.
+
+# 5. REFERENCES
+
+[1] "What Is Onboarding? - Best Practices & Process - White Paper", Icims.com, 2017. [Online]. Available: https://www.icims.com/resources/white-paper/onboarding. [Accessed: 08- Dec- 2017].
+[2] M. Kosa and M. Yilmaz, "Gamifying the Onboarding Process for Novice Software Practitioners", in Systems, Software and Services Process Improvement, 2016, pp. 242-248.
+[3] "3 Tips To Redesign Your Onboarding Process Into A Continuous Experience - eLearning Industry", eLearning Industry, 2017. [Online]. Available: https://elearningindustry.com/redesign-your-onboarding-process-into-a-continuous-experience-3-tips. [Accessed: 08- Dec- 2017].
+[4]“Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
+[5]"Unity - Products", Unity, 2017. [Online]. Available: https://unity3d.com/unity. [Accessed: 18- Nov- 2017].
+[6] Schuettel, Patrick (2017). The Concise Fintech Compendium. Fribourg: School of Management Fribourg/Switzerland.
+[7] "What is Scrum?", Scrum.org, 2017. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 08- Dec- 2017].
+[8] "What is workflow? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/workflow. [Accessed: 08- Dec- 2017].
+[9] "Software Development Methodologies", Itinfo.am, 2017. [Online]. Available: http://www.itinfo.am/eng/software-development-methodologies/. [Accessed: 08- Dec- 2017].
+[10] J. Münch, O. Armbrust, M. Kowalczyk and M. Soto, Software process definition and management. [Place of publication not identified]: Springer, 2014.
+[11] "What is dashboard? - Definition from WhatIs.com", SearchCIO, 2017. [Online]. Available: http://searchcio.techtarget.com/definition/dashboard. [Accessed: 08- Dec- 2017].
+[12] "What is framework? - Definition from WhatIs.com", WhatIs.com, 2017. [Online]. Available: http://whatis.techtarget.com/definition/framework. [Accessed: 08- Dec- 2017].
+[13] "What is Technical Debt? The History and Definition", Praxent, 2017. [Online]. Available: https://praxent.com/blog/brief-history-technical-debt. [Accessed: 28- Dec- 2017].
+[14] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
+[15] C. Kirner, C. Cerqueira and T. Gonçalves Kirner, "Using Augmented Reality Artifacts in Education and Cognitive Rehabilitation", in Virtual Reality in Psychological, Medical and Pedagogical Applications, C. Eichenberg, Ed. InTech, 2012.
 
