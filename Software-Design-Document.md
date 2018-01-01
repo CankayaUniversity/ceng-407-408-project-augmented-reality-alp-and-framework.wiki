@@ -118,6 +118,7 @@ We have chosen Vuforia which is the tool that has the most resources online in a
 During development process of this project we are planning to use scrum, which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology, which is incremental and iterative. Development process consists of sprints that include its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes, which is called daily stand up meeting. In scrum, there are three main roles that are product owner, scrum master and development team. Product owner demands requirements; scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems, which occur during process, can be negotiated immediately due to daily stand up meetings [14]. Furthermore, agility is a high priority for our AR application, since AR is a new technology for industry. The examples and resources are not enough to analyze or observe the development phase of an AR application. Therefore, many problems can occur during development process due to lack of experience. Instead of getting the fully worked product at the end of the development phase, producing small working parts of the system will be more beneficial to decrease the technical debt [13]. In the light of these facts, to take the advantage of early diagnosis of problems, and control the process properly, scrum is suitable for development of this project.
 
 ![Figure 1: Gantt Chart](http://i63.tinypic.com/xp3t5k.jpg)
+
 _Figure 1: Gantt Chart_
 
 The tasks in the Gantt chart (Figure 1) as follows;
@@ -139,6 +140,7 @@ Work package 6, in the delivery phase, the project will be evaluated by project 
 ## 2.1.1 Class Diagram
 
 ![](http://i68.tinypic.com/2mxg5nd.jpg)
+
 _Figure 2: Class Diagram_
 
 Figure 2, displays the information about the connections between system attributes. System performs the task according to the modeID in AR Mode class. AR Mode class manages the mode that the system will work according to user’s selection. AR User class is the class that represents functions of the actor of the system. User selects a mode and views the information about the object according to the type of the objects which are either another user or a meeting room. AR frame tracks environment in both modes. This class gets the information about scanned image and creates the augmented content. AR Anchor class is incorporated with AR Frame and according to the augmented content from AR Frame, it locates the content according to world location.
@@ -148,6 +150,7 @@ Figure 2, displays the information about the connections between system attribut
 ## 2.2 Architecture Design of System
 
 ![](http://i67.tinypic.com/2pzk0ew.png)
+
 _Figure 3: Modularization of System_
 
 According to structured modularity in figure 3, system consists of two main modules which are user management module and activity mode module. User management module contains the functionality of profile authorization which controls and navigates users through system usage lifetime. The second module is activity mode module which comprises orientation mode and the war room mode of the system. These two submodules have their own functionalities as environment tracking, positioning and orientation of real world data and mixing virtual content.
@@ -181,6 +184,7 @@ This screen is available for developers only. In this mode, user can access the 
 ## 2.3. Activity Diagram
 
 ![](http://i66.tinypic.com/2djyzy9.png)
+
 _Figure 4: Activity Diagram_
 
 Figure 4 shows how the system works as an activity diagram. When the user open the application, login form will open. After a successful login, user chooses the mode to use the system whether Orientation Mode or War Room Mode. After the mode is selected, user navigates the system according to selected mode. After the mode is selected, AR functions are involved. Environment tracking is started. The environment that the camera sees is seen on the screen until a a unique trackable image that is in the AR database is detected. If the trackable image is detected, interaction with the mobile device and the environment is started. Corresponding data is retrieved from the servers and these data is placed to the environment by the AR anchors which gets the world location and place the components into that location. After that, mixed reality experience is started and user sees the real environment with the augmented reality components through the camera screen.
@@ -190,6 +194,7 @@ Figure 4 shows how the system works as an activity diagram. When the user open t
 # 3. USE CASE REALIZATIONS
 
 ![](http://i63.tinypic.com/2jfzw45.png)
+
 _Figure 5 Use Case Realization Diagram_
 
 <a name="fig5desc"/>
@@ -257,11 +262,13 @@ If the system is on the War Room Mode, user scans the identifier image on the me
 ## 4.2. Screen Images
 
 ![](http://i67.tinypic.com/fjg3mh.png)
+
 _Picture 1: Sample interface design from the Orientation Mode_
 
 In the Orientation Mode, when user scans the unique image of some colleague and continues with the show information button, a window like Picture 1 that has the entries about selected developer’s photograph, name, title, department, team, some personal information, speciality and current works of the person. Picture 1 is an interface sample that we planned to use as the general screen design when the target image of a developer is scanned and identified in Orientation Mode.
 
 ![](http://i66.tinypic.com/w1y6vs.png)
+
 _Picture 2:Sample interface design from the War Room Mode_
 
 In the War Room Mode, when user scans the unique image meeting room and continues with the show information button, a window like Picture 2 that has the entries about project name, version of the project, and scrum board information is displayed on the whiteboard of the meeting room through the camera screen. Picture 2 is the sample interface of the War Room Mode after the meeting room target image is scanned and identified by the system and the whiteboard is detected in the meeting room.
