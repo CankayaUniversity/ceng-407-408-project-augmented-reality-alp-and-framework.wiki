@@ -8,6 +8,7 @@
 ##### Co-Advisor: Dr. Eray TÜZÜN
 
 [Project Website](https://augmentedrealitybcof.wordpress.com/) 
+[Project Work Plan](https://docs.google.com/spreadsheets/d/1P5TxLJMUZ1dMn1_kqN2VDZmrYakFT1bxWgWVRkJ6Wt8/edit?usp=sharing) 
 
 ***
 
