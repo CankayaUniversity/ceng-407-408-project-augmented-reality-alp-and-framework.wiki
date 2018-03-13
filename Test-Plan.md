@@ -1,8 +1,28 @@
+# Augmented Reality Based Continuous Onboarding Framework
+   
+## Software Design Document Version 1
+***
 
 
-Table of Contents
 
-INTRODUCTION	4
+   
+
+Advisor: Assist. Prof. Dr. Murat YILMAZ  
+Co-Advisor: Dr. Eray TÜZÜN  
+
+
+
+
+İpek OHRİ 201311038  
+Bora ORKUN 201311039  
+H. İrem ÖGE 201311040
+
+
+
+### Table of Contents  
+
+
+[1.INTRODUCTION](#introduction)
 Version Control	4
 Overview	4
 Scope	4
@@ -70,8 +90,16 @@ WRM.SMV	20
 
 
 
-INTRODUCTION
-Version Control
+# 1. INTRODUCTION
+
+## 1.1 Version Control
+
+| Version No  | Description of Changes | Data |
+| ------------- | ------------- | ------------- |
+| 1.0  | First Version | March 13, 2018 |
+| |   | |
+|  | | |
+
 Version No
 Description of Changes
 Date
