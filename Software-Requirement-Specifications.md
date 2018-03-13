@@ -38,8 +38,8 @@ H. İrem ÖGE 201311040
 [3.1.4. Communications interfaces](#comint)  
 [3.2. Functional Requirements](#funreq)  
 [3.2.1. Home Screen Use Case](#homescreenusecase)  
-[3.2.2. Administration Screen Use Case](#adminscreenusecase)  
-[3.2.3. Developer Screen Use Case](#devscreenusecase)  
+[3.2.2. Main Menu Use Case](#mainmenuusecase)  
+[3.2.3. Pause Menu Use Case](#pausemenuusecase)  
 [3.2.4. Orientation Mode Use Case](#orimodeusecase)  
 [3.2.5. War Room Mode Use Case](#warroommodeusecase)  
 [3.3. Performance Requirement](#perreq)  
@@ -60,6 +60,7 @@ H. İrem ÖGE 201311040
 # 1. INTRODUCTION 
 
 This document is the software requirement specification document for the project titled as “Augmented Reality Based Continuous Onboarding Framework”. This system is an application that assists developers to adopt more easily to their working environment, and ultimately improve the software development process and work more efficiently.
+
 
 <a name="purpose"/>
 
@@ -93,6 +94,7 @@ By creating a combination of augmented reality (AR) with software development wo
 | **Software Management**  | Managing software processes by planning and leading. [10]  |
 | **Dashboard**  | An interface that monitorize some tools and information from multiple sources [11] |
 | **Framework**  | A real or conceptual structure intended to serve as a support or guide for the building of something that expands the structure into something useful [12]  |
+| **Scrum Board**  | Visual display of the progress of the Scrum team during development process [13]  |
 
 <a name="overview"/>
 
@@ -126,11 +128,9 @@ During development process of this project we are planning to use scrum which is
 <a name="userchar"/>
  
 ## 2.2. User Characteristic
-In Augmented Reality Based Continuous Onboarding Framework, there are 2 types of users interact with the system: developers and admins.
+In Augmented Reality Based Continuous Onboarding Framework, there is only 1 type of users interact with the system: developers.
 
-**Developers** must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. They can use the system for onboarding and analyzing meeting histories. Developers must be registered to the system in order to use it. 
-
-**Admins** must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. Admins must know how to use the system, a computer and/or mobile device. They can use the system for registering (authorizing) new users, unregistering users and defining new meeting rooms. They are managing the overall system so there is no incorrect information within it. The admin can manage the information for meeting rooms and developers.
+**Developers** must be employees of HAVELSAN A.Ş., they must read and understand English language due to system language is English and must have knowledge of software development and company culture. They can use the system for onboarding and analyzing meeting histories. Developers must be registered to the system in order to use it.  
 
 <a name="reqspec"/>
 
@@ -177,61 +177,58 @@ Figure 1: Home Screen Use Case Diagram
 1. Application opens, and the Home Screen welcomes all users.
 2. User enters username and password to login to the system.
 3. If username and password match, user logins to the system successfully.
-4. After a successful login operation user is routed to the necessary screens according to his user type, either admin or developer and the screen for the type of the user is “Administration Screen “ or “Developer Screen”, respectively. 
-5. If user selects “ Exit “ option, application will close.
-<a name="adminscreenusecase"/>
+4. After a successful login operation user is routed to the Main Menu.
 
-## 3.2.2. Administration Screen Use Case
+<a name="mainmenuusecase"/>
+
+## 3.2.2. Main Menu Use Case
 
 #### Use Case: 
- Unregister a user
+ Switch to the Orientation Mode
 
- Register new user
+ Switch to the War Room Mode
 
- Define new meeting room
+ Logout
+
+ Exit
+
 
 #### Diagram:
-![](http://i65.tinypic.com/j9ucyp.png)
+![]()
 
-Figure 2: Administration Screen Use Case Diagram
+Figure 2: Main Menu Use Case Diagram
 
 	
 #### Brief Description:
-System does not accept users outside the company. Only admin can add a new user to the system. Developers, in other words standard users cannot have an access to this functionality. 
-1. This page opens after a successful login operation of the admin account.
-2. On the screen, there are 3 options displayed, “Register a user”, “Unregister a user”, “Define a new meeting room”
-3. Admin chooses “Register a user”
-3.1 Admin adds the new user using his company mail address and create a random password for the user.
-3.2 Admin creates a unique image for the  user
-3.3 After user is registered his/her information is taken from the servers automatically by the system.
-4. Admin chooses “Unregister a user”
-4.1 Admin deletes the user information from the database.
-5. Admin chooses “Define a new meeting room”
-5.1 Admin creates a unique image which defines the meeting room.
-5.2 Inputs the information about the meeting room
-5.3 System pulls the additional up-to-date data from the data source servers
+After successful login operation, developers can start to use system by choosing the related mode. System allows developers to choose the “ Orientation Mode “ or “ War Room Mode “. Also developers can choose “Logout” or “Exit”.
+1. Main Menu is displayed. 
+2. User selects “Orientation Mode”, “War Room Mode”, “Logout” or “Exit”.,
+3. If “Orientation Mode” is selected, Orientation Mode is opened.
+4. If “War Room Mode” is selected, War Room Mode is opened.
+5. If “Logout” is selected, user is logged out from the system and application is directed to Login Screen.
+6. If “Exit” is selected application will close.
+<a name="pausemenuusecase"/>
 
-Another duty of the admin that is out of the digitalized system is to print and place the images to the corresponding user’s desk or to the entrance of meeting room.
-<a name="devscreenusecase"/>
-
-## 3.2.3. Developer Screen Use Case
+## 3.2.3. Pause Menu Use Case
 
 #### Use Case: 
-Switch to the Orientation Mode
+Resume
 
-Switch to the War Room Mode
+Main Menu
+
+Exit
 
 #### Diagram:
-![](http://i65.tinypic.com/2wqqt6w.png)
+![]()
 
-Figure 3: Developer Screen Use Case Diagram
+Figure 3: Pause Menu Use Case Diagram
 	
 #### Brief Description:
-After successful login operation, developers can start to use system by choosing the related mode. System allows developers to choose the “ Orientation Mode “ or “ War Room Mode “.
-1. AR camera is opened on the screen. 
-2. User selects “Orientation Mode” or “War Room Mode”
-3. If “Orientation Mode” is selected, system switches to “Orientation Mode Use Case” 
-4. If “War Room Mode” is selected, system switches to “War Room Mode Use Case” 
+After selecting “Pause” button in any mode user can go to main menu, exit from application or go back to his last scene.
+1. “Pause” button is selected in any mode screen.
+2. If  “Resume” is selected, user goes back to his last scene.
+3. If  “Main Menu” is selected, user goes to main menu.
+4. If  “Exit” is selected, application will close.
 <a name="orimodeusecase"/>
 
 ## 3.2.4. Orientation Mode Use Case 
@@ -323,8 +320,8 @@ As it is known, too much mobile device exposure can cause occurrence of some sym
 
 [1] "Life cycle and process models", Coursehero.com, 2017. [Online]. Available: https://www.coursehero.com/file/p1bkcfg/A-structured-set-of-activities-required-to-develop-a-software-system/. [Accessed: 08- Dec- 2017].
 
-[2] A. Adenowo and B. Adenowo, "Software Engineering Methodologies: A Review of the Waterfall Model and ObjectOriented Approach", International Journal of Scientific & Engineering Research, , Issue 7,, vol. 4, no. 7, 2013.   
-            
+[2] A. Adenowo and B. Adenowo, "Software Engineering Methodologies: A Review of the Waterfall Model and ObjectOriented Approach", International Journal of Scientific & Engineering Research, , Issue 7,, vol. 4, no. 7, 2013.  
+             
 [3] "Software Development Methodologies", Itinfo.am, 2017. [Online]. Available: http://www.itinfo.am/eng/software-development-methodologies/. [Accessed: 08- Dec- 2017].
 
 [4] "What Is Onboarding? - Best Practices & Process - White Paper", Icims.com, 2017. [Online]. Available: https://www.icims.com/resources/white-paper/onboarding. [Accessed: 08- Dec- 2017].
@@ -345,10 +342,15 @@ As it is known, too much mobile device exposure can cause occurrence of some sym
 
 [12] "What is framework? - Definition from WhatIs.com", WhatIs.com, 2017. [Online]. Available: http://whatis.techtarget.com/definition/framework. [Accessed: 08- Dec- 2017].
 
-[13] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
+[13] Bowes, J. (2018). Agile concepts: the Scrum Task Board - Manifesto. [Online] Manifesto. Available at: https://manifesto.co.uk/agile-concepts-scrum-task-board/ [Accessed: 1-Mar- 2018].
 
-[14] “Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
+[14] M. Villavicencio, E. Narváez, E. Izquierdo and J. Pincay, "Learning Scrum by doing real-life projects", IEEE Global Engineering Education Conference (EDUCON), pp. 1450-1456, 2017.
 
-[15] Suhag AK, Larik RS, Mangi GZ, Khan M, Abbasi SK, et al. (2016). Impact of Excessive Mobile Phone Usage on Human. Journal of Computer Science & Systems Biology, 9, 173-177. DOI:10.4172/jcsb.1000235.
+[15] “Vuforia Supported Versions”, Vuforia, 2017. [Online]. Available: https://library.vuforia.com/articles/Solution/Vuforia-Supported-Versions. [Accessed: 4 December 2017].
+
+[16] Suhag AK, Larik RS, Mangi GZ, Khan M, Abbasi SK, et al. (2016). Impact of Excessive Mobile Phone Usage on Human. Journal of Computer Science & Systems Biology, 9, 173-177. DOI:10.4172/jcsb.1000235.
+
+
+
 
 
