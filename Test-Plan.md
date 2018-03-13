@@ -295,15 +295,17 @@ User can see the meeting information about some project according to his version
 # 6. Detailed Test Cases
 
 ## 6.1 GUI.L_BTN
-| **TC_ID**  | |
-| **Purpose**  | |
-| **Requirements**  |  |
-| **Priority**  | |
-| **Estimated Time Needed**  | |
-| **Dependency**  | |
-| **Setup**  | |
-| **Procedure**  | |
-| **Cleanup**  | |
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.L_BTN.01 |
+| **Purpose**  | Performing login operation. |
+| **Requirements**  | 3.2.1 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 5 Minutes |
+| **Dependency**  | Application should be started. |
+| **Setup**  | Application should be installed to the mobile device. |
+| **Procedure**  | [A01] Select “Login” button from home screen.<br> [V01] Main menu will be displayed on the screen.|
+| **Cleanup**  | Exit |
 
 GUI. LP_QT_BTN
 
