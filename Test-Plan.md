@@ -151,9 +151,14 @@ In this mode, user can access the information about the scrum board by scanning 
 
 # 3. ITEM PASS/FAIL CRITERIA
 In this section,  the general rule to use to decide when a test case passes and when it fails is described.
+
+<a name="entry"/>
+
 ## 3.1 Entry Criteria
 Below conditions must be satisfied before the project will accept the testing.
 100% of the determined features in SRS and SDD document should be implemented.
+
+<a name="exit"/>
 
 ## 3.2 Exit Criteria
 Under the below conditions the testing of the product is considered successful. 
@@ -161,40 +166,86 @@ Under the below conditions the testing of the product is considered successful.
 95% of the test cases passed
 All High and Medium Priority test cases passed
 
+<a name="ref"/>
 
 # 4. REFERENCES
 [1] CENG408_Group1_SRS_V2.0, February 21, 2018
 
 [2] CENG408_Group1_SDD_V2.0, February 21, 2018
 
+<a name="tds"/>
 
 # 5. TEST DESIGN SPECIFICATIONS
+
+<a name="gui51"/>
+
 ## 5.1 Graphical User Interface (GUI)
+
+<a name="sub511"/>
+
 ### 5.1.1 Subfeatures to be tested
+
+<a name="lbtn"/>
+
 #### 5.1.1.1 Login Button (GUI.L_BTN)
 User should login with his valid username and password to use the system. After “Login” button selected, information that user entered checked from database and user is navigated to main menu.
+
+<a name="lpqtbtn"/>
+
 #### 5.1.1.2 Login Page Quit Button (GUI. LP_QT_BTN)
 User can close the application when the “Quit” option is selected on the login page.
+
+<a name="mmombtn"/>
+
 #### 5.1.1.3 Main Menu Orientation Mode Button (GUI.MM_OM_BTN)
 User can start the orientation mode when the “Orientation Mode” option is selected from the main menu.
+
+<a name="mmwrmbtn"/>
+
 #### 5.1.1.4 Main Menu War Room Mode Button (GUI.MM_WRM_BTN)
 User can start the war room mode when the “War Room Mode” option is selected from the main menu.
+
+<a name="mmqtbtn"/>
+
 #### 5.1.1.5 Main Menu Quit Button (GUI.MM_QT_BTN)
 User can quit from the application when the “Quit” option is selected on the main menu.
+
+<a name="mmlobtn"/>
+
 #### 5.1.1.6 Main Menu Logout Button (GUI.MM_LO_BTN)
 User can log out from the system when “Logout” is selected from the main menu and all the information of the user is cleared from the system and system directed to the login page until a new login operation is completed. 
+
+<a name="mpsbtn"/>
+
 #### 5.1.1.7 Mode Pause Button (GUI.MPS_BTN)
 User can press the back or escape button to display the pause menu.
+
+<a name="pmresbtn"/>
+
 #### 5.1.1.8 Pause Menu Resume Button (GUI.PM_RES_BTN)
 User can go back to last scene when the “Resume” option is selected on the pause menu.
+
+<a name="pmmmbtn"/>
+
 #### 5.1.1.9 Pause Menu Main Menu Button (GUI.PM_MM_BTN)
 User can go to system main menu when “Main Menu” option selected on the pause menu.
+
+<a name="pmqtbtn"/>
+
 #### 5.1.1.10 Pause Menu Quit Button (GUI.PM_QT_BTN)
 User can quit from the application when the “Quit” option is selected on the pause menu.
+
+<a name="omdatadisp"/>
+
 #### 5.1.1.11 Orientation Mode Related Data Display (GUI.OM_DATA_DISP)
 User can see the related data about the developer after the image marker of the selected developer is recognized. The information is in the form of video and text.
+
+<a name="wrmdatadisp"/>
+
 #### 5.1.1.12 War Room Mode Related Data Display (GUI.WRM_DATA_DISP)
 User can see the related data about the project after the image marker of the meeting room is recognized. The information is in the form of image, text, and progress bar.
+
+<a name="tc512"/>
 
 ### 5.1.2 Test Cases
 
@@ -257,10 +308,21 @@ User can see the related data about the project after the image marker of the me
 | ----------------- | ------------- | ------------- | ------------- |
 |  GUI.WRM_DATA_DISP.01 | 3.2.5 | H | Scan a meeting room image while the application is on War Room Mode. After scanning a valid image marker, progress bar, image, and texts are displayed on the screen which are accurate with system database.|
 
+<a name="lo52"/>
+
 ## 5.2 Login Operation (LO)
+
+<a name="sub521"/>
+
 ### 5.2.1 Subfeatures to be tested
+
+<a name="lostd"/>
+
 #### 5.2.1.1 Standard user (LO_STD)
 User should login to use the system with valid username and password. Login operation guarantees that only the authorized users can use the system.
+
+<a name="tc522"/>
+
 ### 5.2.2 Test Cases
 
 | TC ID  | Requirements | Priority | Scenario Description |
@@ -268,14 +330,25 @@ User should login to use the system with valid username and password. Login oper
 | LO_STD.01 | 3.2.1 | H | Enter valid username and password then select “Login” button. Application redirects user to main menu. |
 | LO_STD.02 | 3.2.1 | H | Enter invalid username or password then select “Login” button. Application gives warning and deletes user entry from login form. |
  
-
+<a name="om53"/>
 
 ## 5.3 Orientation Mode (OM)
+
+<a name="sub531"/>
+
 ### 5.3.1 Subfeatures to be tested
+
+<a name="omsit"/>
+
 #### 5.3.1.1 Scan Image Target (OM_SIT)
 While the application is on the Orientation Mode, camera screen is opened and user scans the image marker that is specified for each individual person.	
+
+<a name="omppvid"/>
+
 ####5.3.1.2 Play and Pause Informative Video (OM.PP_VID)
 User can play an informative video of the person that the scanned image belongs to. User can play or pause the video.
+
+<a name="tc532"/>
 
 ### 5.3.2 Test Cases
 
@@ -288,6 +361,7 @@ User can play an informative video of the person that the scanned image belongs 
 | ----------------- | ------------- | ------------- | ------------- |
 | OM.PP_VID.01 | 3.2.4 | H | Click “Play/Pause” button. Application plays informative video if it is stopped. Or, application stops video if it is playing. |
   	 
+<a name="wrm54"/>
 
 ## 5.4 War Room Mode (WRM)
 ### 5.4.1 Subfeatures to be tested
