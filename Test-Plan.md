@@ -406,17 +406,62 @@ User can see the meeting information about some project according to his version
 
 ## 6.9 GUI.PM_MM_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.PM_MM_BTN.01 |
+| **Purpose**  | Going back to main menu from any application mode. |
+| **Requirements**  | 3.2.3 |
+| **Priority**  | Medium |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | “Main Menu” button should be displayed on pause menu.  |
+| **Setup**  | Pause menu should be prepared. |
+| **Procedure**  | [A01] Select “Main Menu” button from pause menu.<br> [V01] Main Menu will open.|
+| **Cleanup**  | Exit |
 
 ## 6.10 GUI.PM_QT_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.PM_QT_BTN.01 |
+| **Purpose**  | Quiting from application while any application mode is playing. |
+| **Requirements**  | 3.2.3 |
+| **Priority**  | Low |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | “Quit” button should be displayed on pause menu.  |
+| **Setup**  | Pause menu should be prepared. |
+| **Procedure**  | [A01] Select “Quit” button from pause menu.<br> [V01] Application will close.|
+| **Cleanup**  | - |
 
 ## 6.11 GUI.OM_DATA_DISP
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.OM_DATA_DISP.01 |
+| **Purpose**  | Showing person information in correct forms. |
+| **Requirements**  | 3.2.4 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 3 Minutes |
+| **Dependency**  | Image marker should be scanned and recognized. |
+| **Setup**  | Data panel of orientation mode should be prepared. |
+| **Procedure**  | [A01]  Scan image marker of any person.<br> [V01] After recognizing image, data panel will open. <br> [V01] Observe the person information is displayed on panel accurately. |
+| **Cleanup**  | Exit |
 
 ## 6.12 GUI.WRM_DATA_DISP
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.WRM_DATA_DISP.01 |
+| **Purpose**  | Showing project and meeting information in correct forms. |
+| **Requirements**  | 3.2.5 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 3 Minutes |
+| **Dependency**  | Image marker should be scanned and recognized.  |
+| **Setup**  | Project selection and meeting data panel should be prepared. |
+| **Procedure**  | [A01] Scan image marker of meeting board. <br>
+[V01] After recognizing image, project selection menu will open. <br>
+[A01] Select any project to see it’s meeting.<br>
+[V01] Observe the meeting information is displayed on panel accurately.|
+| **Cleanup**  | Exit |
 
 ## 6.13 LO_STD
 
