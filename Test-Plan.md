@@ -293,159 +293,35 @@ User can see the meeting information about some project according to his version
 | WRM_SMV.01 | 3.2.5| H | Select a meeting version about a project. Application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
 
 # 6. Detailed Test Cases
-GUI.L_BTN
 
-TC_ID
-GUI.L_BTN.01
-Purpose
-Performing login operation.
-Requirements
-3.2.1
-Priority
-High
-Estimated Time Needed
-5 Minutes
-Dependency
-Application should be started.
-Setup
-Application should be installed to the mobile device.
-Procedure
-[A01] Select “Login” button from home screen.
-[V01] Main menu will be displayed on the screen.
-Cleanup
-Exit
+## 6.1 GUI.L_BTN
+| **TC_ID**  | |
+| **Purpose**  | |
+| **Requirements**  |  |
+| **Priority**  | |
+| **Estimated Time Needed**  | |
+| **Dependency**  | |
+| **Setup**  | |
+| **Procedure**  | |
+| **Cleanup**  | |
 
 GUI. LP_QT_BTN
 
-TC_ID
-GUI.LP_QT_BTN.01
-Purpose
-Performing quit operation from the application.
-Requirements
-3.2.1
-Priority
-Low
-Estimated Time Needed
-2 Minutes
-Dependency
-Application should be started.
-Setup
-Application should be installed to the mobile device.
-Procedure
-[A01] Select “Quit” button from main menu.
-[V01] Application will close.
-Cleanup
--
 
 GUI.MM_OM_BTN
 
-TC_ID
-GUI.MM_OM_BTN.01
-Purpose
-Switching and starting the orientation mode screen.
-Requirements
-3.2.2
-Priority
-High
-Estimated Time Needed
-2 Minutes
-Dependency
-Main menu should be displayed.
-Setup
-Main menu screen should be prepared.
-Procedure
-[A01] Select “Orientation Mode” button from main menu.
-[V01] Orientation Mode screen will be opened.
-Cleanup
-Go back to main menu.
 
 GUI.MM_WRM_BTN
 
-TC_ID
-GUI.MM_WRM_BTN.01
-Purpose
-Switching and starting the war room mode screen.
-Requirements
-3.2.2
-Priority
-High
-Estimated Time Needed
-2 Minutes
-Dependency
-Main menu should be displayed.
-Setup
-Main menu screen should be prepared.
-Procedure
-[A01] Select “War Room Mode” button from main menu.
-[V01] War Room Mode screen will be opened.
-Cleanup
-Go back to main menu.
 
 GUI.MM_QT_BTN
 
-TC_ID
-GUI.MM_QT_BTN.01
-Purpose
-Performing quit operation from the application.
-Requirements
-3.2.2
-Priority
-Low
-Estimated Time Needed
-2 Minutes
-Dependency
-Main menu should be displayed.
-Setup
-Main menu screen should be prepared.
-Procedure
-[A01] Select “Quit” button from main menu.
-[V01] Application will close.
-Cleanup
--
 
 GUI.MM_LO_BTN
 
-TC_ID
-GUI.MM_LO_BTN.01
-Purpose
-Performing logout operation from the application.
-Requirements
-3.2.2
-Priority
-Medium
-Estimated Time Needed
-2 Minutes
-Dependency
-Main menu should be displayed.
-Setup
-Main menu screen should be prepared.
-Procedure
-[A01] Select “Logout” button from main menu.
-[V01] User session is deleted and login screen will be displayed.
-Cleanup
-Exit
 
 GUI.MPS_BTN
 
-TC_ID
-GUI.MPS_BTN.01
-Purpose
-Pausing the running mode.
-Requirements
-3.2.3
-Priority
-Medium
-Estimated Time Needed
-2 Minutes
-Dependency
-“Back” or “Escape” button should be displayed.
-Setup
-Application should be installed to the mobile device.
-Procedure
-[A01] Select “Back” or “Escape” button from device.
-[V01] Pause menu will open.
-Cleanup
-Go back to last application mode.
 
 GUI.PM_RES_BTN
 
