@@ -97,8 +97,6 @@ WRM.SMV	20
 | Version No  | Description of Changes | Data |
 | ------------- | ------------- | ------------- |
 | 1.0  | First Version | March 13, 2018 |
-| |   | |
-|  | | |
 
 
 ## 1.2 Overview
@@ -119,32 +117,34 @@ This document includes the test plan, test design specifications and the test ca
 
 # 2. FEATURES TO BE TESTED
 There are five main parts and they have some some subfeatures that need to be tested. and this section lists and gives a brief description of all these major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
-Graphical User Interface
+## 2.1 Graphical User Interface
 Graphical User Interface contains all the visual components that the user sees and uses in the system. There are texts, buttons, images, videos, panels, and some other visual objects seen while using the system. For this feature, each GUI component will be tested individually whether they are placed correctly on the screen and whether they provides the correct functionality that is expected.
-Login Operation
+## 2.2 Login Operation
 User logins to the system from the login page. After the user inputs username and password, validation check is done, after valid inputs user starts to use the system.
-Orientation Mode
+## 2.3 Orientation Mode
 In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers. During lifetime of the system, database connection should always be awake to retrieve data.
-War Room Mode
+## 2.4 War Room Mode
 In this mode, user can access the information about the scrum board by scanning the unique image which belongs to selected board. For every scrum board, a unique image is defined and exists in the system database. By scanning the related image, data about the project meeting which was saved on this board will be displayed on the camera screen. During lifetime of the system, database connection should always be awake to retrieve data.
-ITEM PASS/FAIL CRITERIA
+
+# 3. ITEM PASS/FAIL CRITERIA
 In this section,  the general rule to use to decide when a test case passes and when it fails is described.
-Entry Criteria
+## 3.1 Entry Criteria
 Below conditions must be satisfied before the project will accept the testing.
 100% of the determined features in SRS and SDD document should be implemented.
-Exit Criteria
+
+## 3.2 Exit Criteria
 Under the below conditions the testing of the product is considered successful. 
 100% of the test cases are executed
 95% of the test cases passed
 All High and Medium Priority test cases passed
 
 
-REFERENCES
-CENG408_Group1_SRS_V2.0, February 21, 2018
-CENG408_Group1_SDD_V2.0, February 21, 2018
+# 4. REFERENCES
+[1] CENG408_Group1_SRS_V2.0, February 21, 2018
+[2] CENG408_Group1_SDD_V2.0, February 21, 2018
 
 
-TEST DESIGN SPECIFICATIONS
+# 5. TEST DESIGN SPECIFICATIONS
 Graphical User Interface (GUI)
 5.1.1 Subfeatures to be tested
 5.1.1.1 Login Button (GUI.L_BTN)
