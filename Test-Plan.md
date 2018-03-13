@@ -68,24 +68,24 @@ H. İrem ÖGE 201311040
 [5.4.1.3. Select Meeting Version of Project (WRM.SMV)](#wrmsmv)<br>
 [5.4.2. Test Cases](#tc542)<br>
 [6. Detailed Test Cases](#dtc)<br>
-[6.1. GUI.L_BTN](#mmlobtn)<br>
-[6.2. GUI. LP_QT_BTN](#mmlobtn)<br>
-[6.3. GUI.MM_OM_BTN](#mmlobtn)<br>
-[6.4. GUI.MM_WRM_BTN](#mmlobtn)<br>
-[6.5. GUI.MM_QT_BTN](#mmlobtn)<br>
-[6.6. GUI.MM_LO_BTN](#mmlobtn)<br>
-[6.7. GUI.MPS_BTN](#mmlobtn)<br>
-[6.8. GUI.PM_RES_BTN](#mmlobtn)<br>
-[6.9. GUI.PM_MM_BTN](#mmlobtn)<br>
-[6.10. GUI.PM_QT_BTN](#mmlobtn)<br>
-[6.11. GUI.OM_DATA_DISP](#mmlobtn)<br>
-[6.12. GUI.WRM_DATA_DISP](#mmlobtn)<br>
-[6.13. LO_STD](#mmlobtn)<br>
-[6.14. OM_SIT](#mmlobtn)<br>
-[6.15. OM.PP_VID](#mmlobtn)<br>
-[6.16. WRM.SIT](#mmlobtn)<br>
-[6.17. WRM.SP](#mmlobtn)<br>
-[6.18. WRM.SMV](#mmlobtn)<br>
+[6.1. GUI.L_BTN](#dtc)<br>
+[6.2. GUI. LP_QT_BTN](#dtc)<br>
+[6.3. GUI.MM_OM_BTN](#dtc)<br>
+[6.4. GUI.MM_WRM_BTN](#dtc)<br>
+[6.5. GUI.MM_QT_BTN](#dtc)<br>
+[6.6. GUI.MM_LO_BTN](#dtc)<br>
+[6.7. GUI.MPS_BTN](#dtc)<br>
+[6.8. GUI.PM_RES_BTN](#dtc)<br>
+[6.9. GUI.PM_MM_BTN](#dtc)<br>
+[6.10. GUI.PM_QT_BTN](#dtc)<br>
+[6.11. GUI.OM_DATA_DISP](#dtc)<br>
+[6.12. GUI.WRM_DATA_DISP](#dtc)<br>
+[6.13. LO_STD](#dtc)<br>
+[6.14. OM_SIT](#dtc)<br>
+[6.15. OM.PP_VID](#dtc)<br>
+[6.16. WRM.SIT](#dtc)<br>
+[6.17. WRM.SP](#dtc)<br>
+[6.18. WRM.SMV](#dtc)<br>
 
 
 
@@ -364,14 +364,27 @@ User can play an informative video of the person that the scanned image belongs 
 <a name="wrm54"/>
 
 ## 5.4 War Room Mode (WRM)
+
+<a name="sub541"/>
+
 ### 5.4.1 Subfeatures to be tested
+
+<a name="wrmsit"/>
+
 #### 5.4.1.1 Scan Image Target (WRM.SIT)
 While the application is on the War Room Mode, camera screen is opened and user scans the image marker that is specified for each meeting room.	
 
+<a name="wrmsp"/>
+
 #### 5.4.1.2 Select Project (WRM.SP)
 User should select the project at first to see any meeting information. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera.
+
+<a name="wrmsmv"/>
+
 #### 5.4.1.3 Select Meeting Version of Project (WRM.SMV)
 User can see the meeting information about some project according to his version selection. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera. 
+
+<a name="tc542"/>
 
 ### 5.4.2 Test Cases
 
@@ -388,6 +401,8 @@ User can see the meeting information about some project according to his version
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
 | WRM_SMV.01 | 3.2.5| H | Select a meeting version about a project. Application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
+
+<a name="dtc"/>
 
 # 6. Detailed Test Cases
 
