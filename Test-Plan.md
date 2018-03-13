@@ -443,7 +443,7 @@ User can see the meeting information about some project according to his version
 | **Estimated Time Needed**  | 3 Minutes |
 | **Dependency**  | Image marker should be scanned and recognized. |
 | **Setup**  | Data panel of orientation mode should be prepared. |
-| **Procedure**  | [A01]  Scan image marker of any person.<br> [V01] After recognizing image, data panel will open. <br> [V01] Observe the person information is displayed on panel accurately. |
+| **Procedure**  | [A01]  Scan image marker of any person.<br> [V01] After recognizing image, data panel will open. <br> [V02] Observe the person information is displayed on panel accurately. |
 | **Cleanup**  | Exit |
 
 ## 6.12 GUI.WRM_DATA_DISP
@@ -457,25 +457,88 @@ User can see the meeting information about some project according to his version
 | **Estimated Time Needed**  | 3 Minutes |
 | **Dependency**  | Image marker should be scanned and recognized.  |
 | **Setup**  | Project selection and meeting data panel should be prepared. |
-| **Procedure**  | [A01] Scan image marker of meeting board. <br>
-[V01] After recognizing image, project selection menu will open. <br>
-[A01] Select any project to see it’s meeting.<br>
-[V01] Observe the meeting information is displayed on panel accurately.|
+| **Procedure**  | [A01] Scan image marker of meeting board. <br> [V01] After recognizing image, project selection menu will open. <br> [A02] Select any project to see it’s meeting.<br> [V02] Observe the meeting information is displayed on panel accurately.|
 | **Cleanup**  | Exit |
 
 ## 6.13 LO_STD
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | LO_STD.01 |
+| **Purpose**  | Logging in to application. |
+| **Requirements**  | 3.2.1 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 3 Minutes |
+| **Dependency**  | Application should be started.  |
+| **Setup**  | User should be existed in system database. |
+| **Procedure**  |[A01] Enter valid username to the related field of the login form. <br> [A02] Enter valid password to the related field of the login form. <br> [A03] Select “Login” button from home screen. <br>[V01] Main menu will be displayed.|
+| **Cleanup**  | Exit |
 
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | LO_STD.02 |
+| **Purpose**  | Logging in to application. |
+| **Requirements**  | 3.2.1 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 3 Minutes |
+| **Dependency**  | Application should be started.  |
+| **Setup**  | User should be existed in system database. |
+| **Procedure**  |[A01] Enter invalid username to the related field of the login form. <br> [A02] Enter password to the related field of the login form. <br> [A03] Select “Login” button from home screen. <br>[V01] Observe “Incorrect login information” message. <br> [V02] Login form entries will be cleaned. |
+| **Cleanup**  | Exit |
+
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | LO_STD.03 |
+| **Purpose**  | Logging in to application. |
+| **Requirements**  | 3.2.1 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 3 Minutes |
+| **Dependency**  | Application should be started.  |
+| **Setup**  | User should be existed in system database. |
+| **Procedure**  |[A01] Enter valid username to the related field of the login form. <br> [A02] Enter invalid password to the related field of the login form. <br> [A03] Select “Login” button from home screen. <br>[V01] Observe “Incorrect login information” message. <br> [V02] Login form entries will be cleaned. |
+| **Cleanup**  | Exit |
 
 ## 6.14 OM_SIT
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | OM_SIT.01 |
+| **Purpose**  | Scanning image target to reach person information in orientation mode. |
+| **Requirements**  | 3.2.4 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 5 Minutes |
+| **Dependency**  | Orientation mode should be opened.  |
+| **Setup**  | Orientation mode should be implemented and image marker database should be up to date. |
+| **Procedure**  |[A01] Focus camera to an image marker of a person. <br> [A02] Scan the image. <br> [V01] Observe person information panel is appeared. <br> [V02] Check information is accurate and in the form of video and text.|
+| **Cleanup**  | Exit |
 
 ## 6.15 OM.PP_VID
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | OM.PP_VID.01 |
+| **Purpose**  | Playing the informative video about a person. |
+| **Requirements**  | 3.2.4 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Image marker should be recognized and informative panel should be opened and video is not playing. |
+| **Setup**  |Orientation mode should be implemented. |
+| **Procedure**  | [V01] Observe information panel is opened on screen. <br> [A01] Click “Play/Pause” button once. <br> [V02] Observe video has started.|
+| **Cleanup**  | Exit |
 
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | OM.PP_VID.02 |
+| **Purpose**  | Playing the informative video about a person. |
+| **Requirements**  | 3.2.4 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Image marker should be recognized and informative panel should be opened and video is not playing. |
+| **Setup**  | Orientation mode should be implemented. |
+| **Procedure**  | [V01] Observe information panel is opened on screen. <br> [A01] Click “Play/Pause” button once. <br> [V02] Observe video has stopped.|
+| **Cleanup**  | Exit |
 
 ## 6.16 WRM.SIT
 
