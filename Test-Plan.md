@@ -309,12 +309,45 @@ User can see the meeting information about some project according to his version
 
 ## 6.2 GUI. LP_QT_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.LP_QT_BTN.01 |
+| **Purpose**  | Performing quit operation from the application. |
+| **Requirements**  | 3.2.1 |
+| **Priority**  | Low |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Application should be started. |
+| **Setup**  | Application should be installed to the mobile device. |
+| **Procedure**  | [A01] Select “Quit” button from main menu.<br> [V01] Application will close.|
+| **Cleanup**  | - |
 
 ## 6.3 GUI.MM_OM_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.MM_OM_BTN.01 |
+| **Purpose**  | Switching and starting the orientation mode screen.|
+| **Requirements**  | 3.2.2 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Main menu should be displayed. |
+| **Setup**  | Main menu screen should be prepared. |
+| **Procedure**  | [A01] Select “Orientation Mode” button from main menu.<br> [V01] Orientation Mode screen will be opened.|
+| **Cleanup**  | Go back to main menu. |
 
 ## 6.4 GUI.MM_WRM_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.MM_WRM_BTN.01 |
+| **Purpose**  | Switching and starting the war room mode screen. |
+| **Requirements**  | 3.2.2 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Main menu should be displayed. |
+| **Setup**  | Main menu screen should be prepared. |
+| **Procedure**  | [A01] Select “War Room Mode” button from main menu.<br> [V01] War Room Mode screen will be opened.|
+| **Cleanup**  | Go back to main menu. |
 
 ## 6.5 GUI.MM_QT_BTN
 
