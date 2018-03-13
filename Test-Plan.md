@@ -207,8 +207,7 @@ User can see the related data about the project after the image marker of the me
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| GUI.MPS_BTN.01  | 3.2.3 | M | Press back or escape button of the device. After pressing, application redirects user to pause menu.
- |
+| GUI.MPS_BTN.01  | 3.2.3 | M | Press back or escape button of the device. After pressing, application redirects user to pause menu.|
 
 
 | TC ID  | Requirements | Priority | Scenario Description |
@@ -244,8 +243,6 @@ User should login to use the system with valid username and password. Login oper
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
 | LO_STD.01 | 3.2.1 | H | Enter valid username and password then select “Login” button. Application redirects user to main menu. |
-
-
 | LO_STD.02 | 3.2.1 | H | Enter invalid username or password then select “Login” button. Application gives warning and deletes user entry from login form. |
  
 
