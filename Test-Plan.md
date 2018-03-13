@@ -177,53 +177,60 @@ User can see the related data about the project after the image marker of the me
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI.L_BTN.01 | 3.2.1 | H | Select “Login” button. After selecting, application redirects user to main menu. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI. LP_QT_BTN.01 | 3.2.1 | L | Select “Quit” button. After selecting, application will close. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI.MM_OM_BTN.01 | 3.2.2 | H | Select “Orientation Mode” button from main menu. After selecting, application redirects user to orientation mode. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI.MM_WRM_BTN.01 | 3.2.2 | H | Select “War Room Mode” button from main menu. After selecting, application redirects user to war room mode. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+|  | 3.2.2 | | |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI.MM_QT_BTN.01  | 3.2.2 | L | Select “Quit” button from main menu. After selecting, application will close. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+|  | 3.2.3 | | |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-|  | | | |
+| GUI.MM_LO_BTN.01  | 3.2.3 | M | Select “Logout” button from main menu. After selecting, session data deleted and application redirects user to login page. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.MPS_BTN.01  | 3.2.3 | M | Press back or escape button of the device. After pressing, application redirects user to pause menu.
+ |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.PM_RES_BTN.01  | 3.2.3 | H | Select “Resume” option from the pause menu. After selecting, application continues to run on the current mode that is selected. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.PM_MM_BTN.01  | 3.2.3 | M | Select “Main Menu” option from the pause menu. After selecting, application redirects the user to Main Menu. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.PM_QT_BTN.01 | 3.2.3 | L | Select “Quit” option from the pause menu. After selecting, application will close. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.OM_DATA_DISP.01 | 3.2.4 | H | Scan an employee image while the application is on Orientation Mode. After scanning a valid image marker, video and texts are displayed on the screen which are accurate with system database. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  GUI.WRM_DATA_DISP.01 | 3.2.5 | H | Scan a meeting room image while the application is on War Room Mode. After scanning a valid image marker, progress bar, image, and texts are displayed on the screen which are accurate with system database.|
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
