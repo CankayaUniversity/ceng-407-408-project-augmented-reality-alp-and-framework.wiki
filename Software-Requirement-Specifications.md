@@ -168,7 +168,7 @@ Exit from application
 
 #### Diagram:
 
-![]()
+![](http://i64.tinypic.com/w2ilxt.png)
 
 Figure 1: Home Screen Use Case Diagram
 
@@ -194,7 +194,7 @@ Figure 1: Home Screen Use Case Diagram
 
 
 #### Diagram:
-![]()
+![](http://i67.tinypic.com/2nbc77a.png)
 
 Figure 2: Main Menu Use Case Diagram
 
@@ -219,7 +219,7 @@ Main Menu
 Exit
 
 #### Diagram:
-![]()
+![](http://i64.tinypic.com/33osd1u.png)
 
 Figure 3: Pause Menu Use Case Diagram
 	
