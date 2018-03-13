@@ -141,43 +141,115 @@ All High and Medium Priority test cases passed
 
 # 4. REFERENCES
 [1] CENG408_Group1_SRS_V2.0, February 21, 2018
+
 [2] CENG408_Group1_SDD_V2.0, February 21, 2018
 
 
 # 5. TEST DESIGN SPECIFICATIONS
-Graphical User Interface (GUI)
-5.1.1 Subfeatures to be tested
-5.1.1.1 Login Button (GUI.L_BTN)
+## 5.1 Graphical User Interface (GUI)
+### 5.1.1 Subfeatures to be tested
+#### 5.1.1.1 Login Button (GUI.L_BTN)
 User should login with his valid username and password to use the system. After “Login” button selected, information that user entered checked from database and user is navigated to main menu.
-5.1.1.2 Login Page Quit Button (GUI. LP_QT_BTN)
+#### 5.1.1.2 Login Page Quit Button (GUI. LP_QT_BTN)
 User can close the application when the “Quit” option is selected on the login page.
-5.1.1.3 Main Menu Orientation Mode Button (GUI.MM_OM_BTN)
+#### 5.1.1.3 Main Menu Orientation Mode Button (GUI.MM_OM_BTN)
 User can start the orientation mode when the “Orientation Mode” option is selected from the main menu.
-5.1.1.4 Main Menu War Room Mode Button (GUI.MM_WRM_BTN)
+#### 5.1.1.4 Main Menu War Room Mode Button (GUI.MM_WRM_BTN)
 User can start the war room mode when the “War Room Mode” option is selected from the main menu.
-5.1.1.5 Main Menu Quit Button (GUI.MM_QT_BTN)
+#### 5.1.1.5 Main Menu Quit Button (GUI.MM_QT_BTN)
 User can quit from the application when the “Quit” option is selected on the main menu.
-5.1.1.6 Main Menu Logout Button (GUI.MM_LO_BTN)
+#### 5.1.1.6 Main Menu Logout Button (GUI.MM_LO_BTN)
 User can log out from the system when “Logout” is selected from the main menu and all the information of the user is cleared from the system and system directed to the login page until a new login operation is completed. 
-5.1.1.7 Mode Pause Button (GUI.MPS_BTN)
+#### 5.1.1.7 Mode Pause Button (GUI.MPS_BTN)
 User can press the back or escape button to display the pause menu.
-5.1.1.8 Pause Menu Resume Button (GUI.PM_RES_BTN)
+#### 5.1.1.8 Pause Menu Resume Button (GUI.PM_RES_BTN)
 User can go back to last scene when the “Resume” option is selected on the pause menu.
-5.1.1.9 Pause Menu Main Menu Button (GUI.PM_MM_BTN)
+#### 5.1.1.9 Pause Menu Main Menu Button (GUI.PM_MM_BTN)
 User can go to system main menu when “Main Menu” option selected on the pause menu.
-5.1.1.10 Pause Menu Quit Button (GUI.PM_QT_BTN)
+#### 5.1.1.10 Pause Menu Quit Button (GUI.PM_QT_BTN)
 User can quit from the application when the “Quit” option is selected on the pause menu.
-5.1.1.11 Orientation Mode Related Data Display (GUI.OM_DATA_DISP)
+#### 5.1.1.11 Orientation Mode Related Data Display (GUI.OM_DATA_DISP)
 User can see the related data about the developer after the image marker of the selected developer is recognized. The information is in the form of video and text.
-5.1.1.12 War Room Mode Related Data Display (GUI.WRM_DATA_DISP)
+#### 5.1.1.12 War Room Mode Related Data Display (GUI.WRM_DATA_DISP)
 User can see the related data about the project after the image marker of the meeting room is recognized. The information is in the form of image, text, and progress bar.
-5.1.2 Test Cases
 
- 
-TC ID
-Requirements
-Priority
-Scenario Description
+### 5.1.2 Test Cases
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+|  | | | |
+
+
 GUI.L_BTN.01
 3.2.1
 H
