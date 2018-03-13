@@ -68,24 +68,24 @@ H. İrem ÖGE 201311040
 [5.4.1.3. Select Meeting Version of Project (WRM.SMV)](#wrmsmv)<br>
 [5.4.2. Test Cases](#tc542)<br>
 [6. Detailed Test Cases](#dtc)<br>
-[6.1. GUI.L_BTN](#dtc)<br>
-[6.2. GUI. LP_QT_BTN](#dtc)<br>
-[6.3. GUI.MM_OM_BTN](#dtc)<br>
-[6.4. GUI.MM_WRM_BTN](#dtc)<br>
-[6.5. GUI.MM_QT_BTN](#dtc)<br>
-[6.6. GUI.MM_LO_BTN](#dtc)<br>
-[6.7. GUI.MPS_BTN](#dtc)<br>
-[6.8. GUI.PM_RES_BTN](#dtc)<br>
-[6.9. GUI.PM_MM_BTN](#dtc)<br>
-[6.10. GUI.PM_QT_BTN](#dtc)<br>
-[6.11. GUI.OM_DATA_DISP](#dtc)<br>
-[6.12. GUI.WRM_DATA_DISP](#dtc)<br>
-[6.13. LO_STD](#dtc)<br>
-[6.14. OM_SIT](#dtc)<br>
-[6.15. OM.PP_VID](#dtc)<br>
-[6.16. WRM.SIT](#dtc)<br>
-[6.17. WRM.SP](#dtc)<br>
-[6.18. WRM.SMV](#dtc)<br>
+[6.1. GUI.L_BTN](#dtc1)<br>
+[6.2. GUI. LP_QT_BTN](#dtc2)<br>
+[6.3. GUI.MM_OM_BTN](#dtc3)<br>
+[6.4. GUI.MM_WRM_BTN](#dtc4)<br>
+[6.5. GUI.MM_QT_BTN](#dtc5)<br>
+[6.6. GUI.MM_LO_BTN](#dtc6)<br>
+[6.7. GUI.MPS_BTN](#dtc7)<br>
+[6.8. GUI.PM_RES_BTN](#dtc8)<br>
+[6.9. GUI.PM_MM_BTN](#dtc9)<br>
+[6.10. GUI.PM_QT_BTN](#dtc10)<br>
+[6.11. GUI.OM_DATA_DISP](#dtc11)<br>
+[6.12. GUI.WRM_DATA_DISP](#dtc12)<br>
+[6.13. LO_STD](#dtc13)<br>
+[6.14. OM_SIT](#dtc14)<br>
+[6.15. OM.PP_VID](#dtc15)<br>
+[6.16. WRM.SIT](#dtc16)<br>
+[6.17. WRM.SP](#dtc117)<br>
+[6.18. WRM.SMV](#dtc18)<br>
 
 
 
@@ -406,6 +406,8 @@ User can see the meeting information about some project according to his version
 
 # 6. Detailed Test Cases
 
+<a name="dtc1"/>
+
 ## 6.1 GUI.L_BTN
 | | |
 | ----------------- | ------------- |
@@ -418,6 +420,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Application should be installed to the mobile device. |
 | **Procedure**  | [A01] Select “Login” button from home screen.<br> [V01] Main menu will be displayed on the screen.|
 | **Cleanup**  | Exit |
+
+<a name="dtc2"/>
 
 ## 6.2 GUI. LP_QT_BTN
 
@@ -433,6 +437,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “Quit” button from main menu.<br> [V01] Application will close.|
 | **Cleanup**  | - |
 
+<a name="dtc3"/>
+
 ## 6.3 GUI.MM_OM_BTN
 
 | | |
@@ -446,6 +452,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Main menu screen should be prepared. |
 | **Procedure**  | [A01] Select “Orientation Mode” button from main menu.<br> [V01] Orientation Mode screen will be opened.|
 | **Cleanup**  | Go back to main menu. |
+
+<a name="dtc4"/>
 
 ## 6.4 GUI.MM_WRM_BTN
 
@@ -461,6 +469,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “War Room Mode” button from main menu.<br> [V01] War Room Mode screen will be opened.|
 | **Cleanup**  | Go back to main menu. |
 
+<a name="dtc5"/>
+
 ## 6.5 GUI.MM_QT_BTN
 | | |
 | ----------------- | ------------- |
@@ -473,6 +483,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Main menu screen should be prepared. |
 | **Procedure**  | [A01] Select “Quit” button from main menu.<br> [V01] Application will close.|
 | **Cleanup**  | - |
+
+<a name="dtc6"/>
 
 ## 6.6 GUI.MM_LO_BTN
 
@@ -488,6 +500,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “Logout” button from main menu.<br> [V01] User session is deleted and login screen will be displayed.|
 | **Cleanup**  | Exit |
 
+<a name="dtc7"/>
+
 ## 6.7 GUI.MPS_BTN
 
 | | |
@@ -501,6 +515,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Application should be installed to the mobile device. |
 | **Procedure**  | [A01] Select “Back” or “Escape” button from device.<br> [V01] Pause menu will open.|
 | **Cleanup**  | Go back to last application mode. |
+
+<a name="dtc8"/>
 
 ## 6.8 GUI.PM_RES_BTN
 
@@ -516,6 +532,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “Resume” button on pause menu.<br> [V01] Last application mode will continue to play.|
 | **Cleanup**  | - |
 
+<a name="dtc9"/>
+
 ## 6.9 GUI.PM_MM_BTN
 
 | | |
@@ -529,6 +547,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Pause menu should be prepared. |
 | **Procedure**  | [A01] Select “Main Menu” button from pause menu.<br> [V01] Main Menu will open.|
 | **Cleanup**  | Exit |
+
+<a name="dtc10"/>
 
 ## 6.10 GUI.PM_QT_BTN
 
@@ -544,6 +564,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “Quit” button from pause menu.<br> [V01] Application will close.|
 | **Cleanup**  | - |
 
+<a name="dtc11"/>
+
 ## 6.11 GUI.OM_DATA_DISP
 
 | | |
@@ -558,6 +580,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01]  Scan image marker of any person.<br> [V01] After recognizing image, data panel will open. <br> [V02] Observe the person information is displayed on panel accurately. |
 | **Cleanup**  | Exit |
 
+<a name="dtc12"/>
+
 ## 6.12 GUI.WRM_DATA_DISP
 
 | | |
@@ -571,6 +595,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Project selection and meeting data panel should be prepared. |
 | **Procedure**  | [A01] Scan image marker of meeting board. <br> [V01] After recognizing image, project selection menu will open. <br> [A02] Select any project to see it’s meeting.<br> [V02] Observe the meeting information is displayed on panel accurately.|
 | **Cleanup**  | Exit |
+
+<a name="dtc13"/>
 
 ## 6.13 LO_STD
 
@@ -611,6 +637,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  |[A01] Enter valid username to the related field of the login form. <br> [A02] Enter invalid password to the related field of the login form. <br> [A03] Select “Login” button from home screen. <br>[V01] Observe “Incorrect login information” message. <br> [V02] Login form entries will be cleaned. |
 | **Cleanup**  | Exit |
 
+<a name="dtc14"/>
+
 ## 6.14 OM_SIT
 
 | | |
@@ -624,6 +652,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  | Orientation mode should be implemented and image marker database should be up to date. |
 | **Procedure**  |[A01] Focus camera to an image marker of a person. <br> [A02] Scan the image. <br> [V01] Observe person information panel is appeared. <br> [V02] Check information is accurate and in the form of video and text.|
 | **Cleanup**  | Exit |
+
+<a name="dtc15"/>
 
 ## 6.15 OM.PP_VID
 
@@ -652,6 +682,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [V01] Observe information panel is opened on screen. <br> [A01] Click “Play/Pause” button once. <br> [V02] Observe video has stopped.|
 | **Cleanup**  | Exit |
 
+<a name="dtc16"/>
+
 ## 6.16 WRM.SIT
 
 | | |
@@ -666,6 +698,8 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Focus camera to an image marker of a white board.<br> [A02] Scan the image. <br> [V01] Observe project selection buttons appeared.|
 | **Cleanup**  | Exit |
 
+<a name="dtc17"/>
+
 ## 6.17 WRM.SP
 
 | | |
@@ -679,6 +713,8 @@ User can see the meeting information about some project according to his version
 | **Setup**  |War room moode should be implemented. |
 | **Procedure**  | [V01] Observe project selection buttons on screen after image marker recognition. <br> [A01] Select any project to see information and history about it. <br> [V02] Meeting information panel will open. <br> [V03] Observe that information is accurate and in the form of image, text and progress bar. |
 | **Cleanup**  | Exit |
+
+<a name="dtc18"/>
 
 ## 6.18 WRM.SMV
 
