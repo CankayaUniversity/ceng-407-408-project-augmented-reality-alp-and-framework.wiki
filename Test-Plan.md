@@ -1,6 +1,6 @@
 # Augmented Reality Based Continuous Onboarding Framework
    
-## Software Design Document Version 1
+## Test Plan, Test Design Specifications and Test Cases Version 1
 ***
 
 
@@ -22,36 +22,36 @@ H. İrem ÖGE 201311040
 ### Table of Contents  
 
 
-[1.INTRODUCTION](#introduction)
-Version Control	4
-Overview	4
-Scope	4
-Terminology	4
-FEATURES TO BE TESTED	4
-Graphical User Interface	4
-Login Operation	5
-Orientation Mode	5
-War Room Mode	5
-ITEM PASS/FAIL CRITERIA	5
-Entry Criteria	5
-Exit Criteria	5
-REFERENCES	5
-TEST DESIGN SPECIFICATIONS	6
-Graphical User Interface (GUI)	6
-5.1.1 Subfeatures to be tested	6
-5.1.1.1 Login Button (GUI.L_BTN)	6
-5.1.1.2 Login Page Quit Button (GUI. LP_QT_BTN)	6
-5.1.1.3 Main Menu Orientation Mode Button (GUI.MM_OM_BTN)	6
-5.1.1.4 Main Menu War Room Mode Button (GUI.MM_WRM_BTN)	6
-5.1.1.5 Main Menu Quit Button (GUI.MM_QT_BTN)	6
-5.1.1.6 Main Menu Logout Button (GUI.MM_LO_BTN)	6
-5.1.1.7 Mode Pause Button (GUI.MPS_BTN)	6
-5.1.1.8 Pause Menu Resume Button (GUI.PM_RES_BTN)	6
-5.1.1.9 Pause Menu Main Menu Button (GUI.PM_MM_BTN)	6
-5.1.1.10 Pause Menu Quit Button (GUI.PM_QT_BTN)	6
-5.1.1.11 Orientation Mode Related Data Display (GUI.OM_DATA_DISP)	6
-5.1.1.12 War Room Mode Related Data Display (GUI.WRM_DATA_DISP)	6
-5.1.2 Test Cases	7
+[1.INTRODUCTION](#introduction)<br>
+[1.1. Version Control](#versioncontrol)<br>
+[1.2. Overview](#overview)<br>
+[1.3. Scope](#scope)<br>
+[1.4. Terminology](#termin)<br>
+[2. FEATURES TO BE TESTED](#feat)<br>
+[2.1. Graphical User Interface](#gui)<br>
+[2.2. Login Operation](#log)<br>
+[2.3. Orientation Mode](#om)<br>
+[2.4 War Room Mode](#wrm)<br>
+[3. ITEM PASS/FAIL CRITERIA](#itemp)<br>
+[3.1 Entry Criteria](#entry)<br>
+[3.2 Exit Criteria](#exit)<br>
+[4. REFERENCES](#ref)<br>
+[5. TEST DESIGN SPECIFICATIONS](#tds)<br>
+[5.1. Graphical User Interface (GUI)](#gui2)<br>
+[5.1.1. Subfeatures to be tested](#sub5)<br>
+[5.1.1.1. Login Button (GUI.L_BTN)](#lbtn)<br>
+[5.1.1.2. Login Page Quit Button (GUI. LP_QT_BTN)](#lpqtbtn)<br>
+[5.1.1.3. Main Menu Orientation Mode Button (GUI.MM_OM_BTN)](#mmombtn)<br>
+[5.1.1.4. Main Menu War Room Mode Button (GUI.MM_WRM_BTN)](#mmwrmbtn)<br>
+[5.1.1.5. Main Menu Quit Button (GUI.MM_QT_BTN)](#mmqtbtn)<br>
+[5.1.1.6. Main Menu Logout Button (GUI.MM_LO_BTN)](#mmlobtn)<br>
+[5.1.1.7. Mode Pause Button (GUI.MPS_BTN)](#mpsbtn)<br>
+[5.1.1.8. Pause Menu Resume Button (GUI.PM_RES_BTN)	6
+[5.1.1.9. Pause Menu Main Menu Button (GUI.PM_MM_BTN)	6
+[5.1.1.10. Pause Menu Quit Button (GUI.PM_QT_BTN)	6
+[5.1.1.11. Orientation Mode Related Data Display (GUI.OM_DATA_DISP)	6
+[5.1.1.12. War Room Mode Related Data Display (GUI.WRM_DATA_DISP)	6
+[5.1.2. Test Cases	7
 Login Operation (LO)	9
 5.2.1 Subfeatures to be tested	9
 5.2.1.1 Standard user (LO_STD)	9
@@ -89,8 +89,11 @@ WRM.SMV	20
 
 
 
+<a name="introduction"/>
 
 # 1. INTRODUCTION
+
+<a name="versioncontrol"/>
 
 ## 1.1 Version Control
 
@@ -98,12 +101,17 @@ WRM.SMV	20
 | ------------- | ------------- | ------------- |
 | 1.0  | First Version | March 13, 2018 |
 
+<a name="overview"/>
 
 ## 1.2 Overview
 Use cases, graphical user interface features, system functionalities, and usability factors of Augmented Reality Based Continuous Onboarding Framework is planned to be tested. All the components of the project is going to be tested incrementally after a sprint is finished and after all the components are completed, system will be tested as a whole.  
 
+<a name="scope"/>
+
 ## 1.3 Scope
 This document includes the test plan, test design specifications and the test cases correspond to the test plan of the project named Augmented Reality Based Continuous Onboarding Framework.
+
+<a name="termin"/>
 
 ## 1.4 Terminology
 
@@ -114,17 +122,32 @@ This document includes the test plan, test design specifications and the test ca
 | SRS | Software Requirements Specification|
 | SDD | Software Design Description|
 
+<a name="feat"/>
 
 # 2. FEATURES TO BE TESTED
 There are five main parts and they have some some subfeatures that need to be tested. and this section lists and gives a brief description of all these major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
+
+<a name="gui"/>
+
 ## 2.1 Graphical User Interface
 Graphical User Interface contains all the visual components that the user sees and uses in the system. There are texts, buttons, images, videos, panels, and some other visual objects seen while using the system. For this feature, each GUI component will be tested individually whether they are placed correctly on the screen and whether they provides the correct functionality that is expected.
+
+<a name="log"/>
+
 ## 2.2 Login Operation
 User logins to the system from the login page. After the user inputs username and password, validation check is done, after valid inputs user starts to use the system.
+
+<a name="om"/>
+
 ## 2.3 Orientation Mode
 In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. For every developer, a unique image is defined and exists in the system database and the information of the corresponding developer is reached from the data source servers. During lifetime of the system, database connection should always be awake to retrieve data.
+
+<a name="wrm"/>
+
 ## 2.4 War Room Mode
 In this mode, user can access the information about the scrum board by scanning the unique image which belongs to selected board. For every scrum board, a unique image is defined and exists in the system database. By scanning the related image, data about the project meeting which was saved on this board will be displayed on the camera screen. During lifetime of the system, database connection should always be awake to retrieve data.
+
+<a name="itemp"/>
 
 # 3. ITEM PASS/FAIL CRITERIA
 In this section,  the general rule to use to decide when a test case passes and when it fails is described.
