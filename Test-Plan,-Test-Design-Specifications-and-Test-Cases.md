@@ -735,4 +735,6 @@ User can see the meeting information about some project according to his version
 
 # 7.TRACEABILITY MATRIX
 
+![]()
 
+_Figure 1: Traceability Matrix_
