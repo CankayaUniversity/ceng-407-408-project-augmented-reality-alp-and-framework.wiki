@@ -542,14 +542,45 @@ User can see the meeting information about some project according to his version
 
 ## 6.16 WRM.SIT
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | WRM_SIT.01 |
+| **Purpose**  | Scanning image target to reach project and meeting information in war room mode. |
+| **Requirements**  | 3.2.5 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 5 Minutes |
+| **Dependency**  | War room mode should be opened.|
+| **Setup**  |War room mode should be implemented and image marker database should be up to date. |
+| **Procedure**  | [A01] Focus camera to an image marker of a white board.<br> [A02] Scan the image. <br> [V01] Observe project selection buttons appeared.|
+| **Cleanup**  | Exit |
 
 ## 6.17 WRM.SP
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | WRM.SP.01 |
+| **Purpose**  | Selecting a project to see it’s information and meeting history.|
+| **Requirements**  | 3.2.5 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 5 Minutes |
+| **Dependency**  | War room mode should be opened and an image marker is recognized |
+| **Setup**  |War room moode should be implemented. |
+| **Procedure**  | [V01] Observe project selection buttons on screen after image marker recognition. <br> [A01] Select any project to see information and history about it. <br> [V02] Meeting information panel will open. <br> [V03] Observe that information is accurate and in the form of image, text and progress bar. |
+| **Cleanup**  | Exit |
 
 ## 6.18 WRM.SMV
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | WRM.SMV.01 |
+| **Purpose**  | Selecting a meeting version to see project information.|
+| **Requirements**  | 3.2.5 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 5 Minutes |
+| **Dependency**  | Any meeting version of a project should be opened and version buttons should be placed on the screen. |
+| **Setup**  |War room moode should be implemented. |
+| **Procedure**  | [V01] Observe version selection buttons are placed on informative panel. <br> [A01] Select any meeting version for a project. <br> [V02] Informative panel will change. <br> [V03] Observe new panel data is accurate and in the form of image, text and progress bar.|
+| **Cleanup**  | Exit |
 
 
 
