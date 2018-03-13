@@ -110,7 +110,7 @@ This document includes the test plan, test design specifications and the test ca
 ## 1.4 Terminology
 
 | Acyronym  | Definition |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- |
 | AR  | Augmented Reality |
 | GUI |  Graphical User Interface |
 | SRS | Software Requirements Specification|
