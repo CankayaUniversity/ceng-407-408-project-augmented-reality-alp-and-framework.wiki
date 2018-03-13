@@ -67,7 +67,7 @@ H. İrem ÖGE 201311040
 [5.4.1.2. Select Project (WRM.SP)](#wrmsp)<br>
 [5.4.1.3. Select Meeting Version of Project (WRM.SMV)](#wrmsmv)<br>
 [5.4.2. Test Cases](#tc542)<br>
-[6. Detailed Test Cases](#dtc)<br>
+[6. DETAILED TEST CASES](#dtc)<br>
 [6.1. GUI.L_BTN](#dtc1)<br>
 [6.2. GUI. LP_QT_BTN](#dtc2)<br>
 [6.3. GUI.MM_OM_BTN](#dtc3)<br>
@@ -86,6 +86,7 @@ H. İrem ÖGE 201311040
 [6.16. WRM.SIT](#dtc16)<br>
 [6.17. WRM.SP](#dtc117)<br>
 [6.18. WRM.SMV](#dtc18)<br>
+[7. TRACEABILITY MATRIX](#tm)<br>
 
 
 
@@ -404,7 +405,7 @@ User can see the meeting information about some project according to his version
 
 <a name="dtc"/>
 
-# 6. Detailed Test Cases
+# 6. DETAILED TEST CASES
 
 <a name="dtc1"/>
 
@@ -730,7 +731,7 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [V01] Observe version selection buttons are placed on informative panel. <br> [A01] Select any meeting version for a project. <br> [V02] Informative panel will change. <br> [V03] Observe new panel data is accurate and in the form of image, text and progress bar.|
 | **Cleanup**  | Exit |
 
-
-
+<a name="introduction"/>
+# 7. TRACEABILITY MATRIX
 
 
