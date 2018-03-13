@@ -307,347 +307,66 @@ User can see the meeting information about some project according to his version
 | **Procedure**  | [A01] Select “Login” button from home screen.<br> [V01] Main menu will be displayed on the screen.|
 | **Cleanup**  | Exit |
 
-GUI. LP_QT_BTN
+## 6.2 GUI. LP_QT_BTN
 
 
-GUI.MM_OM_BTN
+## 6.3 GUI.MM_OM_BTN
 
 
-GUI.MM_WRM_BTN
+## 6.4 GUI.MM_WRM_BTN
 
 
-GUI.MM_QT_BTN
+## 6.5 GUI.MM_QT_BTN
 
 
-GUI.MM_LO_BTN
+## 6.6 GUI.MM_LO_BTN
 
 
-GUI.MPS_BTN
+## 6.7 GUI.MPS_BTN
 
 
-GUI.PM_RES_BTN
-
-TC_ID
-GUI.PM_RES_BTN.01
-Purpose
-Resuming and going back to last application mode.
-Requirements
-3.2.3
-Priority
-High
-Estimated Time Needed
-2 Minutes
-Dependency
-“Resume” button should be displayed on pause menu. 
-Setup
-Pause menu should be prepared.
-Procedure
-[A01] Select “Resume” button on pause menu.
-[V01] Last application mode will continue to play.
-Cleanup
--
-
-GUI.PM_MM_BTN
-
-TC_ID
-GUI.PM_MM_BTN.01
-Purpose
-Going back to main menu from any application mode.
-Requirements
-3.2.3
-Priority
-Medium
-Estimated Time Needed
-2 Minutes
-Dependency
-“Main Menu” button should be displayed on pause menu. 
-Setup
-Pause menu should be prepared.
-Procedure
-[A01] Select “Main Menu” button from pause menu.
-[V01] Main Menu will open.
-Cleanup
-Exit
-
-GUI.PM_QT_BTN
-
-TC_ID
-GUI.PM_QT_BTN.01
-Purpose
-Quiting from application while any application mode is playing.
-Requirements
-3.2.3
-Priority
-Low
-Estimated Time Needed
-2 Minutes
-Dependency
-“Quit” button should be displayed on pause menu.
-Setup
-Pause menu should be prepared.
-Procedure
-[A01] Select “Quit” button from pause menu.
-[V01] Application will close.
-Cleanup
--
-
-GUI.OM_DATA_DISP
-
-TC_ID
-GUI.OM_DATA_DISP.01
-Purpose
-Showing person information in correct forms.
-Requirements
-3.2.4
-Priority
-High
-Estimated Time Needed
-3 Minutes
-Dependency
-Image marker should be scanned and recognized.
-Setup
-Data panel of orientation mode should be prepared.
-Procedure
-[A01] Scan image marker of any person.
-[V01] After recognizing image, data panel will open.
-[V01] Observe the person information is displayed on panel accurately.
-Cleanup
-Exit
-
-GUI.WRM_DATA_DISP
-
-TC_ID
-GUI.WRM_DATA_DISP.01
-Purpose
-Showing project and meeting information in correct forms.
-Requirements
-3.2.5
-Priority
-High
-Estimated Time Needed
-3 Minutes
-Dependency
-Image marker should be scanned and recognized.
-Setup
-Project selection and meeting data panel should be prepared. 
-Procedure
-[A01] Scan image marker of meeting board.
-[V01] After recognizing image, project selection menu will open.
-[A01] Select any project to see it’s meeting.
-[V01] Observe the meeting information is displayed on panel accurately.
-Cleanup
-Exit
-
-LO_STD
-
-TC_ID
-LO_STD.01
-Purpose
-Logging in to application.
-Requirements
-3.2.1
-Priority
-High
-Estimated Time Needed
-3 minutes
-Dependency
-Application should be started.
-Setup
-User should be existed in system database.
-Procedure
-[A01] Enter valid username to the related field of the login form.
-[A01] Enter valid password to the related field of the login form.
-[A01] Select “Login” button from home screen.
-[V01] Main menu will be displayed.
-Cleanup
-Exit
-
-TC_ID
-LO_STD.02
-Purpose
-Logging in to application.
-Requirements
-3.2.1
-Priority
-High
-Estimated Time Needed
-3 minutes
-Dependency
-Application should be started.
-Setup
-User should be existed in system database.
-Procedure
-[A01] Enter invalid username to the related field of the login form.
-[A01] Enter password to the related field of the login form.
-[A01] Select “Login” button from home screen.
-[V01] Observe “Incorrect login information” message.
-[V01] Login form entries will be cleaned.
-Cleanup
-Exit
+## 6.8 GUI.PM_RES_BTN
 
 
-TC_ID
-LO_STD.03
-Purpose
-Logging in to application.
-Requirements
-3.2.1
-Priority
-High
-Estimated Time Needed
-3 minutes
-Dependency
-Application should be started.
-Setup
-User should be existed in system database.
-Procedure
-[A01] Enter valid username to the related field of the login form.
-[A01] Enter invalid password to the related field of the login form.
-[A01] Select “Login” button from home screen.
-[V01] Observe “Incorrect login information” message.
-[V01] Login form entries will be cleaned.
-Cleanup
-Exit
 
-OM_SIT
-
-TC_ID
-OM_SIT.01
-Purpose
-Scanning image target to reach person information in orientation mode.
-Requirements
-3.2.4
-Priority
-High
-Estimated Time Needed
-5 Minutes
-Dependency
-Orientation mode should be opened.
-Setup
-Orientation mode should be implemented and image marker database should be up to date.
-Procedure
-[A01] Focus camera to an image marker of a person.
-[A01] Scan the image.
-[V01] Observe person information panel is appeared.
-[V01] Check information is accurate and in the form of video and text.
-Cleanup
-Exit
-
-OM.PP_VID
-
-TC_ID
-OM.PP_VID.01
-Purpose
-Playing the informative video about a person.
-Requirements
-3.2.4
-Priority
-High
-Estimated Time Needed
-2 Minutes
-Dependency
-Image marker should be recognized and informative panel should be opened and video is not playing.
-Setup
-Orientation mode should be implemented.
-Procedure
-[V01] Observe information panel is opened on screen.
-[A01] Click “Play/Pause” button once.
-[V01] Observe video has started.
-Cleanup
-Exit
+## 6.9 GUI.PM_MM_BTN
 
 
-TC_ID
-OM.PP_VID.02
-Purpose
-Pausing the informative video about a person.
-Requirements
-3.2.4
-Priority
-High
-Estimated Time Needed
-2 Minutes
-Dependency
-Image marker should be recognized and informative panel should be opened and video is playing.
-Setup
-Orientation mode should be implemented.
-Procedure
-[V01] Observe information panel is opened on screen.
-[A01] Click “Play/Pause” button once.
-[V01] Observe video has stopped.
-Cleanup
-Exit
+## 6.10 GUI.PM_QT_BTN
 
-WRM.SIT
 
-TC_ID
-WRM_SIT.01
-Purpose
-Scanning image target to reach project and meeting information in war room mode.
-Requirements
-3.2.5
-Priority
-High
-Estimated Time Needed
-5 Minutes
-Dependency
-War room mode should be opened.
-Setup
-War room mode should be implemented and image marker database should be up to date.
-Procedure
-[A01] Focus camera to an image marker of a white board.
-[A01] Scan the image.
-[V01] Observe project selection buttons appeared.
-Cleanup
-Exit
+## 6.11 GUI.OM_DATA_DISP
 
-	WRM.SP
 
-TC_ID
-WRM.SP.01
-Purpose
-Selecting a project to see it’s information and meeting history.
-Requirements
-3.2.5
-Priority
-High
-Estimated Time Needed
-5 Minutes
-Dependency
-War room mode should be opened and an image marker is recognized.
-Setup
-War room moode should be implemented.
-Procedure
-[V01] Observe project selection buttons on screen after image marker recognition.
-[A01] Select any project to see information and history about it.
-[V01] Meeting information panel will open.
-[V01] Observe that information is accurate and in the form of image, text and progress bar.
-Cleanup
-Exit
 
-	WRM.SMV
+## 6.12 GUI.WRM_DATA_DISP
 
-TC_ID
-WRM.SMV.01
-Purpose
-Selecting a meeting version to see project information.
-Requirements
-3.2.5
-Priority
-High
-Estimated Time Needed
-5 Minutes
-Dependency
-Any meeting version of a project should be opened and version buttons should be placed on the screen.
-Setup
-War room mode should be implemented.
-Procedure
-[V01] Observe version selection buttons are placed on informative panel.
-[A01] Select any meeting version for a project.
-[V01] Informative panel will change.
-[V01] Observe new panel data is accurate and in the form of image, text and progress bar.
-Cleanup
-Exit
+
+
+## 6.13 LO_STD
+
+
+
+
+## 6.14 OM_SIT
+
+
+
+## 6.15 OM.PP_VID
+
+
+
+
+## 6.16 WRM.SIT
+
+
+## 6.17 WRM.SP
+
+
+
+## 6.18 WRM.SMV
+
+
 
 
 
