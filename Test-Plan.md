@@ -350,17 +350,59 @@ User can see the meeting information about some project according to his version
 | **Cleanup**  | Go back to main menu. |
 
 ## 6.5 GUI.MM_QT_BTN
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.MM_QT_BTN.01 |
+| **Purpose**  | Performing quit operation from the application. |
+| **Requirements**  | 3.2.2 |
+| **Priority**  | Low |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Main menu should be displayed. |
+| **Setup**  | Main menu screen should be prepared. |
+| **Procedure**  | [A01] Select “Quit” button from main menu.<br> [V01] Application will close.|
+| **Cleanup**  | - |
 
 ## 6.6 GUI.MM_LO_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.MM_LO_BTN.01 |
+| **Purpose**  | Performing logout operation from the application. |
+| **Requirements**  | 3.2.2 |
+| **Priority**  | Medium |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | Main menu should be displayed. |
+| **Setup**  | Main menu screen should be prepared. |
+| **Procedure**  | [A01] Select “Logout” button from main menu.<br> [V01] User session is deleted and login screen will be displayed.|
+| **Cleanup**  | Exit |
 
 ## 6.7 GUI.MPS_BTN
 
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.MPS_BTN.01 |
+| **Purpose**  | Pausing the running mode. |
+| **Requirements**  | 3.2.3 |
+| **Priority**  | Medium |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | “Back” or “Escape” button should be displayed. |
+| **Setup**  | Application should be installed to the mobile device. |
+| **Procedure**  | [A01] Select “Back” or “Escape” button from device.<br> [V01] Pause menu will open.|
+| **Cleanup**  | Go back to last application mode. |
 
 ## 6.8 GUI.PM_RES_BTN
 
-
+| | |
+| ----------------- | ------------- |
+| **TC_ID**  | GUI.PM_RES_BTN.01 |
+| **Purpose**  | Resuming and going back to last application mode. |
+| **Requirements**  | 3.2.3 |
+| **Priority**  | High |
+| **Estimated Time Needed**  | 2 Minutes |
+| **Dependency**  | “Resume” button should be displayed on pause menu.  |
+| **Setup**  | Pause menu should be prepared. |
+| **Procedure**  | [A01] Select “Resume” button on pause menu.<br> [V01] Last application mode will continue to play.|
+| **Cleanup**  | - |
 
 ## 6.9 GUI.PM_MM_BTN
 
