@@ -175,13 +175,13 @@ User can see the related data about the project after the image marker of the me
 
 ### 5.1.2 Test Cases
 
-| TC ID  | Requirements | Priority | Scenario Description |
-| ------------- | ------------- | ------------- | ------------- |
-| GUI.L_BTN.01 | 3.2.1 | H | Select “Login” button. After selecting, application redirects user to main menu. |
+|              TC ID| Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| GUI.L_BTN.01      | 3.2.1 | H | Select “Login” button. After selecting, application redirects user to main menu. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| GUI.LP_QT_BTN.01 | 3.2.1 | L | Select “Quit” button. After selecting, application will close. |
+| GUI.LP_QT_BTN.01  | 3.2.1 | L | Select “Quit” button. After selecting, application will close. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
@@ -206,7 +206,7 @@ User can see the related data about the project after the image marker of the me
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| GUI.PM_RES_BTN.01  | 3.2.3 | H | Select “Resume” option from the pause menu. After selecting, application continues to run on the current mode that is selected. |
+| GUI.PM_RES_BTN.01 | 3.2.3 | H | Select “Resume” option from the pause menu. After selecting, application continues to run on the current mode that is selected. |
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
