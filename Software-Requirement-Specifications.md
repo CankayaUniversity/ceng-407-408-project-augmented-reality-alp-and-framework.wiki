@@ -168,7 +168,7 @@ Exit from application
 
 #### Diagram:
 
-![](http://i67.tinypic.com/24njkf8.png)
+![]()
 
 Figure 1: Home Screen Use Case Diagram
 
