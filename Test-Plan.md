@@ -37,8 +37,8 @@ H. İrem ÖGE 201311040
 [3.2 Exit Criteria](#exit)<br>
 [4. REFERENCES](#ref)<br>
 [5. TEST DESIGN SPECIFICATIONS](#tds)<br>
-[5.1. Graphical User Interface (GUI)](#gui2)<br>
-[5.1.1. Subfeatures to be tested](#sub5)<br>
+[5.1. Graphical User Interface (GUI)](#gui51)<br>
+[5.1.1. Subfeatures to be tested](#sub511)<br>
 [5.1.1.1. Login Button (GUI.L_BTN)](#lbtn)<br>
 [5.1.1.2. Login Page Quit Button (GUI. LP_QT_BTN)](#lpqtbtn)<br>
 [5.1.1.3. Main Menu Orientation Mode Button (GUI.MM_OM_BTN)](#mmombtn)<br>
@@ -46,46 +46,46 @@ H. İrem ÖGE 201311040
 [5.1.1.5. Main Menu Quit Button (GUI.MM_QT_BTN)](#mmqtbtn)<br>
 [5.1.1.6. Main Menu Logout Button (GUI.MM_LO_BTN)](#mmlobtn)<br>
 [5.1.1.7. Mode Pause Button (GUI.MPS_BTN)](#mpsbtn)<br>
-[5.1.1.8. Pause Menu Resume Button (GUI.PM_RES_BTN)	6
-[5.1.1.9. Pause Menu Main Menu Button (GUI.PM_MM_BTN)	6
-[5.1.1.10. Pause Menu Quit Button (GUI.PM_QT_BTN)	6
-[5.1.1.11. Orientation Mode Related Data Display (GUI.OM_DATA_DISP)	6
-[5.1.1.12. War Room Mode Related Data Display (GUI.WRM_DATA_DISP)	6
-[5.1.2. Test Cases	7
-Login Operation (LO)	9
-5.2.1 Subfeatures to be tested	9
-5.2.1.1 Standard user (LO_STD)	9
-5.2.2 Test Cases	9
-Orientation Mode (OM)	9
-5.3.1 Subfeatures to be tested	9
-5.3.1.1 Scan Image Target (OM_SIT)	9
-5.3.1.2 Play and Pause Informative Video (OM.PP_VID)	9
-5.3.2 Test Cases	10
-War Room Mode (WRM)	10
-5.4.1 Subfeatures to be tested	10
-5.4.1.1 Scan Image Target (WRM.SIT)	10
-5.4.1.2 Select Project (WRM.SP)	10
-5.4.1.3 Select Meeting Version of Project (WRM.SMV)	10
-5.4.2 Test Cases	10
-Detailed Test Cases	11
-GUI.L_BTN	11
-GUI. LP_QT_BTN	11
-GUI.MM_OM_BTN	12
-GUI.MM_WRM_BTN	12
-GUI.MM_QT_BTN	13
-GUI.MM_LO_BTN	13
-GUI.MPS_BTN	14
-GUI.PM_RES_BTN	14
-GUI.PM_MM_BTN	14
-GUI.PM_QT_BTN	15
-GUI.OM_DATA_DISP	15
-GUI.WRM_DATA_DISP	16
-LO_STD	16
-OM_SIT	17
-OM.PP_VID	18
-WRM.SIT	19
-WRM.SP	19
-WRM.SMV	20
+[5.1.1.8. Pause Menu Resume Button (GUI.PM_RES_BTN)](#pmresbtn)<br>
+[5.1.1.9. Pause Menu Main Menu Button (GUI.PM_MM_BTN)](#pmmmbtn)<br>
+[5.1.1.10. Pause Menu Quit Button (GUI.PM_QT_BTN)](#pmqtbtn)<br>
+[5.1.1.11. Orientation Mode Related Data Display (GUI.OM_DATA_DISP)](#omdatadisp)<br>
+[5.1.1.12. War Room Mode Related Data Display (GUI.WRM_DATA_DISP)](#wrmdatadisp)<br>
+[5.1.2. Test Cases](#tc512)<br>
+[5.2. Login Operation (LO)](#lo52)<br>
+[5.2.1. Subfeatures to be tested](#sub521)<br>
+[5.2.1.1. Standard user (LO_STD)](#lostd)<br>
+[5.2.2. Test Cases](#tc522)<br>
+[5.3. Orientation Mode (OM)](#om53)<br>
+[5.3.1. Subfeatures to be tested](#sub531)<br>
+[5.3.1.1. Scan Image Target (OM_SIT)](#omsit)<br>
+[5.3.1.2. Play and Pause Informative Video (OM.PP_VID)](#omppvid)<br>
+[5.3.2. Test Cases](#tc532)<br>
+[5.4. War Room Mode (WRM)](#wrm54)<br>
+[5.4.1. Subfeatures to be tested](#sub541)<br>
+[5.4.1.1. Scan Image Target (WRM.SIT)](#wrmsit)<br>
+[5.4.1.2. Select Project (WRM.SP)](#wrmsp)<br>
+[5.4.1.3. Select Meeting Version of Project (WRM.SMV)](#wrmsmv)<br>
+[5.4.2. Test Cases](#tc542)<br>
+[6. Detailed Test Cases](#dtc)<br>
+[6.1. GUI.L_BTN](#mmlobtn)<br>
+[6.2. GUI. LP_QT_BTN](#mmlobtn)<br>
+[6.3. GUI.MM_OM_BTN](#mmlobtn)<br>
+[6.4. GUI.MM_WRM_BTN](#mmlobtn)<br>
+[6.5. GUI.MM_QT_BTN](#mmlobtn)<br>
+[6.6. GUI.MM_LO_BTN](#mmlobtn)<br>
+[6.7. GUI.MPS_BTN](#mmlobtn)<br>
+[6.8. GUI.PM_RES_BTN](#mmlobtn)<br>
+[6.9. GUI.PM_MM_BTN](#mmlobtn)<br>
+[6.10. GUI.PM_QT_BTN](#mmlobtn)<br>
+[6.11. GUI.OM_DATA_DISP](#mmlobtn)<br>
+[6.12. GUI.WRM_DATA_DISP](#mmlobtn)<br>
+[6.13. LO_STD](#mmlobtn)<br>
+[6.14. OM_SIT](#mmlobtn)<br>
+[6.15. OM.PP_VID](#mmlobtn)<br>
+[6.16. WRM.SIT](#mmlobtn)<br>
+[6.17. WRM.SP](#mmlobtn)<br>
+[6.18. WRM.SMV](#mmlobtn)<br>
 
 
 
