@@ -224,240 +224,62 @@ User can see the related data about the project after the image marker of the me
 | ----------------- | ------------- | ------------- | ------------- |
 |  GUI.WRM_DATA_DISP.01 | 3.2.5 | H | Scan a meeting room image while the application is on War Room Mode. After scanning a valid image marker, progress bar, image, and texts are displayed on the screen which are accurate with system database.|
 
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-|  | | | |
-
-
-GUI.L_BTN.01
-3.2.1
-H
-Select “Login” button. After selecting, application redirects user to main menu.
-
- 
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI. LP_QT_BTN.01
-3.2.1
-L
-Select “Quit” button. After selecting, application will close.
-
- 
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.MM_OM_BTN.01
-3.2.2
-H
-Select “Orientation Mode” button from main menu. After selecting, application redirects user to orientation mode.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.MM_WRM_BTN.01
-3.2.2
-H
-Select “War Room Mode” button from main menu. After selecting, application redirects user to war room mode.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.MM_QT_BTN.01
-3.2.2
-L
-Select “Quit” button from main menu. After selecting, application will close.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.MM_LO_BTN.01
-3.2.2
-M
-Select “Logout” button from main menu. After selecting, session data deleted and application redirects user to login page.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.MPS_BTN.01
-3.2.3
-M
-Press back or escape button of the device. After pressing, application redirects user to pause menu.
-
-
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.PM_RES_BTN.01
-3.2.3
-H
-Select “Resume” option from the pause menu. After selecting, application continues to run on the current mode that is selected.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.PM_MM_BTN.01
-3.2.3
-M
-Select “Main Menu” option from the pause menu. After selecting, application redirects the user to Main Menu.
-
-
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.PM_QT_BTN.01
-3.2.3
-L
-Select “Quit” option from the pause menu. After selecting, application will close.
-
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.OM_DATA_DISP.01
-3.2.4
-H
-Scan an employee image while the application is on Orientation Mode. After scanning a valid image marker, video and texts are displayed on the screen which are accurate with system database.
-
-TC ID
-Requirements
-Priority
-Scenario Description
-GUI.WRM_DATA_DISP.01
-3.2.5
-H
-Scan a meeting room image while the application is on War Room Mode. After scanning a valid image marker, progress bar, image, and texts are displayed on the screen which are accurate with system database.
-
-
-Login Operation (LO)
-5.2.1 Subfeatures to be tested
-5.2.1.1 Standard user (LO_STD)
+## 5.2 Login Operation (LO)
+### 5.2.1 Subfeatures to be tested
+#### 5.2.1.1 Standard user (LO_STD)
 User should login to use the system with valid username and password. Login operation guarantees that only the authorized users can use the system.
-5.2.2 Test Cases
+### 5.2.2 Test Cases
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| LO_STD.01 | 3.2.1 | H | Enter valid username and password then select “Login” button. Application redirects user to main menu. |
+| LO_STD.02 | 3.2.1 | H | Enter invalid username or password then select “Login” button. Application gives warning and deletes user entry from login form. |
  
-TC ID
-Requirements
-Priority
-Scenario Description
-LO_STD.01
-3.2.1
-H
-Enter valid username and password then select “Login” button. Application redirects user to main menu.
-LO_STD.02
-3.2.1
-H
-Enter invalid username or password then select “Login” button. Application gives warning and deletes user entry from login form.
 
 
-Orientation Mode (OM)
-5.3.1 Subfeatures to be tested
-5.3.1.1 Scan Image Target (OM_SIT)
+## 5.3 Orientation Mode (OM)
+### 5.3.1 Subfeatures to be tested
+#### 5.3.1.1 Scan Image Target (OM_SIT)
 While the application is on the Orientation Mode, camera screen is opened and user scans the image marker that is specified for each individual person.	
-5.3.1.2 Play and Pause Informative Video (OM.PP_VID)
+####5.3.1.2 Play and Pause Informative Video (OM.PP_VID)
 User can play an informative video of the person that the scanned image belongs to. User can play or pause the video.
 
-5.3.2 Test Cases
+### 5.3.2 Test Cases
 
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| OM_SIT.01 | 3.2.4 | H | Put device camera on the image target. After scanning and recognizing the target, application shows person information as video and text which are accurate with the system database. |
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| OM.PP_VID.01 | 3.2.4 | H | Click “Play/Pause” button. Application plays informative video if it is stopped. Or, application stops video if it is playing. |
   	 
-TC ID
-Requirements
-Priority
-Scenario Description
-OM_SIT.01
-3.2.4
-H
-Put device camera on the image target. After scanning and recognizing the target, application shows person information as video and text which are accurate with the system database.
 
-
- 
-TC ID
-Requirements
-Priority
-Scenario Description
-OM.PP_VID.01
-3.2.4
-H
-Click “Play/Pause” button. Application plays informative video if it is stopped. Or, application stops video if it is playing.
-
-War Room Mode (WRM)
-5.4.1 Subfeatures to be tested
-	5.4.1.1 Scan Image Target (WRM.SIT)
+## 5.4 War Room Mode (WRM)
+### 5.4.1 Subfeatures to be tested
+#### 5.4.1.1 Scan Image Target (WRM.SIT)
 While the application is on the War Room Mode, camera screen is opened and user scans the image marker that is specified for each meeting room.	
-	5.4.1.2 Select Project (WRM.SP)
+
+#### 5.4.1.2 Select Project (WRM.SP)
 User should select the project at first to see any meeting information. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera.
-	5.4.1.3 Select Meeting Version of Project (WRM.SMV)
+#### 5.4.1.3 Select Meeting Version of Project (WRM.SMV)
 User can see the meeting information about some project according to his version selection. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera. 
-5.4.2 Test Cases
 
-TC ID
-Requirements
-Priority
-Scenario Description
-WRM.SIT.01
-3.2.5
-H
-Put device camera on the image target. After scanning and recognizing the target, application shows project selection buttons to the user. 
+### 5.4.2 Test Cases
 
- 
-TC ID
-Requirements
-Priority
-Scenario Description
-WRM_SP.01
-3.2.5
-H
-Select a project to see it’s meeting data. After clicking project button, application shows related meeting data as text, image, progress bar and buttons which are accurate with system database.
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| WRM.SIT.01 | 3.2.5 | H | Put device camera on the image target. After scanning and recognizing the target, application shows project selection buttons to the user.  |
 
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| WRM_SP.01 | 3.2.5 | H | Select a project to see it’s meeting data. After clicking project button, application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
 
-TC ID
-Requirements
-Priority
-Scenario Description
-WRM_SMV.01
-3.2.5
-H
-Select a meeting version about a project. Application shows related meeting data as text, image, progress bar and buttons which are accurate with system database.
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+| WRM_SMV.01 | 3.2.5| H | Select a meeting version about a project. Application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
 
-Detailed Test Cases
+# 6. Detailed Test Cases
 GUI.L_BTN
 
 TC_ID
