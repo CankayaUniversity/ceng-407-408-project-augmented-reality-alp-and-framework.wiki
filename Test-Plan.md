@@ -100,60 +100,24 @@ WRM.SMV	20
 | |   | |
 |  | | |
 
-Version No
-Description of Changes
-Date
-1.0
-First Version
-March 13, 2018
 
+## 1.2 Overview
+Use cases, graphical user interface features, system functionalities, and usability factors of Augmented Reality Based Continuous Onboarding Framework is planned to be tested. All the components of the project is going to be tested incrementally after a sprint is finished and after all the components are completed, system will be tested as a whole.  
 
-
-
-
-
-
-
-
-
-
-
-
-Overview
-Use cases, graphical user interface features, system functionalities, and usability factors of Augmented Reality Based Continuous Onboarding Framework is planned to be tested. All the components of the project is going to be tested incrementally after a sprint [1] is finished and after all the components are completed, system will be tested as a whole.  
-
-Scope
+## 1.3 Scope
 This document includes the test plan, test design specifications and the test cases correspond to the test plan of the project named Augmented Reality Based Continuous Onboarding Framework.
-Terminology
 
-Acronym
-Definition
+## 1.4 Terminology
 
-
-AR
-
-Augmented Reality
-
-
-GUI
-
-Graphical User Interface
+| Acyronym  | Definition |
+| ------------- | ------------- | ------------- |
+| AR  | Augmented Reality |
+| GUI |  Graphical User Interface |
+| SRS | Software Requirements Specification|
+| SDD | Software Design Description|
 
 
-
-SRS
-
-
-
-Software Requirements Specification
-
-SDD
-
-
-Software Design Description
-
-
-FEATURES TO BE TESTED
+# 2. FEATURES TO BE TESTED
 There are five main parts and they have some some subfeatures that need to be tested. and this section lists and gives a brief description of all these major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 Graphical User Interface
 Graphical User Interface contains all the visual components that the user sees and uses in the system. There are texts, buttons, images, videos, panels, and some other visual objects seen while using the system. For this feature, each GUI component will be tested individually whether they are placed correctly on the screen and whether they provides the correct functionality that is expected.
