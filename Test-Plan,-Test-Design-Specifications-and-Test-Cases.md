@@ -735,6 +735,6 @@ User can see the meeting information about some project according to his version
 
 # 7.TRACEABILITY MATRIX
 
-![](http://i67.tinypic.com/fnajye.png)
+![](http://i65.tinypic.com/5xlhfa.png)
 
 _Figure 1: Traceability Matrix_
