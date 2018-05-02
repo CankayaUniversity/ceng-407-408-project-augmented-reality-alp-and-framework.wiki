@@ -31,7 +31,7 @@ H. İrem ÖGE 201311040
 [2.1. Graphical User Interface](#gui)<br>
 [2.2. Login Operation](#log)<br>
 [2.3. Orientation Mode](#om)<br>
-[2.4 War Room Mode](#wrm)<br>
+[2.4 Operation Mode](#wrm)<br>
 [3. ITEM PASS/FAIL CRITERIA](#itemp)<br>
 [3.1 Entry Criteria](#entry)<br>
 [3.2 Exit Criteria](#exit)<br>
@@ -42,7 +42,7 @@ H. İrem ÖGE 201311040
 [5.1.1.1. Login Button (GUI.L_BTN)](#lbtn)<br>
 [5.1.1.2. Login Page Quit Button (GUI. LP_QT_BTN)](#lpqtbtn)<br>
 [5.1.1.3. Main Menu Orientation Mode Button (GUI.MM_OM_BTN)](#mmombtn)<br>
-[5.1.1.4. Main Menu War Room Mode Button (GUI.MM_WRM_BTN)](#mmwrmbtn)<br>
+[5.1.1.4. Main Menu Operation Mode Button (GUI.MM_OPM_BTN)](#mmwrmbtn)<br>
 [5.1.1.5. Main Menu Quit Button (GUI.MM_QT_BTN)](#mmqtbtn)<br>
 [5.1.1.6. Main Menu Logout Button (GUI.MM_LO_BTN)](#mmlobtn)<br>
 [5.1.1.7. Mode Pause Button (GUI.MPS_BTN)](#mpsbtn)<br>
@@ -50,7 +50,7 @@ H. İrem ÖGE 201311040
 [5.1.1.9. Pause Menu Main Menu Button (GUI.PM_MM_BTN)](#pmmmbtn)<br>
 [5.1.1.10. Pause Menu Quit Button (GUI.PM_QT_BTN)](#pmqtbtn)<br>
 [5.1.1.11. Orientation Mode Related Data Display (GUI.OM_DATA_DISP)](#omdatadisp)<br>
-[5.1.1.12. War Room Mode Related Data Display (GUI.WRM_DATA_DISP)](#wrmdatadisp)<br>
+[5.1.1.12. Operation Mode Related Data Display (GUI.OPM_DATA_DISP)](#wrmdatadisp)<br>
 [5.1.2. Test Cases](#tc512)<br>
 [5.2. Login Operation (LO)](#lo52)<br>
 [5.2.1. Subfeatures to be tested](#sub521)<br>
@@ -61,7 +61,7 @@ H. İrem ÖGE 201311040
 [5.3.1.1. Scan Image Target (OM_SIT)](#omsit)<br>
 [5.3.1.2. Play and Pause Informative Video (OM.PP_VID)](#omppvid)<br>
 [5.3.2. Test Cases](#tc532)<br>
-[5.4. War Room Mode (WRM)](#wrm54)<br>
+[5.4. Operation Mode (OPM)](#wrm54)<br>
 [5.4.1. Subfeatures to be tested](#sub541)<br>
 [5.4.1.1. Scan Image Target (WRM.SIT)](#wrmsit)<br>
 [5.4.1.2. Select Project (WRM.SP)](#wrmsp)<br>
