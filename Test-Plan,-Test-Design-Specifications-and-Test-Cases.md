@@ -63,15 +63,14 @@ H. İrem ÖGE 201311040
 [5.3.2. Test Cases](#tc532)<br>
 [5.4. Operation Mode (OPM)](#wrm54)<br>
 [5.4.1. Subfeatures to be tested](#sub541)<br>
-[5.4.1.1. Scan Image Target (WRM.SIT)](#wrmsit)<br>
-[5.4.1.2. Select Project (WRM.SP)](#wrmsp)<br>
-[5.4.1.3. Select Meeting Version of Project (WRM.SMV)](#wrmsmv)<br>
+[5.4.1.1. Scan Task (OPM.ST)](#wrmsit)<br>
+[5.4.1.2. Scan Person Image (OPM.SPI)](#wrmsp)<br>
 [5.4.2. Test Cases](#tc542)<br>
 [6. DETAILED TEST CASES](#dtc)<br>
 [6.1. GUI.L_BTN](#dtc1)<br>
 [6.2. GUI. LP_QT_BTN](#dtc2)<br>
 [6.3. GUI.MM_OM_BTN](#dtc3)<br>
-[6.4. GUI.MM_WRM_BTN](#dtc4)<br>
+[6.4. GUI.MM_OPM_BTN](#dtc4)<br>
 [6.5. GUI.MM_QT_BTN](#dtc5)<br>
 [6.6. GUI.MM_LO_BTN](#dtc6)<br>
 [6.7. GUI.MPS_BTN](#dtc7)<br>
@@ -79,13 +78,12 @@ H. İrem ÖGE 201311040
 [6.9. GUI.PM_MM_BTN](#dtc9)<br>
 [6.10. GUI.PM_QT_BTN](#dtc10)<br>
 [6.11. GUI.OM_DATA_DISP](#dtc11)<br>
-[6.12. GUI.WRM_DATA_DISP](#dtc12)<br>
+[6.12. GUI.OPM_DATA_DISP](#dtc12)<br>
 [6.13. LO_STD](#dtc13)<br>
 [6.14. OM_SIT](#dtc14)<br>
 [6.15. OM.PP_VID](#dtc15)<br>
-[6.16. WRM.SIT](#dtc16)<br>
-[6.17. WRM.SP](#dtc117)<br>
-[6.18. WRM.SMV](#dtc18)<br>
+[6.16. OPM.ST](#dtc16)<br>
+[6.17. OPM.SPI](#dtc117)<br>
 [7. TRACEABILITY MATRIX](#tm)<br>
 
 
@@ -101,6 +99,7 @@ H. İrem ÖGE 201311040
 | Version No  | Description of Changes | Data |
 | ------------- | ------------- | ------------- |
 | 1.0  | First Version | March 13, 2018 |
+| 1.1  | Updated According to SDD Document | May 2, 2018 |
 
 <a name="overview"/>
 
@@ -145,8 +144,8 @@ In this mode, user can access the profile information of the developer by scanni
 
 <a name="wrm"/>
 
-## 2.4 War Room Mode
-In this mode, user can access the information about the scrum board by scanning the unique image which belongs to selected board. For every scrum board, a unique image is defined and exists in the system database. By scanning the related image, data about the project meeting which was saved on this board will be displayed on the camera screen. During lifetime of the system, database connection should always be awake to retrieve data.
+## 2.4 Operation Mode
+In this mode, user can access the information about the scrum board by scanning the unique image which belongs to selected task item. For every task item in scrum board, a unique image is defined and exists in the system database. By scanning the related image, data about the item which was saved on this board will be displayed on the camera screen. Also, in this mode, unique images of the people that work in that project can be scanned to the camera and task informations for that person is displayed. During lifetime of the system, data source connection should always be awake to retrieve data.
 
 <a name="itemp"/>
 
@@ -170,9 +169,9 @@ All High and Medium Priority test cases passed
 <a name="ref"/>
 
 # 4. REFERENCES
-[1] CENG408_Group1_SRS_V2.0, February 21, 2018
+[1] CENG408_Group1_SRS_V3.0, May 01, 2018
 
-[2] CENG408_Group1_SDD_V2.0, February 21, 2018
+[2] CENG408_Group1_SDD_V3.0, May 01, 2018
 
 <a name="tds"/>
 
@@ -203,8 +202,8 @@ User can start the orientation mode when the “Orientation Mode” option is se
 
 <a name="mmwrmbtn"/>
 
-#### 5.1.1.4 Main Menu War Room Mode Button (GUI.MM_WRM_BTN)
-User can start the war room mode when the “War Room Mode” option is selected from the main menu.
+#### 5.1.1.4 Main Menu Operation Mode Mode Button (GUI.MM_OPM_BTN)
+User can start the Operation Mode mode when the “Operation Mode Mode” option is selected from the main menu.
 
 <a name="mmqtbtn"/>
 
@@ -243,8 +242,8 @@ User can see the related data about the developer after the image marker of the 
 
 <a name="wrmdatadisp"/>
 
-#### 5.1.1.12 War Room Mode Related Data Display (GUI.WRM_DATA_DISP)
-User can see the related data about the project after the image marker of the meeting room is recognized. The information is in the form of image, text, and progress bar.
+#### 5.1.1.12 Operation Mode Related Data Display (GUI.OPM_DATA_DISP)
+User can see the related data about the task after the image marker of the task item is recognized. The information is in the form of text.
 
 <a name="tc512"/>
 
@@ -267,7 +266,7 @@ User can see the related data about the project after the image marker of the me
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| GUI.MM_WRM_BTN.01 | 3.2.2 | H | Select “War Room Mode” button from main menu. After selecting, application redirects user to war room mode. |
+| GUI.MM_OPM_BTN.01 | 3.2.2 | H | Select “Operation Mode” button from main menu. After selecting, application redirects user to operation mode. |
 
 
 | TC ID  | Requirements | Priority | Scenario Description |
@@ -307,7 +306,12 @@ User can see the related data about the project after the image marker of the me
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-|  GUI.WRM_DATA_DISP.01 | 3.2.5 | H | Scan a meeting room image while the application is on War Room Mode. After scanning a valid image marker, progress bar, image, and texts are displayed on the screen which are accurate with system database.|
+|  GUI.OPM_DATA_DISP.01 | 3.2.5 | H | Scan a task image while the application is on Operation Mode. After scanning a valid image marker, texts are displayed on the screen which are accurate with system database.|
+
+
+| TC ID  | Requirements | Priority | Scenario Description |
+| ----------------- | ------------- | ------------- | ------------- |
+|  GUI.OPM_DATA_DISP.02 | 3.2.5 | H | Scan a target image of a person while the application is on Operation Mode. After scanning a valid image marker, current tasks and shared tasks as texts are displayed on the screen which are accurate with system database.|
 
 <a name="lo52"/>
 
@@ -364,7 +368,7 @@ User can play an informative video of the person that the scanned image belongs 
   	 
 <a name="wrm54"/>
 
-## 5.4 War Room Mode (WRM)
+## 5.4 Operation Mode (OPM)
 
 <a name="sub541"/>
 
@@ -372,36 +376,29 @@ User can play an informative video of the person that the scanned image belongs 
 
 <a name="wrmsit"/>
 
-#### 5.4.1.1 Scan Image Target (WRM.SIT)
-While the application is on the War Room Mode, camera screen is opened and user scans the image marker that is specified for each meeting room.	
+#### 5.4.1.1 Scan Task (OPM.ST)
+User should scan the QR code of a task of the project at first to see any information about that task. The scanning is done with by device camera in the Operation Mode.
 
 <a name="wrmsp"/>
 
-#### 5.4.1.2 Select Project (WRM.SP)
-User should select the project at first to see any meeting information. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera.
 
-<a name="wrmsmv"/>
+#### 5.4.1.2 Scan Person Image (OPM.SPI)
+User should scan the the image of a person at first to see any information about the tasks information of that person. The scanning is done with by device camera in the Operation Mode.
 
-#### 5.4.1.3 Select Meeting Version of Project (WRM.SMV)
-User can see the meeting information about some project according to his version selection. The selection is done with virtual buttons which are placed into physical environment that can be seen through device camera. 
-
+ 
 <a name="tc542"/>
 
 ### 5.4.2 Test Cases
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| WRM.SIT.01 | 3.2.5 | H | Put device camera on the image target. After scanning and recognizing the target, application shows project selection buttons to the user.  |
+| OPM_SP.01 | 3.2.5 | H | Scan a task image on the Scrum board to see it’s detailed data. After scanning, application shows related data as text which are accurate with system data source.  |
 
 
 | TC ID  | Requirements | Priority | Scenario Description |
 | ----------------- | ------------- | ------------- | ------------- |
-| WRM_SP.01 | 3.2.5 | H | Select a project to see it’s meeting data. After clicking project button, application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
+| OPM_SPI.01 | 3.2.5 | H | Scan an image of the person on Scrum board to see detailed data about the person. After scanning, application shows related data as text which are accurate with system data source. |
 
-
-| TC ID  | Requirements | Priority | Scenario Description |
-| ----------------- | ------------- | ------------- | ------------- |
-| WRM_SMV.01 | 3.2.5| H | Select a meeting version about a project. Application shows related meeting data as text, image, progress bar and buttons which are accurate with system database. |
 
 <a name="dtc"/>
 
@@ -456,18 +453,18 @@ User can see the meeting information about some project according to his version
 
 <a name="dtc4"/>
 
-## 6.4 GUI.MM_WRM_BTN
+## 6.4 GUI.MM_OPM_BTN
 
 | | |
 | ----------------- | ------------- |
-| **TC_ID**  | GUI.MM_WRM_BTN.01 |
-| **Purpose**  | Switching and starting the war room mode screen. |
+| **TC_ID**  | GUI.MM_OPM_BTN.01 |
+| **Purpose**  | Switching and starting the Operation Mode mode screen. |
 | **Requirements**  | 3.2.2 |
 | **Priority**  | High |
 | **Estimated Time Needed**  | 2 Minutes |
 | **Dependency**  | Main menu should be displayed. |
 | **Setup**  | Main menu screen should be prepared. |
-| **Procedure**  | [A01] Select “War Room Mode” button from main menu.<br> [V01] War Room Mode screen will be opened.|
+| **Procedure**  | [A01] Select “Operation Mode Mode” button from main menu.<br> [V01] Operation Mode Mode screen will be opened.|
 | **Cleanup**  | Go back to main menu. |
 
 <a name="dtc5"/>
@@ -583,18 +580,18 @@ User can see the meeting information about some project according to his version
 
 <a name="dtc12"/>
 
-## 6.12 GUI.WRM_DATA_DISP
+## 6.12 GUI.OPM_DATA_DISP
 
 | | |
 | ----------------- | ------------- |
-| **TC_ID**  | GUI.WRM_DATA_DISP.01 |
+| **TC_ID**  | GUI.OPM_DATA_DISP.01 |
 | **Purpose**  | Showing project and meeting information in correct forms. |
 | **Requirements**  | 3.2.5 |
 | **Priority**  | High |
 | **Estimated Time Needed**  | 3 Minutes |
 | **Dependency**  | Image marker should be scanned and recognized.  |
-| **Setup**  | Project selection and meeting data panel should be prepared. |
-| **Procedure**  | [A01] Scan image marker of meeting board. <br> [V01] After recognizing image, project selection menu will open. <br> [A02] Select any project to see it’s meeting.<br> [V02] Observe the meeting information is displayed on panel accurately.|
+| **Setup**  | Data panel of operation mode should be prepared. |
+| **Procedure**  | [A01] Scan image marker of task of a project. <br> [V01] After recognizing image, panel is opened with information. <br> [V02] Observe the task information is displayed on panel accurately.<br> | [A02] Scan image marker of a person.<br> [V03] After recognizing image, panel is opened with information. <br> [V04] Observe the task information of the person that is displayed on panel accurately. |
 | **Cleanup**  | Exit |
 
 <a name="dtc13"/>
@@ -701,34 +698,34 @@ User can see the meeting information about some project according to his version
 
 <a name="dtc17"/>
 
-## 6.17 WRM.SP
+## 6.17 OPM.ST
 
 | | |
 | ----------------- | ------------- |
-| **TC_ID**  | WRM.SP.01 |
-| **Purpose**  | Selecting a project to see it’s information and meeting history.|
+| **TC_ID**  | OPM_ST.01 |
+| **Purpose**  | Scanning image target to reach task information in Operation Mode mode.|
 | **Requirements**  | 3.2.5 |
 | **Priority**  | High |
 | **Estimated Time Needed**  | 5 Minutes |
-| **Dependency**  | War room mode should be opened and an image marker is recognized |
-| **Setup**  |War room moode should be implemented. |
-| **Procedure**  | [V01] Observe project selection buttons on screen after image marker recognition. <br> [A01] Select any project to see information and history about it. <br> [V02] Meeting information panel will open. <br> [V03] Observe that information is accurate and in the form of image, text and progress bar. |
+| **Dependency**  | Operation Mode mode should be opened. |
+| **Setup**  | Operation Mode mode should be implemented and image marker database should be up to date. |
+| **Procedure**  | [A01] Focus camera to an image marker of a QR Code of a task on the board. <br> [A02] Scan the image. <br> [V01] Task information panel will open. <br> [V02] Observe task information is appeared. <br> |
 | **Cleanup**  | Exit |
 
 <a name="dtc18"/>
 
-## 6.18 WRM.SMV
+## 6.18 OPM.SPI
 
 | | |
 | ----------------- | ------------- |
-| **TC_ID**  | WRM.SMV.01 |
-| **Purpose**  | Selecting a meeting version to see project information.|
+| **TC_ID**  | OPM.SPI.01 |
+| **Purpose**  | Scanning image target to reach task information of a person in Operation Mode mode.|
 | **Requirements**  | 3.2.5 |
 | **Priority**  | High |
 | **Estimated Time Needed**  | 5 Minutes |
-| **Dependency**  | Any meeting version of a project should be opened and version buttons should be placed on the screen. |
-| **Setup**  |War room moode should be implemented. |
-| **Procedure**  | [V01] Observe version selection buttons are placed on informative panel. <br> [A01] Select any meeting version for a project. <br> [V02] Informative panel will change. <br> [V03] Observe new panel data is accurate and in the form of image, text and progress bar.|
+| **Dependency**  | Operation Mode mode should be opened and an image marker is recognized. |
+| **Setup**  | Operation Mode should be implemented. |
+| **Procedure**  | [A01] Focus camera to an image marker of a QR Code of a task on the board. <br> [A02] Scan the image. <br> [V01] Person task information panel will open. <br> [V02] Observe task information is appeared.|
 | **Cleanup**  | Exit |
 
 <a name="introduction"/>
