@@ -680,25 +680,11 @@ User should scan the the image of a person at first to see any information about
 | **Procedure**  | [V01] Observe information panel is opened on screen. <br> [A01] Click “Play/Pause” button once. <br> [V02] Observe video has stopped.|
 | **Cleanup**  | Exit |
 
-<a name="dtc16"/>
 
-## 6.16 WRM.SIT
-
-| | |
-| ----------------- | ------------- |
-| **TC_ID**  | WRM_SIT.01 |
-| **Purpose**  | Scanning image target to reach project and meeting information in war room mode. |
-| **Requirements**  | 3.2.5 |
-| **Priority**  | High |
-| **Estimated Time Needed**  | 5 Minutes |
-| **Dependency**  | War room mode should be opened.|
-| **Setup**  |War room mode should be implemented and image marker database should be up to date. |
-| **Procedure**  | [A01] Focus camera to an image marker of a white board.<br> [A02] Scan the image. <br> [V01] Observe project selection buttons appeared.|
-| **Cleanup**  | Exit |
 
 <a name="dtc17"/>
 
-## 6.17 OPM.ST
+## 6.16 OPM.ST
 
 | | |
 | ----------------- | ------------- |
@@ -714,7 +700,7 @@ User should scan the the image of a person at first to see any information about
 
 <a name="dtc18"/>
 
-## 6.18 OPM.SPI
+## 6.17 OPM.SPI
 
 | | |
 | ----------------- | ------------- |
