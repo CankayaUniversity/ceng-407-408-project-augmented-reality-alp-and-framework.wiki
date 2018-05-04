@@ -1,7 +1,7 @@
 
 # Augmented Reality Based Continuous Onboarding Framework
    
-## Software Design Document Version 1
+## Software Design Document Version 2
 ***
 
 
@@ -35,7 +35,7 @@ H. İrem ÖGE 201311040
 [2.2.1.   User Management](#usermanagement)  
 [2.2.2.   Activity Mode](#activitymode)  
 [2.2.2.1.  Orientation Mode](#orientmode)  
-[2.2.2.2.  War Room Mode](#warroommode)  
+[2.2.2.2.  Operation Mode](#warroommode)  
 [2.3.   Activity Diagram](#activitydiagram)  
 [3.      USE CASE REALIZATIONS](#usecasereal)  
 [3.1. Brief Description of Figure 5](#fig5desc)  
@@ -47,7 +47,7 @@ H. İrem ÖGE 201311040
 [4.      GRAPHICAL INTERFACE DESIGN](#guidesign)   
 [4.1. Overview of Interface](#overviewofinterface)   
 [4.1.1. Orientation Mode Design](#ormodedesign)   
-[4.1.2. War Room Mode Design](#warmodedesign)  
+[4.1.2. Operation Mode Design](#warmodedesign)  
 [4.2. Screen Images](#screenimages)   
 [4.3. Screen Objects and Actions](#scrobjact)  
 [5.      REFERENCES](#references)
@@ -68,7 +68,7 @@ The target audience is software developers and teams in HAVELSAN A.Ş. Our appro
 
 The goal of the project is to provide continuous onboarding (i.e. organizational socialization) to software practitioners and enhance the daily workflow of software organization which make them effective members of software development organization.
 
-While performing their daily tasks, practitioners should collect information from a variety of different sources. Here, our aim is to visualize this information using augmented reality (AR) technology by creating a virtual war room for stakeholders. Consequently, we improve the software development process in a AR enhanced room with the motivation of producing software artifacts in a short amount of calendar time. This approach enables clear and quick communication/collaboration among teammates by having multiple resources to feed in war room creates a multiple data-feeding environment where software development issues can be quickly identified and resolved with less distraction with personalized enhancement of workflow.
+While performing their daily tasks, practitioners should collect information from a variety of different sources. Here, our aim is to visualize this information using augmented reality (AR) technology by creating a virtual system dashboard for stakeholders. Consequently, we improve the software development process in a AR enhanced room with the motivation of producing software artifacts in a short amount of calendar time. This approach enables clear and quick communication/collaboration among teammates by having multiple resources to feed in war room creates a multiple data-feeding environment where software development issues can be quickly identified and resolved with less distraction with personalized enhancement of workflow.
 
 <a name="scope"/>
 
@@ -76,7 +76,7 @@ While performing their daily tasks, practitioners should collect information fro
 
 This document is the description of the design of the project Augmented Reality Based Continuous Onboarding Framework.
  
-Software development is a process that has deep background consisting of various phases. Even though, there are different methodologies used in software development, it has never been a straightforward process. Developers should always be highly motivated and continuously focused on the project. Otherwise, they can easily be disoriented during the development activities. All developers including juniors should always keep the pace of the process. By creating a combination of augmented reality (AR) with software development workflow process, the goal of this project is to provide continuous onboarding to software practitioners while performing their daily tasks. Onboarding is the process of incorporating new employees into an organization [1]. Onboarding, in other words adaptation process of getting used to the company, new colleagues, and new projects, take some time; however, it is becoming easier with some methods and tools [2]. A new approach to onboarding process is continuous onboarding, which the adaptation period never stops, it continues as the employee works in the company and it keeps him engaged to the working process. According to Leaman [3], the employees who had a successful onboarding experience are more likely to stay with a company for a long period. In addition, our plan is to visualize the profile of software practitioners, their skills, their performance and progression using AR technology.  Ultimately, an aim is to collect information from a set of different sources and visualize it using AR.
+Software development is a process that has deep background consisting of various phases. Even though, there are different methodologies used in software development, it has never been a straightforward process. Developers should always be highly motivated and continuously focused on the project. Otherwise, they can easily be disoriented during the development activities. All developers including juniors should always keep the pace of the process. By creating a combination of augmented reality (AR) with software development workflow process, the goal of this project is to provide continuous onboarding to software practitioners while performing their daily tasks. Onboarding is the process of incorporating new employees into an organization [1]. Onboarding, in other words adaptation process of getting used to the company, new colleagues, and new projects, take some time; however, it is becoming easier with some methods and tools [2]. A new approach to onboarding process is continuous onboarding, which the adaptation period never stops, it continues as the employee works in the company and it keeps him engaged to the working process. According to Leaman [3], the employees who had a successful onboarding experience are more likely to stay with a company for a long period. In addition, our plan is to visualize the profile of software practitioners, their skills, their performance and progression using AR technology.  Ultimately, an aim is to collect information from a set of different sources and visualize it using AR. 
  
 For the development, we have chosen Vuforia [4] integrated with Unity 3D platform [5] which is a game engine with 3D graphics and it is compatible with all different platforms and devices. Vuforia has been shown to be one of the leading augmented reality tools by developers, due to its remarkable features such as compatibility with popular gadgets, visuals of different kinds, perception of objects. For the coding of the project, C# language is used in Visual Studio 2017 integrated with Unity 3D.
 
@@ -139,16 +139,17 @@ _Figure 1: Work Plan_
 
 The tasks in the work plan (Figure 1) as follows;
 
-The first process, which is not included in this work plan, was the researching and project specification phases. In that process, information about the related issues and projects related to this subject was investigated. We investigated: augmented reality in education, augmented reality in tourism, augmented reality in defense, automotive, entertainment fields, in marketing-sales, three-dimensional modeling, features of Vuforia and Unity3D software. After these investigations, we worked on feasibility of this project. We conducted meetings with company employees to determine the basic functions and specifications about project. After those meetings, we prepared documentations about requirements and design of the project. 
+The first process, which is not included in this work plan, was the researching and project specification phases. In that process, information about the related issues and projects related to this subject was investigated. We investigated: augmented reality in education, augmented reality in tourism, augmented reality in defense, automotive, entertainment fields, in marketing-sales, three-dimensional modeling, features of Vuforia and Unity3D software. After these investigations, we worked on feasibility of this project. We conducted meetings with company employees to determine the basic functions and specifications about project. After those meetings, we prepared documentations about requirements and design of the project.  
 
 
 After field researching and requirement analysis phases, with sprint 1, we will start to develop our project. In sprint 1, mainly we will work on “Orientation Mode” of our project. Firstly, we design system database. After that, GUI components will be designed. Coding will follow the design. Then, current working product will be tested. When tests are also done, product will be deployed. After all these steps, at the end of the sprint we will conduct agile retrospective meeting to improve development process. With sprint 1, we will get a version of the application that can perform orientation mode. 
 
 
-In sprint 2, mainly we will work on the “War Room Mode” which is another main screen of our project. In this sprint, first job is again designing GUI components of the screen. Coding will follow the design. Then, current working product will be tested. When tests are also done, product will be deployed. After all these steps, at the end of the sprint we will conduct agile retrospective meeting to improve development process. With sprint 2, we will get a new version of the application that can perform orientation mode and war room mode.
+In sprint 2, mainly we will work on the “Operation Mode” which is another main screen of our project. In this sprint, first job is again designing GUI components of the screen. Coding will follow the design. Then, current working product will be tested. When tests are also done, product will be deployed. After all these steps, at the end of the sprint we will conduct agile retrospective meeting to improve development process. With sprint 2, we will get a new version of the application that can perform orientation mode and operation mode.
 
 
 Last of all, in sprint 3, we will implement menu and navigation components such as login screen, pause menu, main menu of our application. To do this, first job is designing GUI components of the screens. Coding will follow the design. Then, current working product will be tested. This sprint is the last one, therefore when it is completed, we will have final product. Before finish the process, we test whole system and after these tests succeeded and completed we publish our application. And last of all we will conduct agile retrospective meeting to discuss what we have done with good and bad sides.
+
 
 
 <a name="classdiagram"/>
@@ -159,7 +160,7 @@ Last of all, in sprint 3, we will implement menu and navigation components such 
 
 _Figure 2: Class Diagram_
 
-Figure 2, displays the information about the connections between system attributes. System performs the task according to the modeID in AR Mode class. AR Mode class manages the mode that the system will work according to user’s selection. AR User class is the class that represents functions of the actor of the system. User selects a mode and views the information about the object according to the type of the objects which are either another user or a meeting room. AR frame tracks environment in both modes. This class gets the information about scanned image and creates the augmented content. AR Anchor class is incorporated with AR Frame and according to the augmented content from AR Frame, it locates the content according to world location. 
+Figure 2, displays the information about the connections between system attributes. System performs the task according to the modeID in AR Mode class. AR Mode class manages the mode that the system will work according to user’s selection. Person class is the class that represents functions of the actor of the system. User selects a mode and views the information about the object according to the type of the objects which are either another user or a meeting room. AR frame tracks environment in both modes. This class gets the information about scanned image and creates the augmented content. AR Anchor class is incorporated with AR Frame and according to the augmented content from AR Frame, it locates the content according to world location. 
 
 <a name="archdesignsys"/>
 
@@ -169,7 +170,7 @@ Figure 2, displays the information about the connections between system attribut
 
 _Figure 3: Modularization of System_
 
-According to structured modularity in figure 3, system consists of two main modules which are user management module and activity mode module. User management module contains the functionality of profile authorization which controls and navigates users through system usage lifetime. The second module is activity mode module which comprises orientation mode and the war room mode of the system. These two submodules have their own functionalities as environment tracking, positioning and orientation of real world data and mixing virtual content.
+According to structured modularity in figure 3, system consists of two main modules which are user management module and activity mode module. User management module contains the functionality of profile authorization which controls and navigates users through system usage lifetime. The second module is activity mode module which comprises orientation mode and the operation mode of the system. These two submodules have their own functionalities as environment tracking, positioning and orientation of real world data and mixing virtual content.
 
 
 In augmented reality, we change the real world data with adding some virtual data and represent this mixed content to user. AR mechanism begins to work with getting the real world data through camera or sensors. After that, positioning and adaptation are done and data is ready to processing. Processing of the data is the most crucial part for developing an AR application. Changing the real world data is done in this step and mixed with virtual information. In the last step, content of mixed reality is represented to the user as video output.
@@ -179,7 +180,7 @@ In augmented reality, we change the real world data with adding some virtual dat
 
 ## 2.2.1. User Management
 
-This system is available for company workers only. Standard users are the developers who working on software development. Developers can login, use orientation and war room mode, and exit from the system. First, user should run the application and login page is opened first. User is expected to be registered to the system by system coordinator who manages the database of the company so that he/she can login to the system. By inputting a valid username and password, user logins to the system and navigated to related page according to her/his authorization rights. Developers are navigated to moda selection page and from there they can continue with orientation mode or war room mode. Users can exit from the system with selecting exit option. When there is a database connection error, system can fail to login with giving an exception error with description.
+This system is available for company workers only. Standard users are the developers who working on software development. Developers can login, use orientation and operation mode, and exit from the system. First, user should run the application and login page is opened first. User is expected to be registered to the system by system coordinator who manages the database of the company so that he/she can login to the system. By inputting a valid username and password, user logins to the system and navigated to related page according to her/his authorization rights. Developers are navigated to moda selection page and from there they can continue with orientation mode or operation mode. Users can exit from the system with selecting exit option. When there is a database connection error, system can fail to login with giving an exception error with description.
 
 
 <a name="activitymode"/>
@@ -192,11 +193,12 @@ This system is available for company workers only. Standard users are the develo
 
 This screen is available for developers only. In this mode, user can access the profile information of the developer by scanning the unique image which belongs to selected developer. User must be logged in and switched to the orientation mode before accessing. Camera screen is opened and environment is observed from the screen and application does environment tracking functionality. User basically tries to determine an AR target to get an information about a person. After determining a target, user scan the unique image which belongs to the target developer to get information about her/him. User sees these information on the screen mixed with augmented reality components. After information is seen, user can scan a new image or can exit from the orientation mode by selecting exit option. When there is a database connection error, system can fail to login with giving an exception error with description.
 
+
 <a name="warroommode"/>
 
-## 2.2.2.2 War Room Mode
+## 2.2.2.2 Operation Mode
 
-In this mode, user can access the information about the scrum board by scanning the unique image which belongs to selected board. User must be logged in and switched to the war room mode before accessing. Camera screen is opened and environment is observed from the screen and application does environment tracking functionality. With scanning the unique image of the whiteboard in the room, user can see the notes that are taken in the previous project meeting as TO DOs, IN PROGRESSes and DONEs. Also, a progress bar can be seen to visualize the improvement of the development process of the project. User can exit from the war room mode by selecting exit option. 
+In this mode, user can access the information about the work items which are defined in current sprint by scanning the unique image which belongs to selected task. User must be logged in and switched to virtual system dashboard mode before accessing. Camera screen is opened and environment is observed from the screen and application does environment tracking functionality. By scanning the related image, data about the task will be displayed on the camera screen. If user wants to see more detailed information about task, s/he can open TFS(Team Foundation Server) link of selected task on the web browser by clicking the task code. In addition to task status, user can observe his team mates’ current task information by scanning the unique person image. Current task information of a developer includes statistical data about task types which he works on as feature, improvement or bug and total workload of identified developer. Also, in the situation of task sharing, system shows shared tasks of current user and selected developer. User can exit from the operation mode by selecting exit option. 
 
 
 <a name="activitydiagram"/>
@@ -207,7 +209,7 @@ In this mode, user can access the information about the scrum board by scanning 
 
 _Figure 4: Activity Diagram_
 
-Figure 4 shows how the system works as an activity diagram. When the user open the application, login form will open. After a successful login, user chooses the mode to use the system whether Orientation Mode or War Room Mode. After the mode is selected, user navigates the system according to selected mode. After the mode is selected, AR functions are involved. Environment tracking is started. The environment that the camera sees is seen on the screen until a a unique trackable image that is in the AR database is detected. If the trackable image is detected, interaction with the mobile device and the environment is started. Corresponding data is retrieved from the servers and these data is placed to the environment by the AR anchors which gets the world location and place the components into that location. After that, mixed reality experience is started and user sees the real environment with the augmented reality components through the camera screen.
+Figure 4 shows how the system works as an activity diagram. When the user open the application, login form will open. After a successful login, user chooses the mode to use the system whether Orientation Mode or Operation Mode. After the mode is selected, user navigates the system according to selected mode. After the mode is selected, AR functions are involved. Environment tracking is started. The environment that the camera sees is seen on the screen until a a unique trackable image that is in the AR database is detected. If the trackable image is detected, interaction with the mobile device and the environment is started. Corresponding data is retrieved from the servers and these data is placed to the environment by the AR anchors which gets the world location and place the components into that location. After that, mixed reality experience is started and user sees the real environment with the augmented reality components through the camera screen.
 
 
 <a name="usecasereal"/>
@@ -230,17 +232,18 @@ Components of Augmented Reality Based Continuous Onboarding Project are shown in
 
 GUI module consists of the general design of the system. It manages and guides the user interactions with the system. There are two submodules of it and these are Main Menu that guides the user in the system, and Pause Menu that when the system is waiting for the response of the user.
 
+
 <a name="environment"/>
 
 ## 3.1.2. Environment
 
-Environment module represents the environment that the application is used. There are two submodules of environment and these are Orientation Mode and War Room Mode. Orientation Mode takes place in the office environment and War Room Mode takes place in meeting room. Also their submodule is Image Target which is placed in the real environment for AR frame to detect and get the information.
+Environment module represents the environment that the application is used. There are two submodules of environment and these are Orientation Mode and Virtual System Dashboard Mode. Orientation Mode takes place in the office environment and Virtual System Dashboard Mode takes place in meeting room. Also their submodule is Image Target which is placed in the real environment for AR frame to detect and get the information.
 
 <a name="datasource"/>
 
 ## 3.1.3. Data Source
 
-Data source module consists of the data that the system retrieves from servers to use in the two modes of the system. These modes are Orientation mode and War Room Mode. The data that is needed change according to these modes. Therefore there are two submodules of Data Source module.
+Data source module consists of the data that the system retrieves from servers to use in the two modes of the system. These modes are Orientation mode and Operation Mode. The data that is needed changes according to these modes. Therefore there are two submodules of Data Source module.
 
 <a name="ARmech"/>
 
@@ -265,7 +268,7 @@ In this project, some augmented reality based virtual objects, texts, and etc. a
 
 ## 4.1. Overview of Interface
 
-User enters to the system from his/her account. After login, the camera screen opens and the actual environment is seen through the camera on the screen. There are some instructions on the screen to guide the user. First, user chooses whether the application will be on “Orientation Mode” or “ War Room Mode” by touching the screen. User follows the office environment from the screen.
+User enters to the system from his/her account. After login, the camera screen opens and the actual environment is seen through the camera on the screen. There are some instructions on the screen to guide the user. First, user chooses whether the application will be on “Orientation Mode” or “ Operation Mode” by touching the screen. User follows the office environment from the screen.
 
 <a name="ormodedesign"/>
 
@@ -275,9 +278,9 @@ If the system is on the Orientation Mode, user looks for the identifier image on
 
 <a name="warmodedesign"/>
 
-## 4.1.3. War Room Mode Design
+## 4.1.3. Operation Mode Design
 
-If the system is on the War Room Mode, user scans the identifier image on the scrum board to the camera. The options menu to choose which meeting information to choose is displayed on the screen. Options are shown as meeting name and meeting date. After user chooses the meeting, meeting information is shown as project name, version of the project, and scrum board information is displayed on the whiteboard of the meeting room through the camera screen.
+If the system is on the Operation Mode, user can scan the identifier image of a work item on the scrum board or a unique person image. The panel which appears on the screen differs according the recognized image. If the image belongs to a task, screen panel shows the summarized information about the task as text through camera screen. In addition, if user wants to see more detailed information about task, s/he can open TFS(Team Foundation Server) link of selected task on the web browser. If the image belongs to a developer, the summarized information about to current task status of the developer will be displayed through camera screen.
 
 
 <a name="screenimages"/>
@@ -289,12 +292,13 @@ If the system is on the War Room Mode, user scans the identifier image on the sc
 _Picture 1: Sample interface design from the Orientation Mode_
 
 In the Orientation Mode, when user scans the unique image of some colleague and continues with the show information button, a window like Picture 1 that has the entries about selected developer’s photograph, name, title, department, team, some personal information, speciality and current works of the person. Picture 1 is an interface sample that we planned to use as the general screen design when the target image of a developer is scanned and identified in Orientation Mode. 
+ 
 
 ![](http://i64.tinypic.com/rvd89i.png)
 
 _Picture 2:Sample interface design from the War Room Mode_
 
-In the War Room Mode, when user scans the unique image of the board, a window like Picture 2 that has the entries about project name, version of the project, and scrum board information is displayed on the whiteboard of the meeting room through the camera screen. Picture 2 is the sample interface of the War Room Mode after the whiteboard is detected in the meeting room.
+In the Operation Mode, there two possible screens, one of them includes data about task, and the other one includes data about current task status of a developer. When the recognized image belongs to a task, screen panel shows the summarized information about the task (Picture 2). When the recognized image belongs to a developer, the summarized information about to current task status of the developer will be displayed through camera screen (Picture 3).
 
 <a name="scrobjact"/>
 
