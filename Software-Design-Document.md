@@ -49,7 +49,6 @@ H. İrem ÖGE 201311040
 [4.1.1. Orientation Mode Design](#ormodedesign)   
 [4.1.2. Operation Mode Design](#warmodedesign)  
 [4.2. Screen Images](#screenimages)   
-[4.3. Screen Objects and Actions](#scrobjact)  
 [5.      REFERENCES](#references)
 
 
@@ -305,10 +304,6 @@ _Picture 2: Sample interface from the Operation Mode_
 In the Operation Mode, there two possible screens, one of them includes data about task, and the other one includes data about current task status of a developer. When the recognized image belongs to a task, screen panel shows the summarized information about the task (Picture 2). When the recognized image belongs to a developer, the summarized information about to current task status of the developer will be displayed through camera screen (Picture 3).
 
 <a name="scrobjact"/>
-
-## 4.3. Screen Objects and Actions
-
-This part of the document will be determined and completed later.
 
 <a name="references"/>
 
