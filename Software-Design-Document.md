@@ -133,7 +133,7 @@ We have chosen Vuforia which is the tool that has the most resources online in a
 During development process of this project we are planning to use scrum, which is an agile development methodology.  Due to volatile requirements, agility is important for project development. In contrast to traditional software development, scrum is an agile methodology, which is incremental and iterative. Development process consists of sprints that include its own task to be performed. Each sprint has equal iteration time 30 days on average. In daily, development team has meeting less than 15 minutes, which is called daily stand up meeting. In scrum, there are three main roles that are product owner, scrum master and development team. Product owner demands requirements; scrum master manages the process and development team. And the development team has the role of working on project according to plan. The advantages of scrum can be summarized as follows; First of all, as a result of agility, changes that happened in development process can handled easily. In addition to that, problems, which occur during process, can be negotiated immediately due to daily stand up meetings [15]. Furthermore, agility is a high priority for our AR application, since AR is a new technology for industry. The examples and resources are not enough to analyze or observe the development phase of an AR application. Therefore, many problems can occur during development process due to lack of experience. Instead of getting the fully worked product at the end of the development phase, producing small working parts of the system will be more beneficial to decrease the technical debt [13]. In the light of these facts, to take the advantage of early diagnosis of problems, and control the process properly, scrum is suitable for development of this project.
 
 
-![Figure 1: Gantt Chart](http://i64.tinypic.com/28cfs4w.png)
+![Figure 1: Gantt Chart](http://i68.tinypic.com/2ptxswp.png)
 
 _Figure 1: Work Plan_
 
@@ -156,7 +156,7 @@ Last of all, in sprint 3, we will implement menu and navigation components such 
 
 ## 2.1.1 Class Diagram
 
-![](http://i64.tinypic.com/23kuamo.jpg)
+![](http://i68.tinypic.com/14mb7ee.png)
 
 _Figure 2: Class Diagram_
 
@@ -166,7 +166,7 @@ Figure 2, displays the information about the connections between system attribut
 
 ## 2.2 Architecture Design of System
 
-![](http://i67.tinypic.com/34goy9t.png)
+![](http://i68.tinypic.com/t6c64z.png)
 
 _Figure 3: Modularization of System_
 
@@ -216,7 +216,7 @@ Figure 4 shows how the system works as an activity diagram. When the user open t
 
 # 3. USE CASE REALIZATIONS
 
-![](http://i63.tinypic.com/2jfzw45.png)
+![](http://i67.tinypic.com/141mrso.png)
 
 _Figure 5 Use Case Realization Diagram_
 
@@ -294,9 +294,13 @@ _Picture 1: Sample interface design from the Orientation Mode_
 In the Orientation Mode, when user scans the unique image of some colleague and continues with the show information button, a window like Picture 1 that has the entries about selected developer’s photograph, name, title, department, team, some personal information, speciality and current works of the person. Picture 1 is an interface sample that we planned to use as the general screen design when the target image of a developer is scanned and identified in Orientation Mode. 
  
 
-![](http://i64.tinypic.com/rvd89i.png)
+![](http://i66.tinypic.com/122p8cw.png)
 
-_Picture 2:Sample interface design from the War Room Mode_
+_Picture 2: Sample interface from the Operation Mode_
+
+![](http://i65.tinypic.com/53pcht.png)
+
+_Picture 2: Sample interface from the Operation Mode_
 
 In the Operation Mode, there two possible screens, one of them includes data about task, and the other one includes data about current task status of a developer. When the recognized image belongs to a task, screen panel shows the summarized information about the task (Picture 2). When the recognized image belongs to a developer, the summarized information about to current task status of the developer will be displayed through camera screen (Picture 3).
 
