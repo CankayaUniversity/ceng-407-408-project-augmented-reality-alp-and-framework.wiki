@@ -83,7 +83,7 @@ H. İrem ÖGE 201311040
 [6.14. OM_SIT](#dtc14)<br>
 [6.15. OM.PP_VID](#dtc15)<br>
 [6.16. OPM.ST](#dtc16)<br>
-[6.17. OPM.SPI](#dtc117)<br>
+[6.17. OPM.SPI](#dtc17)<br>
 [7. TRACEABILITY MATRIX](#tm)<br>
 
 
@@ -682,7 +682,7 @@ User should scan the the image of a person at first to see any information about
 
 
 
-<a name="dtc17"/>
+<a name="dtc16"/>
 
 ## 6.16 OPM.ST
 
@@ -698,7 +698,7 @@ User should scan the the image of a person at first to see any information about
 | **Procedure**  | [A01] Focus camera to an image marker of a QR Code of a task on the board. <br> [A02] Scan the image. <br> [V01] Task information panel will open. <br> [V02] Observe task information is appeared. <br> |
 | **Cleanup**  | Exit |
 
-<a name="dtc18"/>
+<a name="dtc17"/>
 
 ## 6.17 OPM.SPI
 
@@ -714,7 +714,7 @@ User should scan the the image of a person at first to see any information about
 | **Procedure**  | [A01] Focus camera to an image marker of a QR Code of a task on the board. <br> [A02] Scan the image. <br> [V01] Person task information panel will open. <br> [V02] Observe task information is appeared.|
 | **Cleanup**  | Exit |
 
-<a name="introduction"/>
+<a name="tm"/>
 
 # 7.TRACEABILITY MATRIX
 
