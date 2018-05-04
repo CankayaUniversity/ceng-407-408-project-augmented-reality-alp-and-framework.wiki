@@ -41,7 +41,7 @@ H. İrem ÖGE 201311040
 [3.2.2. Main Menu Use Case](#mainmenuusecase)  
 [3.2.3. Pause Menu Use Case](#pausemenuusecase)  
 [3.2.4. Orientation Mode Use Case](#orimodeusecase)  
-[3.2.5. War Room Mode Use Case](#warroommodeusecase)  
+[3.2.5. Operation Mode Use Case](#warroommodeusecase)  
 [3.3. Performance Requirement](#perreq)  
 [3.4. Software System Attributes](#softwaresysatt)  
 [3.4.1. Portability](#portability)  
